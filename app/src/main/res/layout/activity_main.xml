@@ -40,6 +40,23 @@
                     android:textStyle="bold" />
 
                 <TextView
+                    android:id="@+id/bouton_reglages"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/fond_bouton_glass"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="5dp"
+                    android:paddingBottom="5dp"
+                    android:text="⚙  Réglages"
+                    android:textColor="@color/texte_principal"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
                     android:id="@+id/badge_total"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"

@@ -1,0 +1,13 @@
+Entrées : 384 (lois 48, citations 336)
+[0] Migration v1.1 -> v1.2 : mode Mélangé identique à la v1.1 sur 405 jours : OK
+[melange] 799 jours, 2 fin(s) de cycle, répétitions = 0 ; début : L9 C219 C153 C12 C293 C79 C220 C154 L10 C13 C294 C80
+[lois_dabord] 799 jours, 2 fin(s) de cycle, répétitions = 0 ; début : L9 L10 L11 L12 L13 L14 L15 L16 L17 L18 L19 L20 ; premières entrées après bascule : L9 L10 L11 L12 L13 L14
+[citations_dabord] 799 jours, 2 fin(s) de cycle, répétitions = 0 ; début : C219 C153 C12 C293 C79 C220 C154 C13 C294 C80 C221 C155
+[modes changeants] 738 changements de mode, 3 fin(s) de cycle, répétitions = 0
+[pauses] j3 pause Business 1 semaine | j12 pause Lois 1 mois | j50 pause Philosophie jusqu'à réactivation | j70 réactivation Philosophie | j90 pause Désir & Séduction 1 jour + Pouvoir 1 semaine | j140 mode Citations d'abord | j200 pause Discipline 1 mois | j260 mode Mélangé
+[pauses] 814 jours, 2 fin(s) de cycle, répétitions = 0, entrées montrées alors que leur catégorie était en pause = 0
+[retour après pause] mode Lois d'abord (9 lois déjà vues) ; pause Lois 1 semaine -> pendant : C153 C12 C293 C79 C220 C154 ; après : L10 L11 L12 : OK
+[lois d'abord] suite du cycle : 36 lois puis 273 citations ; loi après la première citation : non ; cycle terminé avec 1 entrées
+[tout en pause] 394 jours, 1 fin(s) de cycle, répétitions = 0
+[persistance] état copié puis restauré : suite identique sur 400 jours : OK
+RÉSULTAT : TOUT EST OK

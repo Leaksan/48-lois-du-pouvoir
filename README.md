@@ -29,3 +29,10 @@ Une alarme inexacte (`AlarmManager.setAndAllowWhileIdle`, `RTC_WAKEUP`) est prog
 ```
 
 Un workflow GitHub Actions (`.github/workflows/build.yml`) compile l'APK à chaque push.
+
+## v1.2 : priorités et pauses
+
+- Écran **Réglages** (bouton « ⚙ Réglages » en haut) : ordre d'affichage **Mélangé** (défaut, identique à la v1.1), **Toutes les lois d'abord, puis les citations**, **Citations d'abord**. L'écran Aujourd'hui et le widget suivent ce réglage.
+- **Catégories en pause** : les 48 lois et chaque thème de citations peuvent être mis en pause 1 jour, 1 semaine, 1 mois ou jusqu'à réactivation ; le temps restant est affiché. Les entrées en pause sont sautées puis reviennent.
+- L'état du cycle (entrées vues) est persisté ; à la mise à jour depuis la v1.1, l'état est reconstruit pour ne rien répéter.
+- Vérification anti-répétition : `outils/verifier_cycle.sh`.

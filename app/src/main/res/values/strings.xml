@@ -30,4 +30,41 @@
     <string name="apercu_numero">Loi n°1</string>
     <string name="apercu_titre">Ne surpassez jamais votre maître</string>
     <string name="apercu_resume">Montrez votre talent sans éclipser celui qui vous a placé là.</string>
+
+    <!-- v1.2 : Réglages -->
+    <string name="reglages">Réglages</string>
+    <string name="reglages_sous_titre">Priorité d\'affichage &amp; pauses</string>
+    <string name="retour">‹ Retour</string>
+    <string name="categorie_lois">48 Lois</string>
+    <string name="section_ordre">ORDRE D\'AFFICHAGE</string>
+    <string name="section_ordre_desc">Choisissez ce qui passe en priorité sur l\'écran Aujourd\'hui et sur le widget.</string>
+    <string name="mode_melange">Mélangé</string>
+    <string name="mode_melange_desc">Par défaut : une loi tous les 8 jours environ, citations variées entre les deux.</string>
+    <string name="mode_lois_dabord">Toutes les lois d\'abord, puis les citations</string>
+    <string name="mode_lois_dabord_desc">Les 48 lois défilent en premier, les citations prennent le relais ensuite.</string>
+    <string name="mode_citations_dabord">Citations d\'abord</string>
+    <string name="mode_citations_dabord_desc">Les citations passent en premier, les 48 lois arrivent ensuite.</string>
+    <string name="section_pauses">CATÉGORIES EN PAUSE</string>
+    <string name="section_pauses_desc">Mettez une catégorie en pause : ses entrées sont sautées puis reviennent à la fin de la pause.</string>
+    <string name="pause_bouton">Mettre en pause</string>
+    <string name="reactiver_bouton">Réactiver</string>
+    <string name="statut_active">Active</string>
+    <string name="statut_pause_jusqua">En pause · jusqu\'à réactivation</string>
+    <string name="statut_pause_restant">En pause · encore %1$s</string>
+    <string name="duree_titre">Mettre « %1$s » en pause</string>
+    <string name="duree_1j">1 jour</string>
+    <string name="duree_1s">1 semaine</string>
+    <string name="duree_1m">1 mois</string>
+    <string name="duree_indefinie">Jusqu\'à réactivation</string>
+    <string name="annuler">Annuler</string>
+    <string name="restantes_categorie">%1$d restantes sur %2$d dans ce cycle</string>
+    <string name="section_cycle">CYCLE EN COURS</string>
+    <string name="cycle_progression">%1$d entrées vues sur %2$d · cycle n°%3$d</string>
+    <string name="garantie_cycle">Aucune entrée ne revient avant que toutes les autres soient passées, même si vous changez d\'ordre ou mettez une catégorie en pause.</string>
+    <string name="restant_jours">%1$d j %2$d h</string>
+    <string name="restant_heures">%1$d h %2$d min</string>
+    <string name="restant_minutes">%1$d min</string>
+    <string name="hero_info_mode">%1$s · suivante à 00h01</string>
+    <string name="lire_plus">Lire la suite ▾</string>
+    <string name="reduire">Réduire ▴</string>
 </resources>

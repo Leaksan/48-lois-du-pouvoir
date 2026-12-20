@@ -1,0 +1,142 @@
+package com.yusufibin.loisdupouvoir
+
+import android.content.Context
+import org.json.JSONArray
+import org.json.JSONObject
+
+/** Catégories que l'on peut mettre en pause : les 48 lois, puis chaque thème de citations. */
+enum class CategoriePause(val cle: String, val labelRes: Int) {
+    LOIS("lois", R.string.categorie_lois),
+    BUSINESS("business", R.string.theme_business),
+    PHILOSOPHIE("philosophie", R.string.theme_philosophie),
+    SEDUCTION("seduction", R.string.theme_seduction),
+    POUVOIR("pouvoir", R.string.theme_pouvoir),
+    DISCIPLINE("discipline", R.string.theme_discipline),
+}
+
+/**
+ * Accès persistant au cycle quotidien : mode d'ordre, pauses et entrées vues.
+ * Utilisé par l'écran Aujourd'hui, le widget et l'alarme de minuit, qui voient donc tous la même entrée.
+ */
+object Cycle {
+    private const val PREFS = "cycle_v12"
+    private const val K_ETAT = "etat"
+    private const val K_MODE = "mode"
+    private val verrou = Any()
+
+    @Volatile
+    private var moteurCache: MoteurCycle? = null
+
+    fun moteur(context: Context): MoteurCycle {
+        moteurCache?.let { return it }
+        synchronized(verrou) {
+            moteurCache?.let { return it }
+            val lois = Lois.toutes.map { "L" + it.numero }
+            val citations = Citations.entrelacees(context)
+            val ordre = MoteurCycle.ordreV11(lois, citations.map { "C" + it.id })
+            val cats = HashMap<String, String>()
+            lois.forEach { cats[it] = MoteurCycle.CAT_LOIS }
+            citations.forEach { cats["C" + it.id] = it.theme.cle }
+            return MoteurCycle(ordre, cats).also { moteurCache = it }
+        }
+    }
+
+    private fun prefs(context: Context) =
+        context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+
+    fun mode(context: Context): String {
+        val m = prefs(context).getString(K_MODE, MoteurCycle.MELANGE) ?: MoteurCycle.MELANGE
+        return if (m in MoteurCycle.MODES) m else MoteurCycle.MELANGE
+    }
+
+    private fun charger(context: Context, jour: Long): MoteurCycle.Etat {
+        val brut = prefs(context).getString(K_ETAT, null)
+            ?: return moteur(context).migrerDepuisV11(jour)
+        return try {
+            val o = JSONObject(brut)
+            val e = MoteurCycle.Etat(
+                cycle = o.optInt("cycle", 0),
+                jour = o.optLong("jour", -1),
+                cleJour = if (o.isNull("cleJour")) null else o.optString("cleJour"),
+            )
+            val vus = o.optJSONArray("vus") ?: JSONArray()
+            for (i in 0 until vus.length()) e.vus.add(vus.getString(i))
+            val ma = o.optJSONArray("jour_montres") ?: JSONArray()
+            for (i in 0 until ma.length()) e.montresAujourdhui.add(ma.getString(i))
+            val p = o.optJSONObject("pauses") ?: JSONObject()
+            for (k in p.keys()) e.pauses[k] = p.getLong(k)
+            e
+        } catch (ex: Exception) {
+            moteur(context).migrerDepuisV11(jour)
+        }
+    }
+
+    private fun sauver(context: Context, e: MoteurCycle.Etat) {
+        val o = JSONObject()
+        o.put("cycle", e.cycle)
+        o.put("jour", e.jour)
+        o.put("cleJour", e.cleJour ?: JSONObject.NULL)
+        o.put("vus", JSONArray(e.vus.toList()))
+        o.put("jour_montres", JSONArray(e.montresAujourdhui.toList()))
+        val p = JSONObject()
+        e.pauses.forEach { (k, v) -> p.put(k, v) }
+        o.put("pauses", p)
+        prefs(context).edit().putString(K_ETAT, o.toString()).commit()
+    }
+
+    private fun <T> modifier(context: Context, bloc: (MoteurCycle, MoteurCycle.Etat, String, Long) -> T): T =
+        synchronized(verrou) {
+            val m = moteur(context)
+            val jour = LoiDuJour.jourLocal()
+            val e = charger(context, jour)
+            val avant = serial(e)
+            val mode = mode(context)
+            val r = bloc(m, e, mode, System.currentTimeMillis())
+            if (serial(e) != avant || prefs(context).getString(K_ETAT, null) == null) sauver(context, e)
+            r
+        }
+
+    private fun serial(e: MoteurCycle.Etat) =
+        listOf(e.cycle, e.jour, e.cleJour, e.vus.sorted(), e.montresAujourdhui.sorted(), e.pauses.toSortedMap()).toString()
+
+    /** Clé de l'entrée du jour (la calcule et la mémorise si besoin). */
+    fun cleDuJour(context: Context): String = modifier(context) { m, e, mode, now ->
+        m.assurerAujourdhui(e, mode, LoiDuJour.jourLocal(), now)
+        e.cleJour ?: m.ordreBase.first()
+    }
+
+    fun etat(context: Context): MoteurCycle.Etat = modifier(context) { m, e, mode, now ->
+        m.assurerAujourdhui(e, mode, LoiDuJour.jourLocal(), now)
+        e.copie()
+    }
+
+    fun definirMode(context: Context, mode: String) {
+        if (mode !in MoteurCycle.MODES) return
+        synchronized(verrou) {
+            prefs(context).edit().putString(K_MODE, mode).commit()
+        }
+        modifier(context) { m, e, _, now ->
+            m.changerMode(e, mode, LoiDuJour.jourLocal(), now)
+        }
+    }
+
+    /** Met une catégorie en pause jusqu'à [fin] (Long.MAX_VALUE = jusqu'à réactivation). */
+    fun mettreEnPause(context: Context, categorie: String, fin: Long) = modifier(context) { m, e, mode, now ->
+        m.mettreEnPause(e, categorie, fin, mode, LoiDuJour.jourLocal(), now)
+    }
+
+    fun reactiver(context: Context, categorie: String) = modifier(context) { m, e, _, _ ->
+        m.reactiver(e, categorie)
+    }
+
+    /** Nombre d'entrées de la catégorie pas encore vues dans le cycle courant. */
+    fun restantesParCategorie(context: Context, etat: MoteurCycle.Etat, categorie: String): Int {
+        val m = moteur(context)
+        return m.ordreBase.count { m.categorieDe[it] == categorie && it !in etat.vus }
+    }
+
+    fun totalParCategorie(context: Context, categorie: String): Int {
+        val m = moteur(context)
+        return m.ordreBase.count { m.categorieDe[it] == categorie }
+    }
+}

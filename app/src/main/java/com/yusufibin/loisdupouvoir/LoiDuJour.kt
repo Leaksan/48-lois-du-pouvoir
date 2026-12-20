@@ -25,12 +25,32 @@ object LoiDuJour {
     fun totalEntrees(context: Context): Int =
         Lois.toutes.size + Citations.entrelacees(context).size
 
+    /** Position dans le cycle courant = nombre d'entrées déjà vues (1..total). */
     fun positionDansCycle(context: Context, millis: Long = System.currentTimeMillis()): Int {
-        val total = totalEntrees(context).coerceAtLeast(1)
-        return Math.floorMod(jourLocal(millis), total.toLong()).toInt()
+        val e = Cycle.etat(context)
+        return (e.vus.size - 1).coerceAtLeast(0)
     }
 
+    /** Entrée du jour selon le mode d'ordre et les pauses choisis dans les Réglages (état persisté). */
     fun entreeDuJour(context: Context, millis: Long = System.currentTimeMillis()): EntreeDuJour {
+        val cle = Cycle.cleDuJour(context)
+        return depuisCle(context, cle) ?: EntreeDuJour.EntreeLoi(loiDuJour(millis))
+    }
+
+    fun depuisCle(context: Context, cle: String): EntreeDuJour? {
+        if (cle.startsWith("L")) {
+            val n = cle.substring(1).toIntOrNull() ?: return null
+            return Lois.toutes.firstOrNull { it.numero == n }?.let { EntreeDuJour.EntreeLoi(it) }
+        }
+        if (cle.startsWith("C")) {
+            val id = cle.substring(1).toIntOrNull() ?: return null
+            return Citations.toutes(context).firstOrNull { it.id == id }?.let { EntreeDuJour.EntreeCitation(it) }
+        }
+        return null
+    }
+
+    /** Ancienne rotation v1.1 (ordre Mélangé), conservée comme référence. */
+    fun entreeV11(context: Context, millis: Long = System.currentTimeMillis()): EntreeDuJour {
         val lois = Lois.toutes
         val citations = Citations.entrelacees(context)
         if (citations.isEmpty()) return EntreeDuJour.EntreeLoi(loiDuJour(millis))
