@@ -55,6 +55,16 @@ class ReglagesActivity : AppCompatActivity() {
 
         construireModes()
         construireOptionOrdreLois()
+        val depart = findViewById<View>(R.id.option_depart_loi)
+        depart.setOnClickListener {
+            DepartLoi.choisirDansListe(this) {
+                rafraichirDepartLoi()
+                rafraichirOptionOrdreLois(true)
+                rafraichirCycle()
+            }
+        }
+        Animations.retourAppui(depart, 0.975f)
+        rafraichirDepartLoi()
         construireCategories()
         rafraichirModes(false)
         rafraichirCategories(false)
@@ -153,6 +163,11 @@ class ReglagesActivity : AppCompatActivity() {
         ligne.setOnClickListener(basculer)
         Animations.retourAppui(ligne, 0.975f)
         rafraichirOptionOrdreLois(false)
+    }
+
+    private fun rafraichirDepartLoi() {
+        findViewById<TextView>(R.id.option_depart_loi_desc).text =
+            getString(R.string.depart_loi_desc, Cycle.departLoi(this))
     }
 
     private fun rafraichirOptionOrdreLois(animer: Boolean) {

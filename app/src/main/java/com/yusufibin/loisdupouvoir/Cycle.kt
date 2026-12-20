@@ -77,6 +77,24 @@ object Cycle {
             for (i in 0 until ma.length()) e.montresAujourdhui.add(ma.getString(i))
             val p = o.optJSONObject("pauses") ?: JSONObject()
             for (k in p.keys()) e.pauses[k] = p.getLong(k)
+            if (o.has("lois_seq") && !o.isNull("lois_seq")) {
+                val ls = o.getJSONArray("lois_seq")
+                val set = linkedSetOf<String>()
+                for (i in 0 until ls.length()) set.add(ls.getString(i))
+                e.loisSeq = set
+                e.departLoi = o.optInt("depart_loi", 1)
+                val la = o.optJSONArray("lois_seq_jour") ?: JSONArray()
+                for (i in 0 until la.length()) e.loisSeqAujourdhui.add(la.getString(i))
+            }
+            if (o.has("slots_lois") && !o.isNull("slots_lois")) {
+                val sl = o.getJSONArray("slots_lois")
+                val set = linkedSetOf<String>()
+                for (i in 0 until sl.length()) set.add(sl.getString(i))
+                e.slotsLois = set
+                val sj = o.optJSONArray("slots_jour") ?: JSONArray()
+                for (i in 0 until sj.length()) e.slotsAujourdhui.add(sj.getString(i))
+                e.slotJour = if (o.isNull("slot_jour")) null else o.optString("slot_jour", null)
+            }
             e
         } catch (ex: Exception) {
             moteur(context).migrerDepuisV11(jour)
@@ -93,6 +111,16 @@ object Cycle {
         val p = JSONObject()
         e.pauses.forEach { (k, v) -> p.put(k, v) }
         o.put("pauses", p)
+        e.loisSeq?.let { seq ->
+            o.put("lois_seq", JSONArray(seq.toList()))
+            o.put("depart_loi", e.departLoi)
+            o.put("lois_seq_jour", JSONArray(e.loisSeqAujourdhui.toList()))
+        }
+        e.slotsLois?.let { sl ->
+            o.put("slots_lois", JSONArray(sl.toList()))
+            o.put("slots_jour", JSONArray(e.slotsAujourdhui.toList()))
+            o.put("slot_jour", e.slotJour ?: JSONObject.NULL)
+        }
         prefs(context).edit().putString(K_ETAT, o.toString()).commit()
     }
 
@@ -110,7 +138,8 @@ object Cycle {
         }
 
     private fun serial(e: MoteurCycle.Etat) =
-        listOf(e.cycle, e.jour, e.cleJour, e.vus.sorted(), e.montresAujourdhui.sorted(), e.pauses.toSortedMap()).toString()
+        listOf(e.cycle, e.jour, e.cleJour, e.vus.sorted(), e.montresAujourdhui.sorted(), e.pauses.toSortedMap(),
+            e.loisSeq?.sorted(), e.departLoi, e.loisSeqAujourdhui.sorted()).toString()
 
     /** Clé de l'entrée du jour (la calcule et la mémorise si besoin). */
     fun cleDuJour(context: Context): String = modifier(context) { m, e, mode, now ->
@@ -141,6 +170,22 @@ object Cycle {
     fun reactiver(context: Context, categorie: String) = modifier(context) { m, e, _, _ ->
         m.reactiver(e, categorie)
     }
+
+    /**
+     * v1.4 : commence la séquence des lois à la loi [n]. Si l'option d'ordre était désactivée, elle est réactivée.
+     * Renvoie true si l'option d'ordre a été réactivée.
+     */
+    fun commencerALoi(context: Context, n: Int): Boolean {
+        val etaitAleatoire = !loisOrdonnees(context)
+        if (etaitAleatoire) synchronized(verrou) { prefs(context).edit().putBoolean(K_ORDRE, true).commit() }
+        modifier(context) { m, e, mode, now ->
+            m.commencerALoi(e, n, mode, LoiDuJour.jourLocal(), now)
+        }
+        return etaitAleatoire
+    }
+
+    /** Loi de départ de la séquence en cours (1 si aucune n'a été choisie). */
+    fun departLoi(context: Context): Int = etat(context).departLoi
 
     /** Nombre d'entrées de la catégorie pas encore vues dans le cycle courant. */
     fun restantesParCategorie(context: Context, etat: MoteurCycle.Etat, categorie: String): Int {

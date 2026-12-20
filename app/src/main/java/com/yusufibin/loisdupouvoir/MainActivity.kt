@@ -551,6 +551,10 @@ class MainActivity : AppCompatActivity() {
                 if (estJour) R.drawable.fond_verre_carte_active else R.drawable.fond_verre_carte
             )
             holder.partager.setOnClickListener { partagerLoi(loi) }
+            holder.commencer.setOnClickListener {
+                DepartLoi.confirmer(this@MainActivity, loi.numero) { rafraichirDonnees(); loisAdapter.notifyDataSetChanged() }
+            }
+            Animations.retourAppui(holder.commencer, 0.92f)
 
             val ouvert = loi.numero in loisOuvertes
             (holder.details.getTag(R.id.tag_animateur_hauteur) as? android.animation.ValueAnimator)?.cancel()
@@ -620,6 +624,7 @@ class MainActivity : AppCompatActivity() {
         val resume: TextView = v.findViewById(R.id.item_resume)
         val aujourdhui: TextView = v.findViewById(R.id.item_aujourdhui)
         val partager: View = v.findViewById(R.id.item_partager)
+        val commencer: View = v.findViewById(R.id.item_commencer)
         val details: View = v.findViewById(R.id.item_details)
         val chevron: TextView = v.findViewById(R.id.item_chevron)
     }

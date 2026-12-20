@@ -75,4 +75,16 @@
     <string name="toucher_pour_lire">Toucher pour lire</string>
     <string name="partage_conseil">[Conseil pratique · %1$s]\n%2$s\n\n— 48 Lois du Pouvoir</string>
     <string name="partage_conseil_attribue">[Conseil pratique · %1$s]\n%2$s\n— %3$s\n\n— 48 Lois du Pouvoir</string>
+    <!-- v1.4 -->
+    <string name="commencer_ici">Commencer ici</string>
+    <string name="commencer_a_la_loi">Commencer à la loi…</string>
+    <string name="depart_loi_desc">Séquence des lois en cours : à partir de la loi %1$d. Touchez pour choisir la loi de départ.</string>
+    <string name="depart_loi_choisir">Choisissez la loi de départ</string>
+    <string name="depart_loi_item">Loi %1$d · %2$s</string>
+    <string name="depart_loi_confirmer_titre">Commencer à la loi %1$d ?</string>
+    <string name="depart_loi_confirmer">La suite des lois repartira de la loi %1$d : loi %1$d, puis les suivantes jusqu\'à la 48, puis de la 1 jusqu\'à la %2$d. Les citations continuent leur progression normalement.</string>
+    <string name="depart_loi_confirmer_aujourdhui"> Aujourd\'hui, la loi %1$d sera affichée tout de suite.</string>
+    <string name="depart_loi_confirmer_ordre_off"> L\'option « Lois dans l\'ordre (1 → 48) » sera réactivée.</string>
+    <string name="depart_loi_ok">Commencer</string>
+    <string name="depart_loi_fait">Les lois repartent de la loi %1$d</string>
 </resources>

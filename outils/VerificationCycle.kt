@@ -355,6 +355,118 @@ fun main() {
         println("[v1.3 Business] " + business.size + " entrées Business, dont " + conseils + " conseils pratiques ; exemple de l'utilisateur présent mot pour mot : " + (if (exemple) "OK" else "ÉCHEC") + " ; total " + m.total + " entrées")
     }
 
+
+    // ===================== v1.4 : commencer à la loi N =====================
+    for (mode in MoteurCycle.MODES) {
+        for (n in listOf(1, 17, 48)) {
+            for (departAujourdhuiLoi in listOf(false, true)) {
+                val s = Simulateur(m, depart)
+                journal = null
+                s.mode = mode
+                m.changerMode(s.etat, mode, s.jour, s.maintenant, true)
+                // Avance jusqu'à un jour où l'entrée est une loi / une citation selon le cas.
+                var garde = 0
+                while ((s.aujourdhui.startsWith("L") != departAujourdhuiLoi) && garde < 400) { s.jourSuivant(); garde++ }
+                if (s.aujourdhui.startsWith("L") != departAujourdhuiLoi) continue
+                val ref = s.etat.copie()
+                val aujourdHuiEtaitLoi = s.aujourdhui.startsWith("L")
+                m.commencerALoi(s.etat, n, mode, s.jour, s.maintenant)
+                val attenduImmediat = aujourdHuiEtaitLoi || mode == MoteurCycle.LOIS_DABORD
+                val immediatOk = !attenduImmediat || s.aujourdhui == "L" + n
+                val aujourdHuiInchange = attenduImmediat || s.aujourdhui == ref.cleJour
+
+                val lois = ArrayList<Int>()
+                val citationsSeq = ArrayList<String>()
+                if (s.aujourdhui.startsWith("L")) lois.add(numeroLoi(s.aujourdhui)) else citationsSeq.add(s.aujourdhui)
+                val citationsRef = ArrayList<String>()
+                if (!ref.cleJour!!.startsWith("L")) citationsRef.add(ref.cleJour!!)
+                var refJour = s.jour
+                val refEtat = ref
+                var jours = 0
+                while (lois.size < 48 && jours < 6 * m.total) {
+                    val c = s.jourSuivant(); jours++
+                    if (c.startsWith("L")) lois.add(numeroLoi(c)) else citationsSeq.add(c)
+                    refJour++
+                    m.assurerAujourdhui(refEtat, mode, refJour, refJour * JOUR_MS, true)
+                    if (!refEtat.cleJour!!.startsWith("L")) citationsRef.add(refEtat.cleJour!!)
+                }
+                val attendu = (0 until 48).map { (n - 1 + it) % 48 + 1 }
+                val sequenceOk = lois == attendu
+                val sansRepet = lois.size == lois.toSet().size
+                // Citations : on prolonge les deux simulations sur un horizon fixe assez long pour
+                // contenir des citations dans tous les modes, puis on compare les suites de citations.
+                val horizon = 3 * m.total
+                while (jours < horizon) {
+                    val c = s.jourSuivant(); jours++
+                    if (!c.startsWith("L")) citationsSeq.add(c)
+                    refJour++
+                    m.assurerAujourdhui(refEtat, mode, refJour, refJour * JOUR_MS, true)
+                    if (!refEtat.cleJour!!.startsWith("L")) citationsRef.add(refEtat.cleJour!!)
+                }
+                // Si la citation du jour a été remplacée par la loi N (Lois d'abord), elle a déjà été
+                // affichée aujourd'hui : on la retire de la référence.
+                val citationRemplacee = attenduImmediat && !aujourdHuiEtaitLoi
+                if (citationRemplacee && citationsRef.isNotEmpty() && citationsRef[0] == ref.cleJour) citationsRef.removeAt(0)
+                val k = minOf(citationsSeq.size, citationsRef.size)
+                // Meme suite de citations ; seule sa position dans le calendrier peut etre decalee
+                // (jour du choix devenu loi, ou bloc de lois plus long apres redemarrage de la sequence).
+                var citationsOk = k > 0
+                for (i in 0 until k) if (citationsSeq[i] != citationsRef[i]) citationsOk = false
+                verifier(sequenceOk, "départ " + n + " mode " + mode + " : séquence " + lois.take(8))
+                verifier(sansRepet, "départ " + n + " mode " + mode + " : répétition de loi")
+                verifier(immediatOk && aujourdHuiInchange, "départ " + n + " mode " + mode + " : entrée du jour")
+                verifier(citationsOk, "départ " + n + " mode " + mode + " : citations modifiées")
+                println("[v1.4 départ loi " + n + " · " + mode + " · aujourd'hui = " + (if (aujourdHuiEtaitLoi) "loi" else "citation") + "] lois : " +
+                    lois.take(5).joinToString(" ") { "L" + it } + " … " + lois.takeLast(3).joinToString(" ") { "L" + it } + " (" + lois.size + ")" +
+                    " ; N…48,1…N-1 : " + (if (sequenceOk) "OK" else "ÉCHEC") + " ; sans répétition : " + (if (sansRepet) "OK" else "ÉCHEC") +
+                    " ; entrée du jour : " + (if (immediatOk && aujourdHuiInchange) "OK" else "ÉCHEC") +
+                    " ; citations identiques à la référence (même suite, éventuellement décalée) sur " + horizon + " jours (" + k + ") : " + (if (citationsOk) "OK" else "ÉCHEC"))
+            }
+        }
+    }
+
+    // Persistance : l'état avec séquence de lois est copié/restauré sans changer la suite
+    run {
+        val s = Simulateur(m, depart)
+        journal = null
+        repeat(10) { s.jourSuivant() }
+        m.commencerALoi(s.etat, 17, s.mode, s.jour, s.maintenant)
+        repeat(25) { s.jourSuivant() }
+        val copie = s.etat.copie()
+        val a = ArrayList<String>(); val b = ArrayList<String>()
+        var jour = s.jour
+        repeat(500) { s.jourSuivant(); a.add(s.aujourdhui) }
+        repeat(500) { jour++; m.assurerAujourdhui(copie, MoteurCycle.MELANGE, jour, jour * JOUR_MS, true); b.add(copie.cleJour!!) }
+        verifier(a == b && s.etat.loisSeq != null, "persistance séquence de lois")
+        println("[v1.4 persistance] séquence démarrée à la loi 17, état copié puis restauré : suite identique sur 500 jours : " + (if (a == b) "OK" else "ÉCHEC"))
+    }
+
+    // Après la séquence complète démarrée à N, la suivante repart de la loi 1, sans répétition dans chaque séquence
+    run {
+        val s = Simulateur(m, depart)
+        journal = null
+        s.mode = MoteurCycle.LOIS_DABORD
+        m.changerMode(s.etat, s.mode, s.jour, s.maintenant, true)
+        m.commencerALoi(s.etat, 30, s.mode, s.jour, s.maintenant)
+        val lois = ArrayList<Int>()
+        if (s.aujourdhui.startsWith("L")) lois.add(numeroLoi(s.aujourdhui))
+        repeat(3 * m.total) { val c = s.jourSuivant(); if (c.startsWith("L")) lois.add(numeroLoi(c)) }
+        var ok = true
+        var i = 0
+        var nb = 0
+        while (i + 48 <= lois.size) {
+            val bloc = lois.subList(i, i + 48)
+            if (bloc.toSet().size != 48) ok = false
+            if (nb == 0 && bloc.first() != 30) ok = false
+            if (nb > 0 && bloc.first() != 1) ok = false
+            nb++; i += 48
+        }
+        verifier(ok && nb >= 2, "après séquence démarrée à 30")
+        println("[v1.4 suite après séquence] départ 30, mode lois d'abord : " + nb + " séquences complètes de 48 lois, chacune sans répétition, les suivantes repartent de la loi 1 : " + (if (ok) "OK" else "ÉCHEC") +
+            " ; début : " + lois.take(4).joinToString(" ") { "L" + it } + " ; passage à la séquence suivante : " + lois.subList(46, 50).joinToString(" ") { "L" + it })
+    }
+
     println(if (erreurs == 0) "RÉSULTAT : TOUT EST OK" else "RÉSULTAT : " + erreurs + " ÉCHEC(S)")
     if (erreurs != 0) kotlin.system.exitProcess(1)
 }
+
