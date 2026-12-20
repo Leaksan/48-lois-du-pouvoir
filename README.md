@@ -36,3 +36,9 @@ Un workflow GitHub Actions (`.github/workflows/build.yml`) compile l'APK à chaq
 - **Catégories en pause** : les 48 lois et chaque thème de citations peuvent être mis en pause 1 jour, 1 semaine, 1 mois ou jusqu'à réactivation ; le temps restant est affiché. Les entrées en pause sont sautées puis reviennent.
 - L'état du cycle (entrées vues) est persisté ; à la mise à jour depuis la v1.1, l'état est reconstruit pour ne rien répéter.
 - Vérification anti-répétition : `outils/verifier_cycle.sh`.
+
+## v1.3 : ordre des lois, descriptions repliées, conseils business
+
+- Option **Lois dans l'ordre (1 → 48)** dans les Réglages, activée par défaut : les lois défilent de la Loi 1 à la Loi 48 dans tous les modes (en mode Mélangé, à leurs emplacements habituels). Désactivée, les lois suivent un ordre aléatoire fixe.
+- Dans l'application (carte du jour et liste des 48 lois), l'explication d'une loi est repliée par défaut et se déplie en la touchant. Le widget continue d'afficher le contenu complet.
+- Le thème **Business** contient 75 conseils pratiques (badge « ✦ CONSEIL PRATIQUE », signature « Conseil »), sans auteur sauf attribution réelle.

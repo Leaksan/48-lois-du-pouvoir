@@ -226,7 +226,8 @@ class RefletPastille(private val couleur: Int = Color.WHITE, private val intensi
         animateur = ValueAnimator.ofFloat(0f, 1f).apply {
             duration = 3600
             startDelay = delai
-            repeatCount = ValueAnimator.INFINITE
+            // v1.3 : quelques passages seulement, puis le reflet s'arrête (moins de CPU au repos).
+            repeatCount = 2
             repeatMode = ValueAnimator.RESTART
             interpolator = Animations.doux
             addUpdateListener {

@@ -28,9 +28,19 @@ data class Citation(
     val oeuvre: String,
     val theme: ThemeCitation,
     val astuce: String,
+    /** v1.3 : conseil pratique (thème Business) au lieu d'une citation. */
+    val conseil: Boolean = false,
 ) {
-    fun signatureAuteur(): String =
-        if (oeuvre.isNotBlank()) "— $auteur · $oeuvre" else "— $auteur"
+    fun signatureAuteur(): String = when {
+        conseil && auteur.isBlank() -> "Conseil"
+        conseil && oeuvre.isNotBlank() -> "Conseil · $auteur, $oeuvre"
+        conseil -> "Conseil · $auteur"
+        oeuvre.isNotBlank() -> "— $auteur · $oeuvre"
+        else -> "— $auteur"
+    }
+
+    /** Texte affiché : entre guillemets pour une citation, tel quel pour un conseil. */
+    fun texteAffiche(): String = if (conseil) texte else "« $texte »"
 }
 
 object Citations {
@@ -56,7 +66,8 @@ object Citations {
                         auteur = obj.getString("auteur"),
                         oeuvre = obj.optString("oeuvre", ""),
                         theme = ThemeCitation.depuisCle(obj.optString("theme", "philosophie")),
-                        astuce = obj.getString("astuce"),
+                        astuce = obj.optString("astuce", ""),
+                        conseil = obj.optBoolean("conseil", false),
                     )
                 )
             }

@@ -10,4 +10,12 @@ Entrées : 384 (lois 48, citations 336)
 [lois d'abord] suite du cycle : 36 lois puis 273 citations ; loi après la première citation : non ; cycle terminé avec 1 entrées
 [tout en pause] 394 jours, 1 fin(s) de cycle, répétitions = 0
 [persistance] état copié puis restauré : suite identique sur 400 jours : OK
+[v1.3 ordre ON · melange] lois dans l'ordre d'apparition : L9 L10 L11 L12 L13 L14 L15 L16 L17 L18 L19 L20 L21 L22 … ; strictement croissant : OK ; répétitions = 0
+[v1.3 ordre ON · lois_dabord] lois dans l'ordre d'apparition : L9 L10 L11 L12 L13 L14 L15 L16 L17 L18 L19 L20 L21 L22 … ; strictement croissant : OK ; répétitions = 0
+[v1.3 ordre ON · citations_dabord] lois dans l'ordre d'apparition : L10 L11 L12 L13 L14 L15 L16 L17 L18 L19 L20 L21 L22 L23 … ; strictement croissant : OK ; répétitions = 0
+[v1.3 ordre OFF · melange] lois dans l'ordre d'apparition : L43 L15 L20 L35 L21 L34 L47 L25 L12 L39 L33 L3 L2 L31 L29 L40 … (48 lois) ; ordre aléatoire : OK ; répétitions = 0
+[v1.3 ordre OFF · lois_dabord] lois dans l'ordre d'apparition : L43 L15 L20 L35 L21 L34 L47 L25 L12 L39 L33 L3 L2 L31 L29 L40 … (48 lois) ; ordre aléatoire : OK ; répétitions = 0
+[v1.3 bascule ordre] 301 bascules de l'option en cours de cycle (+ changements de mode et pauses), 3 fin(s) de cycle, répétitions = 0
+[v1.3 migration v1.2] état v1.2 : 82 entrées vues dont 16 lois (L1 L2 L3 L4 L5 L6 L7 L8 L9 L10 L11 L12 L13 L14 L15 L16) ; plus petite loi non vue : L17 ; lois ensuite : L17 L18 L19 L20 L21 L22 L23 L24 L25 L26 L27 L28 L29 L30 L31 L32 L33 L34 L35 L36 L37 L38 L39 L40 L41 L42 L43 L44 L45 L46 L47 L48 ; commence par la plus petite non vue : OK ; croissant : OK ; aucune répétition et cycle complet (384/384) : OK
+[v1.3 Business] 75 entrées Business, dont 75 conseils pratiques ; exemple de l'utilisateur présent mot pour mot : OK ; total 384 entrées
 RÉSULTAT : TOUT EST OK

@@ -67,4 +67,12 @@
     <string name="hero_info_mode">%1$s · suivante à 00h01</string>
     <string name="lire_plus">Lire la suite ▾</string>
     <string name="reduire">Réduire ▴</string>
+    <!-- v1.3 -->
+    <string name="pastille_conseil">✦ CONSEIL PRATIQUE</string>
+    <string name="option_ordre_lois">Lois dans l\'ordre (1 → 48)</string>
+    <string name="option_ordre_lois_desc_on">Activé : les lois défilent de la Loi 1 à la Loi 48, dans tous les modes.</string>
+    <string name="option_ordre_lois_desc_off">Désactivé : les lois défilent dans un ordre aléatoire.</string>
+    <string name="toucher_pour_lire">Toucher pour lire</string>
+    <string name="partage_conseil">[Conseil pratique · %1$s]\n%2$s\n\n— 48 Lois du Pouvoir</string>
+    <string name="partage_conseil_attribue">[Conseil pratique · %1$s]\n%2$s\n— %3$s\n\n— 48 Lois du Pouvoir</string>
 </resources>

@@ -49,7 +49,19 @@ class MoteurCycle(
         }
     }
 
-    private val loisEnOrdre: List<String> = ordreBase.filter { categorieDe[it] == CAT_LOIS }
+    /** Lois triées par numéro (1 → 48). */
+    val loisEnOrdre: List<String> = ordreBase.filter { categorieDe[it] == CAT_LOIS }
+        .sortedBy { it.substring(1).toIntOrNull() ?: 0 }
+
+    /**
+     * « Ordre aléatoire » (option désactivée) : les lois sont réparties dans un ordre fixe
+     * pseudo-aléatoire (même ordre pour tout le monde, stable d'un cycle à l'autre).
+     */
+    val loisAleatoires: List<String> = loisEnOrdre.shuffled(kotlin.random.Random(4802))
+
+    /** Option « Lois dans l'ordre (1 → 48) ». */
+    var loisOrdonnees: Boolean = true
+
     private val citationsEnOrdre: List<String> = ordreBase.filter { categorieDe[it] != CAT_LOIS }
 
     data class Etat(
@@ -89,19 +101,27 @@ class MoteurCycle(
     private fun premier(etat: Etat, liste: List<String>, ignorerPauses: Boolean, maintenant: Long): String? =
         liste.firstOrNull { admissible(etat, it, ignorerPauses, maintenant) }
 
-    private fun choisirDansListes(etat: Etat, mode: String, ignorerPauses: Boolean, maintenant: Long): String? =
-        when (mode) {
-            LOIS_DABORD -> premier(etat, loisEnOrdre, ignorerPauses, maintenant)
+    private fun choisirDansListes(etat: Etat, mode: String, ignorerPauses: Boolean, maintenant: Long, ordonnees: Boolean): String? {
+        val lois = if (ordonnees) loisEnOrdre else loisAleatoires
+        return when (mode) {
+            LOIS_DABORD -> premier(etat, lois, ignorerPauses, maintenant)
                 ?: premier(etat, citationsEnOrdre, ignorerPauses, maintenant)
             CITATIONS_DABORD -> premier(etat, citationsEnOrdre, ignorerPauses, maintenant)
-                ?: premier(etat, loisEnOrdre, ignorerPauses, maintenant)
-            else -> premier(etat, ordreBase, ignorerPauses, maintenant)
+                ?: premier(etat, lois, ignorerPauses, maintenant)
+            else -> {
+                // Mélangé : on garde les emplacements (1 loi tous les 8 jours) ; si l'emplacement
+                // suivant est une loi, on prend la prochaine loi selon l'option d'ordre.
+                val suivant = premier(etat, ordreBase, ignorerPauses, maintenant) ?: return null
+                if (categorieDe[suivant] == CAT_LOIS) premier(etat, lois, ignorerPauses, maintenant) ?: suivant
+                else suivant
+            }
         }
+    }
 
-    private fun choisir(etat: Etat, mode: String, maintenant: Long): String? {
-        choisirDansListes(etat, mode, false, maintenant)?.let { return it }
+    private fun choisir(etat: Etat, mode: String, maintenant: Long, ordonnees: Boolean): String? {
+        choisirDansListes(etat, mode, false, maintenant, ordonnees)?.let { return it }
         // Toutes les entrées restantes sont en pause : on ignore les pauses.
-        return choisirDansListes(etat, mode, true, maintenant)
+        return choisirDansListes(etat, mode, true, maintenant, ordonnees)
     }
 
     private fun enregistrer(etat: Etat, cle: String) {
@@ -110,53 +130,53 @@ class MoteurCycle(
         etat.vus.add(cle)
     }
 
-    private fun nouveauJour(etat: Etat, mode: String, jour: Long, maintenant: Long) {
+    private fun nouveauJour(etat: Etat, mode: String, jour: Long, maintenant: Long, ordonnees: Boolean) {
         etat.jour = jour
         etat.montresAujourdhui.clear()
         etat.cleJour = null
-        var choix = choisir(etat, mode, maintenant)
+        var choix = choisir(etat, mode, maintenant, ordonnees)
         if (choix == null) {
             // Cycle terminé : toutes les entrées ont été montrées.
             etat.cycle += 1
             etat.vus.clear()
-            choix = choisir(etat, mode, maintenant) ?: ordreBase.first()
+            choix = choisir(etat, mode, maintenant, ordonnees) ?: ordreBase.first()
         }
         enregistrer(etat, choix)
     }
 
     /** Recalcule l'entrée du jour si nécessaire (nouveau jour, pause de l'entrée affichée…). */
-    fun assurerAujourdhui(etat: Etat, mode: String, jour: Long, maintenant: Long) {
+    fun assurerAujourdhui(etat: Etat, mode: String, jour: Long, maintenant: Long, ordonnees: Boolean = true) {
         nettoyerPauses(etat, maintenant)
         val actuelle = etat.cleJour
         if (etat.jour != jour || actuelle == null || actuelle !in categorieDe) {
-            nouveauJour(etat, mode, jour, maintenant)
+            nouveauJour(etat, mode, jour, maintenant, ordonnees)
             return
         }
         // L'entrée du jour vient d'être mise en pause : on la remplace si une autre est disponible.
         if (enPause(etat, categorieDe.getValue(actuelle), maintenant)) {
-            val autre = choisirDansListes(etat, mode, false, maintenant)
+            val autre = choisirDansListes(etat, mode, false, maintenant, ordonnees)
             if (autre != null && autre != actuelle) enregistrer(etat, autre)
         }
     }
 
     /** Changement de mode : l'entrée du jour est rechoisie selon le nouveau mode. */
-    fun changerMode(etat: Etat, nouveauMode: String, jour: Long, maintenant: Long) {
+    fun changerMode(etat: Etat, nouveauMode: String, jour: Long, maintenant: Long, ordonnees: Boolean = true) {
         if (etat.jour != jour || etat.cleJour == null) {
-            nouveauJour(etat, nouveauMode, jour, maintenant)
+            nouveauJour(etat, nouveauMode, jour, maintenant, ordonnees)
             return
         }
         nettoyerPauses(etat, maintenant)
-        val choix = choisir(etat, nouveauMode, maintenant)
+        val choix = choisir(etat, nouveauMode, maintenant, ordonnees)
         if (choix != null) enregistrer(etat, choix)
     }
 
-    fun mettreEnPause(etat: Etat, categorie: String, fin: Long, mode: String, jour: Long, maintenant: Long) {
+    fun mettreEnPause(etat: Etat, categorie: String, fin: Long, mode: String, jour: Long, maintenant: Long, ordonnees: Boolean = true) {
         etat.pauses[categorie] = fin
-        assurerAujourdhui(etat, mode, jour, maintenant)
+        assurerAujourdhui(etat, mode, jour, maintenant, ordonnees)
         // Si l'entrée du jour est dans la catégorie mise en pause, la remplacer si possible.
         val actuelle = etat.cleJour
         if (actuelle != null && categorieDe[actuelle] == categorie) {
-            val autre = choisirDansListes(etat, mode, false, maintenant)
+            val autre = choisirDansListes(etat, mode, false, maintenant, ordonnees)
             if (autre != null && autre != actuelle) enregistrer(etat, autre)
         }
     }

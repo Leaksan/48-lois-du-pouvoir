@@ -41,6 +41,18 @@ object Cycle {
         }
     }
 
+    private const val K_ORDRE = "lois_ordonnees"
+
+    /** Option « Lois dans l'ordre (1 → 48) », activée par défaut. */
+    fun loisOrdonnees(context: Context): Boolean = prefs(context).getBoolean(K_ORDRE, true)
+
+    fun definirLoisOrdonnees(context: Context, valeur: Boolean) {
+        synchronized(verrou) { prefs(context).edit().putBoolean(K_ORDRE, valeur).commit() }
+        modifier(context) { m, e, mode, now ->
+            m.changerMode(e, mode, LoiDuJour.jourLocal(), now, valeur)
+        }
+    }
+
     private fun prefs(context: Context) =
         context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
@@ -91,6 +103,7 @@ object Cycle {
             val e = charger(context, jour)
             val avant = serial(e)
             val mode = mode(context)
+            m.loisOrdonnees = loisOrdonnees(context)
             val r = bloc(m, e, mode, System.currentTimeMillis())
             if (serial(e) != avant || prefs(context).getString(K_ETAT, null) == null) sauver(context, e)
             r
@@ -101,12 +114,12 @@ object Cycle {
 
     /** Clé de l'entrée du jour (la calcule et la mémorise si besoin). */
     fun cleDuJour(context: Context): String = modifier(context) { m, e, mode, now ->
-        m.assurerAujourdhui(e, mode, LoiDuJour.jourLocal(), now)
+        m.assurerAujourdhui(e, mode, LoiDuJour.jourLocal(), now, m.loisOrdonnees)
         e.cleJour ?: m.ordreBase.first()
     }
 
     fun etat(context: Context): MoteurCycle.Etat = modifier(context) { m, e, mode, now ->
-        m.assurerAujourdhui(e, mode, LoiDuJour.jourLocal(), now)
+        m.assurerAujourdhui(e, mode, LoiDuJour.jourLocal(), now, m.loisOrdonnees)
         e.copie()
     }
 
@@ -116,13 +129,13 @@ object Cycle {
             prefs(context).edit().putString(K_MODE, mode).commit()
         }
         modifier(context) { m, e, _, now ->
-            m.changerMode(e, mode, LoiDuJour.jourLocal(), now)
+            m.changerMode(e, mode, LoiDuJour.jourLocal(), now, m.loisOrdonnees)
         }
     }
 
     /** Met une catégorie en pause jusqu'à [fin] (Long.MAX_VALUE = jusqu'à réactivation). */
     fun mettreEnPause(context: Context, categorie: String, fin: Long) = modifier(context) { m, e, mode, now ->
-        m.mettreEnPause(e, categorie, fin, mode, LoiDuJour.jourLocal(), now)
+        m.mettreEnPause(e, categorie, fin, mode, LoiDuJour.jourLocal(), now, m.loisOrdonnees)
     }
 
     fun reactiver(context: Context, categorie: String) = modifier(context) { m, e, _, _ ->

@@ -220,6 +220,141 @@ fun main() {
         println("[persistance] état copié puis restauré : suite identique sur 400 jours : " + if (a == b) "OK" else "ÉCHEC")
     }
 
+
+    // ===================== v1.3 =====================
+    fun numeroLoi(c: String) = c.substring(1).toInt()
+
+    // 9. Option « Lois dans l'ordre » activée : numéros de lois strictement croissants dans chaque mode
+    for (mode in MoteurCycle.MODES) {
+        val s = Simulateur(m, depart)
+        journal = null
+        var ord = true
+        s.mode = mode
+        m.changerMode(s.etat, mode, s.jour, s.maintenant, true)
+        val suivi = Suivi(m, s); journal = suivi
+        suivi.noter(s.aujourdhui)
+        val loisVues = ArrayList<Int>()
+        var cycle = s.etat.cycle
+        var ordreOk = true
+        var cyclesControles = 0
+        repeat(2 * m.total + 30) {
+            val c = s.jourSuivant(); suivi.noter(c)
+            if (s.etat.cycle != cycle) { cycle = s.etat.cycle; loisVues.clear(); cyclesControles++ ; if (c.startsWith("L")) loisVues.add(numeroLoi(c)); return@repeat }
+            if (c.startsWith("L") && c != suivi.sequence.dropLast(1).lastOrNull()) {
+                val n = numeroLoi(c)
+                if (loisVues.isNotEmpty() && n <= loisVues.last()) ordreOk = false
+                if (n !in loisVues) loisVues.add(n)
+            }
+        }
+        suivi.bilan("ordre " + mode)
+        verifier(ordreOk, "lois pas en ordre croissant en mode " + mode)
+        val loisSeq = suivi.sequence.filter { it.startsWith("L") }.distinct()
+        println("[v1.3 ordre ON · " + mode + "] lois dans l'ordre d'apparition : " + loisSeq.take(14).joinToString(" ") +
+            " … ; strictement croissant : " + (if (ordreOk) "OK" else "ÉCHEC") + " ; répétitions = " + suivi.repetitions)
+        ord = ord
+    }
+
+    // 10. Option désactivée : ordre aléatoire des lois (différent de 1 → 48), toujours sans répétition
+    for (mode in listOf(MoteurCycle.MELANGE, MoteurCycle.LOIS_DABORD)) {
+        val s = Simulateur(m, depart)
+        journal = null
+        s.mode = mode
+        m.changerMode(s.etat, mode, s.jour, s.maintenant, false)
+        val suivi = Suivi(m, s); journal = suivi
+        suivi.noter(s.aujourdhui)
+        var cycle = s.etat.cycle
+        val loisCycle = ArrayList<Int>()
+        val parCycle = ArrayList<List<Int>>()
+        repeat(2 * m.total + 10) {
+            s.jour++
+            m.assurerAujourdhui(s.etat, s.mode, s.jour, s.maintenant, false)
+            val c = s.aujourdhui; suivi.noter(c)
+            if (s.etat.cycle != cycle) { cycle = s.etat.cycle; parCycle.add(ArrayList(loisCycle)); loisCycle.clear() }
+            if (c.startsWith("L") && numeroLoi(c) !in loisCycle) loisCycle.add(numeroLoi(c))
+        }
+        suivi.bilan("aléatoire " + mode)
+        val complet = parCycle.firstOrNull { it.size >= 40 } ?: emptyList()
+        val croissant = complet.zipWithNext().all { it.first < it.second }
+        verifier(!croissant && complet.isNotEmpty(), "ordre aléatoire identique à l'ordre croissant en mode " + mode)
+        println("[v1.3 ordre OFF · " + mode + "] lois dans l'ordre d'apparition : " + complet.take(16).joinToString(" ") { "L" + it } +
+            " … (" + complet.size + " lois) ; ordre aléatoire : " + (if (!croissant) "OK" else "ÉCHEC") + " ; répétitions = " + suivi.repetitions)
+    }
+
+    // 11. Basculer l'option en cours de cycle (et changer de mode, et pauses) : jamais de répétition
+    run {
+        val rnd = Random(1348)
+        val s = Simulateur(m, depart)
+        journal = null
+        var ordonnees = true
+        val suivi = Suivi(m, s); journal = suivi
+        suivi.noter(s.aujourdhui)
+        var bascules = 0
+        repeat(3 * m.total) {
+            if (rnd.nextInt(4) == 0) {
+                ordonnees = !ordonnees; bascules++
+                val avant = s.aujourdhui
+                m.changerMode(s.etat, s.mode, s.jour, s.maintenant, ordonnees)
+                if (s.aujourdhui != avant) suivi.noter(s.aujourdhui)
+            }
+            if (rnd.nextInt(6) == 0) { s.mode = MoteurCycle.MODES[rnd.nextInt(3)]; m.changerMode(s.etat, s.mode, s.jour, s.maintenant, ordonnees); suivi.noter(s.aujourdhui) }
+            if (rnd.nextInt(25) == 0) { s.pause("lois", 5) ; suivi.noter(s.aujourdhui) }
+            s.jour++
+            m.assurerAujourdhui(s.etat, s.mode, s.jour, s.maintenant, ordonnees)
+            suivi.noter(s.aujourdhui)
+        }
+        suivi.bilan("bascule ordre")
+        println("[v1.3 bascule ordre] " + bascules + " bascules de l'option en cours de cycle (+ changements de mode et pauses), " +
+            suivi.cyclesTermines + " fin(s) de cycle, répétitions = " + suivi.repetitions)
+    }
+
+    // 12. Migration depuis la v1.2 : l'état sauvegardé est conservé, la prochaine loi est la plus petite non vue
+    run {
+        // Utilisateur v1.2 en mode Mélangé, puis lois mises en pause un moment (certaines lois sautées), etc.
+        val s = Simulateur(m, depart)
+        journal = null
+        s.changerMode(MoteurCycle.LOIS_DABORD)
+        repeat(5) { s.jourSuivant() }
+        s.pause("lois", 10)
+        repeat(10) { s.jourSuivant() }
+        s.jourSuivant()
+        // État « v1.2 » = copie de l'état persisté ; en v1.3 l'option est activée par défaut.
+        val etatV12 = s.etat.copie()
+        val loisVues = m.loisEnOrdre.filter { it in etatV12.vus }
+        val plusPetiteNonVue = m.loisEnOrdre.first { it !in etatV12.vus }
+        val e = etatV12.copie()
+        var jour = s.jour
+        val suite = ArrayList<String>()
+        val loisApres = ArrayList<Int>()
+        val cycle = e.cycle
+        while (true) {
+            jour++
+            m.assurerAujourdhui(e, MoteurCycle.LOIS_DABORD, jour, jour * JOUR_MS, true)
+            if (e.cycle != cycle) break
+            suite.add(e.cleJour!!)
+            if (e.cleJour!!.startsWith("L") && numeroLoi(e.cleJour!!) !in loisApres) loisApres.add(numeroLoi(e.cleJour!!))
+        }
+        val croissant = loisApres.zipWithNext().all { it.first < it.second }
+        val commence = loisApres.firstOrNull() == numeroLoi(plusPetiteNonVue)
+        val toutesVues = e.let { true } && (suite.toSet() + etatV12.vus).size == m.total
+        val pasDeRepet = suite.size == suite.toSet().size && suite.none { it in etatV12.vus }
+        verifier(croissant && commence && toutesVues && pasDeRepet, "migration v1.2 -> v1.3")
+        println("[v1.3 migration v1.2] état v1.2 : " + etatV12.vus.size + " entrées vues dont " + loisVues.size + " lois (" +
+            loisVues.joinToString(" ") + ") ; plus petite loi non vue : " + plusPetiteNonVue +
+            " ; lois ensuite : " + loisApres.joinToString(" ") { "L" + it } + " ; commence par la plus petite non vue : " + (if (commence) "OK" else "ÉCHEC") +
+            " ; croissant : " + (if (croissant) "OK" else "ÉCHEC") + " ; aucune répétition et cycle complet (" + (suite.toSet() + etatV12.vus).size + "/" + m.total + ") : " + (if (pasDeRepet && toutesVues) "OK" else "ÉCHEC"))
+    }
+
+    // 13. Contenu Business : 75 conseils pratiques, ids inchangés
+    run {
+        val json = File("app/src/main/assets/citations.json").readText()
+        val objets = json.split("{").drop(1).map { it.substringBefore("}") }
+        val business = objets.filter { it.contains("\"theme\": \"business\"") }
+        val conseils = business.count { it.contains("\"conseil\": true") }
+        val exemple = business.any { it.contains("Économise toujours 60 % de ce que tu gagnes. Les 40 % restants servent aux besoins du quotidien et aux distractions.") }
+        verifier(business.size >= 75 && conseils == business.size && exemple, "contenu Business")
+        println("[v1.3 Business] " + business.size + " entrées Business, dont " + conseils + " conseils pratiques ; exemple de l'utilisateur présent mot pour mot : " + (if (exemple) "OK" else "ÉCHEC") + " ; total " + m.total + " entrées")
+    }
+
     println(if (erreurs == 0) "RÉSULTAT : TOUT EST OK" else "RÉSULTAT : " + erreurs + " ÉCHEC(S)")
     if (erreurs != 0) kotlin.system.exitProcess(1)
 }

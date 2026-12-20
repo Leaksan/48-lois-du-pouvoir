@@ -54,6 +54,7 @@ class ReglagesActivity : AppCompatActivity() {
         Animations.retourAppui(retour)
 
         construireModes()
+        construireOptionOrdreLois()
         construireCategories()
         rafraichirModes(false)
         rafraichirCategories(false)
@@ -139,6 +140,26 @@ class ReglagesActivity : AppCompatActivity() {
                 }.start()
             }
         }
+    }
+
+    private fun construireOptionOrdreLois() {
+        val ligne = findViewById<View>(R.id.option_ordre_lois)
+        val basculer = View.OnClickListener {
+            Cycle.definirLoisOrdonnees(this, !Cycle.loisOrdonnees(this))
+            MiseAJourQuotidienne.rafraichirWidgets(this)
+            rafraichirOptionOrdreLois(true)
+            rafraichirCycle()
+        }
+        ligne.setOnClickListener(basculer)
+        Animations.retourAppui(ligne, 0.975f)
+        rafraichirOptionOrdreLois(false)
+    }
+
+    private fun rafraichirOptionOrdreLois(animer: Boolean) {
+        val actif = Cycle.loisOrdonnees(this)
+        findViewById<InterrupteurAnime>(R.id.option_ordre_lois_interrupteur).definir(actif, animer)
+        findViewById<TextView>(R.id.option_ordre_lois_desc).text =
+            getString(if (actif) R.string.option_ordre_lois_desc_on else R.string.option_ordre_lois_desc_off)
     }
 
     // ---------- Catégories ----------

@@ -52,10 +52,14 @@ class LoiWidgetProvider : AppWidgetProvider() {
                     vues.setTextViewText(R.id.widget_titre, loi.titre)
                     vues.setViewVisibility(R.id.widget_auteur, View.GONE)
                     vues.setTextViewText(R.id.widget_resume, loi.resume)
+                    vues.setViewVisibility(R.id.widget_resume, View.VISIBLE)
                 }
                 is EntreeDuJour.EntreeCitation -> {
                     val c = entree.citation
-                    vues.setTextViewText(R.id.widget_pastille_source, context.getString(R.string.pastille_citation))
+                    vues.setTextViewText(
+                        R.id.widget_pastille_source,
+                        context.getString(if (c.conseil) R.string.pastille_conseil else R.string.pastille_citation)
+                    )
                     vues.setInt(R.id.widget_pastille_source, "setBackgroundResource", R.drawable.pastille_citation)
                     vues.setTextColor(R.id.widget_pastille_source, ContextCompat.getColor(context, R.color.violet_citation))
 
@@ -63,10 +67,11 @@ class LoiWidgetProvider : AppWidgetProvider() {
                     vues.setInt(R.id.widget_pastille_secondaire, "setBackgroundResource", c.theme.pastilleRes)
                     vues.setTextColor(R.id.widget_pastille_secondaire, ContextCompat.getColor(context, c.theme.couleurTexteRes))
 
-                    vues.setTextViewText(R.id.widget_titre, "«\u00A0" + c.texte + "\u00A0»")
+                    vues.setTextViewText(R.id.widget_titre, c.texteAffiche())
                     vues.setViewVisibility(R.id.widget_auteur, View.VISIBLE)
                     vues.setTextViewText(R.id.widget_auteur, c.signatureAuteur())
                     vues.setTextViewText(R.id.widget_resume, c.astuce)
+                    vues.setViewVisibility(R.id.widget_resume, if (c.conseil) View.GONE else View.VISIBLE)
                 }
             }
 

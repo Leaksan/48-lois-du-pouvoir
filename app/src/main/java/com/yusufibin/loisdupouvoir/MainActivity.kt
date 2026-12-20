@@ -45,7 +45,9 @@ class MainActivity : AppCompatActivity() {
 
     private var premiereAffichage = true
     private var derniereCleJour: String? = null
-    private val loisRepliees = HashSet<Int>()
+    private val loisOuvertes = HashSet<Int>()
+    private var heroLoiOuverte: Int? = null
+    private var heroLoiAffichee: Int? = null
     private val reflets = ArrayList<RefletPastille>()
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -320,6 +322,7 @@ class MainActivity : AppCompatActivity() {
                 heroAuteur.visibility = View.GONE
                 heroAstuceLabel.text = "PRINCIPE & APPLICATION"
                 heroAstuce.text = loi.resume
+                configurerRepliHero(loi.numero)
                 boutonPartager.setOnClickListener { partagerLoi(loi) }
 
                 wSource.text = getString(R.string.pastille_lois)
@@ -342,11 +345,13 @@ class MainActivity : AppCompatActivity() {
                 heroSecondaire.setBackgroundResource(c.theme.pastilleRes)
                 heroSecondaire.setTextColor(ContextCompat.getColor(this, c.theme.couleurTexteRes))
 
-                heroTitre.text = "«\u00A0${c.texte}\u00A0»"
+                heroTitre.text = c.texteAffiche()
                 heroAuteur.visibility = View.VISIBLE
                 heroAuteur.text = c.signatureAuteur()
                 heroAstuceLabel.text = getString(R.string.astuce_label)
                 heroAstuce.text = c.astuce
+                configurerRepliHero(null)
+                afficherConseilHero(c)
                 boutonPartager.setOnClickListener { partagerCitation(c) }
 
                 wSource.text = getString(R.string.pastille_citation)
@@ -355,7 +360,7 @@ class MainActivity : AppCompatActivity() {
                 wSecondaire.text = getString(c.theme.labelRes)
                 wSecondaire.setBackgroundResource(c.theme.pastilleRes)
                 wSecondaire.setTextColor(ContextCompat.getColor(this, c.theme.couleurTexteRes))
-                wTitre.text = "«\u00A0${c.texte}\u00A0»"
+                wTitre.text = c.texteAffiche()
                 wAuteur.visibility = View.VISIBLE
                 wAuteur.text = c.signatureAuteur()
                 wResume.text = c.astuce
@@ -434,6 +439,64 @@ class MainActivity : AppCompatActivity() {
         citationsAdapter.soumettre(filtrees)
     }
 
+    /** v1.3 : badges et blocs pour un conseil pratique (Business). */
+    private fun afficherConseilHero(c: Citation) {
+        val heroSource = findViewById<TextView>(R.id.hero_pastille_source)
+        val wSource = findViewById<TextView>(R.id.widget_pastille_source)
+        if (c.conseil) {
+            heroSource.text = getString(R.string.pastille_conseil)
+            wSource.text = getString(R.string.pastille_conseil)
+            findViewById<View>(R.id.hero_astuce_bloc).visibility = View.GONE
+            findViewById<View>(R.id.widget_resume).visibility = View.GONE
+        } else {
+            findViewById<View>(R.id.widget_resume).visibility = View.VISIBLE
+        }
+    }
+
+    /**
+     * v1.3 : sur la carte du jour, l'explication d'une loi est repliée par défaut et se déplie
+     * en touchant le bloc « PRINCIPE & APPLICATION ». Pour une citation, le bloc reste affiché.
+     */
+    private fun configurerRepliHero(numeroLoi: Int?) {
+        val bloc = findViewById<View>(R.id.hero_astuce_bloc)
+        val texte = findViewById<View>(R.id.hero_astuce)
+        val chevron = findViewById<TextView>(R.id.hero_chevron)
+        val indice = findViewById<View>(R.id.hero_astuce_indice)
+        bloc.visibility = View.VISIBLE
+        (texte.getTag(R.id.tag_animateur_hauteur) as? android.animation.ValueAnimator)?.cancel()
+        texte.layoutParams.height = ViewGroup.LayoutParams.WRAP_CONTENT
+        texte.alpha = 1f
+        if (numeroLoi == null) {
+            texte.visibility = View.VISIBLE
+            chevron.visibility = View.GONE
+            indice.visibility = View.GONE
+            bloc.setOnClickListener(null)
+            bloc.isClickable = false
+            return
+        }
+        if (heroLoiAffichee != numeroLoi) {
+            heroLoiOuverte = null
+            heroLoiAffichee = numeroLoi
+        }
+        val ouvert = heroLoiOuverte == numeroLoi
+        texte.visibility = if (ouvert) View.VISIBLE else View.GONE
+        chevron.visibility = View.VISIBLE
+        chevron.rotation = if (ouvert) 0f else -90f
+        indice.visibility = if (ouvert) View.GONE else View.VISIBLE
+        bloc.isClickable = true
+        Animations.retourAppui(bloc, 0.98f)
+        bloc.setOnClickListener {
+            val ouvrir = heroLoiOuverte != numeroLoi
+            heroLoiOuverte = if (ouvrir) numeroLoi else null
+            Animations.deplier(texte, ouvrir)
+            indice.visibility = if (ouvrir) View.GONE else View.VISIBLE
+            if (Animations.actives(this)) {
+                chevron.animate().rotation(if (ouvrir) 0f else -90f).setDuration(300)
+                    .setInterpolator(Animations.doux).start()
+            } else chevron.rotation = if (ouvrir) 0f else -90f
+        }
+    }
+
     private fun partagerLoi(loi: Loi) {
         val texte = getString(R.string.partage_loi, loi.numero, loi.titre, loi.resume)
         envoyerPartage(texte)
@@ -441,6 +504,15 @@ class MainActivity : AppCompatActivity() {
 
     private fun partagerCitation(c: Citation) {
         val themeLabel = getString(c.theme.labelRes)
+        if (c.conseil) {
+            val t = if (c.auteur.isBlank()) getString(R.string.partage_conseil, themeLabel, c.texte)
+            else getString(
+                R.string.partage_conseil_attribue, themeLabel, c.texte,
+                if (c.oeuvre.isNotBlank()) "${c.auteur}, ${c.oeuvre}" else c.auteur
+            )
+            envoyerPartage(t)
+            return
+        }
         val source = if (c.oeuvre.isNotBlank()) "${c.auteur} (${c.oeuvre})" else c.auteur
         val texte = getString(R.string.partage_citation, themeLabel, c.texte, source, c.astuce)
         envoyerPartage(texte)
@@ -480,15 +552,15 @@ class MainActivity : AppCompatActivity() {
             )
             holder.partager.setOnClickListener { partagerLoi(loi) }
 
-            val ouvert = loi.numero !in loisRepliees
+            val ouvert = loi.numero in loisOuvertes
             (holder.details.getTag(R.id.tag_animateur_hauteur) as? android.animation.ValueAnimator)?.cancel()
             holder.details.visibility = if (ouvert) View.VISIBLE else View.GONE
             holder.details.alpha = 1f
             holder.details.layoutParams.height = ViewGroup.LayoutParams.WRAP_CONTENT
             holder.chevron.rotation = if (ouvert) 0f else -90f
             holder.carte.setOnClickListener {
-                val maintenantOuvert = loi.numero in loisRepliees
-                if (maintenantOuvert) loisRepliees.remove(loi.numero) else loisRepliees.add(loi.numero)
+                val maintenantOuvert = loi.numero !in loisOuvertes
+                if (maintenantOuvert) loisOuvertes.add(loi.numero) else loisOuvertes.remove(loi.numero)
                 Animations.deplier(holder.details, maintenantOuvert)
                 if (Animations.actives(this@MainActivity)) {
                     holder.chevron.animate().rotation(if (maintenantOuvert) 0f else -90f).setDuration(300)
@@ -526,9 +598,11 @@ class MainActivity : AppCompatActivity() {
             holder.pastilleTheme.text = getString(c.theme.labelRes)
             holder.pastilleTheme.setBackgroundResource(c.theme.pastilleRes)
             holder.pastilleTheme.setTextColor(ContextCompat.getColor(this@MainActivity, c.theme.couleurTexteRes))
-            holder.texte.text = "«\u00A0${c.texte}\u00A0»"
+            holder.texte.text = c.texteAffiche()
             holder.auteur.text = c.signatureAuteur()
             holder.astuce.text = c.astuce
+            (holder.astuce.parent as View).visibility = if (c.conseil) View.GONE else View.VISIBLE
+            holder.pastilleSource.text = getString(if (c.conseil) R.string.pastille_conseil else R.string.pastille_citation)
             holder.aujourdhui.visibility = if (estJour) View.VISIBLE else View.GONE
             holder.carte.setBackgroundResource(
                 if (estJour) R.drawable.fond_verre_carte_active else R.drawable.fond_verre_carte
@@ -552,6 +626,7 @@ class MainActivity : AppCompatActivity() {
 
     private class CitationVH(v: View) : RecyclerView.ViewHolder(v) {
         val carte: View = v.findViewById(R.id.carte_citation)
+        val pastilleSource: TextView = v.findViewById(R.id.citation_pastille_source)
         val pastilleTheme: TextView = v.findViewById(R.id.citation_pastille_theme)
         val texte: TextView = v.findViewById(R.id.citation_texte)
         val auteur: TextView = v.findViewById(R.id.citation_auteur)
