@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">48 Lois du Pouvoir</string>
+    <string name="loi_numero">Loi n°%1$d</string>
+    <string name="loi_du_jour">Loi du jour</string>
+    <string name="aujourdhui">Aujourd\'hui</string>
+    <string name="toutes_les_lois">Les 48 lois</string>
+    <string name="partager">Partager</string>
+    <string name="partager_via">Partager la loi du jour</string>
+    <string name="partage_texte">Loi n°%1$d — %2$s\n\n%3$s\n\n— 48 Lois du Pouvoir</string>
+    <string name="astuce_widget_titre">Ajouter le widget</string>
+    <string name="astuce_widget">Restez appuyé sur un espace vide de votre écran d\'accueil, touchez « Widgets », cherchez « 48 Lois du Pouvoir », puis faites glisser le widget où vous voulez. Vous pouvez le redimensionner, et un appui dessus ouvre l\'application.</string>
+    <string name="widget_description">Affiche chaque jour une des 48 lois du pouvoir.</string>
+    <string name="apercu_numero">Loi n°1</string>
+    <string name="apercu_titre">Ne surpassez jamais votre maître</string>
+    <string name="apercu_resume">Montrez votre talent sans éclipser celui qui vous a placé là.</string>
+</resources>
