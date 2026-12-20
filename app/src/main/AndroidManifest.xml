@@ -43,6 +43,7 @@
             android:exported="false">
             <intent-filter>
                 <action android:name="com.yusufibin.loisdupouvoir.MISE_A_JOUR_MINUIT" />
+                <action android:name="com.yusufibin.loisdupouvoir.RAFRAICHIR_PERIODIQUE" />
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
                 <action android:name="android.intent.action.TIME_SET" />

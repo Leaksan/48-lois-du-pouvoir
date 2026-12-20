@@ -103,6 +103,11 @@ class LoiWidgetProvider : AppWidgetProvider() {
             )
             vues.setOnClickPendingIntent(R.id.widget_racine, pi)
 
+            // v1.5 : marqueur qui change à chaque rafraîchissement, pour que le lanceur réapplique la vue.
+            vues.setContentDescription(
+                R.id.widget_racine,
+                (Cycle.cleDuJour(context)) + " · " + LoiDuJour.jourLocal() + " · " + System.currentTimeMillis()
+            )
             mgr.updateAppWidget(id, vues)
         }
     }
