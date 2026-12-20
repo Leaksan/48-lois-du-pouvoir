@@ -7,9 +7,11 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import android.util.TypedValue
+import android.view.View
 import android.widget.RemoteViews
+import androidx.core.content.ContextCompat
 
-/** Widget d'écran d'accueil qui affiche la loi du jour. */
+/** Widget d'écran d'accueil Liquid Glass affichant l'entrée du jour (Loi ou Citation). */
 class LoiWidgetProvider : AppWidgetProvider() {
 
     override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
@@ -28,17 +30,45 @@ class LoiWidgetProvider : AppWidgetProvider() {
     }
 
     override fun onDisabled(context: Context) {
-        // Plus aucun widget : on laisse l'alarme, elle est sans effet notable et sera reprogrammée.
+        // L'alarme reste inoffensive et sera reprogrammée au prochain widget.
     }
 
     companion object {
         fun mettreAJour(context: Context, mgr: AppWidgetManager, id: Int) {
-            val loi = LoiDuJour.loiDuJour()
+            val entree = LoiDuJour.entreeDuJour(context)
             val vues = RemoteViews(context.packageName, R.layout.widget_loi)
 
-            vues.setTextViewText(R.id.widget_numero, context.getString(R.string.loi_numero, loi.numero))
-            vues.setTextViewText(R.id.widget_titre, loi.titre)
-            vues.setTextViewText(R.id.widget_resume, loi.resume)
+            when (entree) {
+                is EntreeDuJour.EntreeLoi -> {
+                    val loi = entree.loi
+                    vues.setTextViewText(R.id.widget_pastille_source, context.getString(R.string.pastille_lois))
+                    vues.setInt(R.id.widget_pastille_source, "setBackgroundResource", R.drawable.pastille_lois)
+                    vues.setTextColor(R.id.widget_pastille_source, ContextCompat.getColor(context, R.color.or_doux))
+
+                    vues.setTextViewText(R.id.widget_pastille_secondaire, context.getString(R.string.loi_numero, loi.numero))
+                    vues.setInt(R.id.widget_pastille_secondaire, "setBackgroundResource", R.drawable.pastille_neutre)
+                    vues.setTextColor(R.id.widget_pastille_secondaire, ContextCompat.getColor(context, R.color.texte_principal))
+
+                    vues.setTextViewText(R.id.widget_titre, loi.titre)
+                    vues.setViewVisibility(R.id.widget_auteur, View.GONE)
+                    vues.setTextViewText(R.id.widget_resume, loi.resume)
+                }
+                is EntreeDuJour.EntreeCitation -> {
+                    val c = entree.citation
+                    vues.setTextViewText(R.id.widget_pastille_source, context.getString(R.string.pastille_citation))
+                    vues.setInt(R.id.widget_pastille_source, "setBackgroundResource", R.drawable.pastille_citation)
+                    vues.setTextColor(R.id.widget_pastille_source, ContextCompat.getColor(context, R.color.violet_citation))
+
+                    vues.setTextViewText(R.id.widget_pastille_secondaire, context.getString(c.theme.labelRes))
+                    vues.setInt(R.id.widget_pastille_secondaire, "setBackgroundResource", c.theme.pastilleRes)
+                    vues.setTextColor(R.id.widget_pastille_secondaire, ContextCompat.getColor(context, c.theme.couleurTexteRes))
+
+                    vues.setTextViewText(R.id.widget_titre, "«\u00A0" + c.texte + "\u00A0»")
+                    vues.setViewVisibility(R.id.widget_auteur, View.VISIBLE)
+                    vues.setTextViewText(R.id.widget_auteur, c.signatureAuteur())
+                    vues.setTextViewText(R.id.widget_resume, c.astuce)
+                }
+            }
 
             // Adapte la taille du texte à la hauteur du widget (redimensionnable).
             val options = mgr.getAppWidgetOptions(id)
@@ -46,15 +76,17 @@ class LoiWidgetProvider : AppWidgetProvider() {
             val largeur = options?.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 0) ?: 0
             val titreSp: Float
             val resumeSp: Float
+            val lignesTitre: Int
             val lignesResume: Int
             when {
-                hauteur in 1..129 -> { titreSp = 14f; resumeSp = 11f; lignesResume = 2 }
-                hauteur >= 230 -> { titreSp = 20f; resumeSp = 15f; lignesResume = 8 }
-                else -> { titreSp = 16f; resumeSp = 13f; lignesResume = 4 }
+                hauteur in 1..129 -> { titreSp = 13.5f; resumeSp = 11f; lignesTitre = 2; lignesResume = 2 }
+                hauteur >= 230 -> { titreSp = 18.5f; resumeSp = 14f; lignesTitre = 5; lignesResume = 6 }
+                else -> { titreSp = 15.5f; resumeSp = 12.5f; lignesTitre = 3; lignesResume = 3 }
             }
             val facteur = if (largeur in 1..199) 0.9f else 1f
             vues.setTextViewTextSize(R.id.widget_titre, TypedValue.COMPLEX_UNIT_SP, titreSp * facteur)
             vues.setTextViewTextSize(R.id.widget_resume, TypedValue.COMPLEX_UNIT_SP, resumeSp * facteur)
+            vues.setInt(R.id.widget_titre, "setMaxLines", lignesTitre)
             vues.setInt(R.id.widget_resume, "setMaxLines", lignesResume)
 
             // Un appui ouvre l'application.

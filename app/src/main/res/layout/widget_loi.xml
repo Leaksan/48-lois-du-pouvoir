@@ -3,8 +3,8 @@
     android:id="@+id/widget_racine"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/fond_widget"
-    android:padding="14dp">
+    android:background="@drawable/fond_widget_glass"
+    android:padding="16dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -12,44 +12,83 @@
         android:layout_gravity="center_vertical"
         android:orientation="vertical">
 
-        <TextView
-            android:id="@+id/widget_numero"
-            android:layout_width="wrap_content"
+        <!-- Liquid Glass Pills Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@drawable/fond_pastille"
-            android:paddingStart="8dp"
-            android:paddingEnd="8dp"
-            android:paddingTop="2dp"
-            android:paddingBottom="2dp"
-            android:text="@string/apercu_numero"
-            android:textColor="@color/or"
-            android:textSize="11sp"
-            android:textStyle="bold"
-            android:letterSpacing="0.08"
-            android:maxLines="1" />
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/widget_pastille_source"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/pastille_lois"
+                android:letterSpacing="0.06"
+                android:maxLines="1"
+                android:paddingStart="9dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="9dp"
+                android:paddingBottom="3dp"
+                android:text="@string/pastille_lois"
+                android:textColor="@color/or_doux"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_pastille_secondaire"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/pastille_neutre"
+                android:letterSpacing="0.04"
+                android:maxLines="1"
+                android:paddingStart="9dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="9dp"
+                android:paddingBottom="3dp"
+                android:text="@string/apercu_numero"
+                android:textColor="@color/texte_principal"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
 
         <TextView
             android:id="@+id/widget_titre"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
+            android:layout_marginTop="9dp"
+            android:ellipsize="end"
+            android:fontFamily="serif"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="3"
             android:text="@string/apercu_titre"
             android:textColor="@color/texte_principal"
-            android:textSize="16sp"
-            android:textStyle="bold"
-            android:maxLines="3"
-            android:ellipsize="end" />
+            android:textSize="15.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/widget_auteur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/or_doux"
+            android:textSize="11.5sp"
+            android:textStyle="italic"
+            android:visibility="gone" />
 
         <TextView
             android:id="@+id/widget_resume"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="5dp"
+            android:ellipsize="end"
+            android:lineSpacingExtra="1.5dp"
+            android:maxLines="3"
             android:text="@string/apercu_resume"
             android:textColor="@color/texte_secondaire"
-            android:textSize="13sp"
-            android:maxLines="4"
-            android:ellipsize="end"
-            android:lineSpacingExtra="1dp" />
+            android:textSize="12.5sp" />
     </LinearLayout>
 </FrameLayout>

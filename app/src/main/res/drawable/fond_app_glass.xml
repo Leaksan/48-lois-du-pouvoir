@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="#FF070913"
+                android:centerColor="#FF0D1126"
+                android:endColor="#FF080A16" />
+        </shape>
+    </item>
+    <!-- Soft violet/indigo ambient orb top-right -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.88"
+                android:centerY="0.10"
+                android:gradientRadius="360dp"
+                android:startColor="#665B21B6"
+                android:centerColor="#283B1D7A"
+                android:endColor="#00070913" />
+        </shape>
+    </item>
+    <!-- Warm liquid gold orb mid-left -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.10"
+                android:centerY="0.42"
+                android:gradientRadius="300dp"
+                android:startColor="#48B45309"
+                android:centerColor="#1E78350F"
+                android:endColor="#00070913" />
+        </shape>
+    </item>
+    <!-- Deep cyan/ice orb bottom-right -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.85"
+                android:centerY="0.86"
+                android:gradientRadius="320dp"
+                android:startColor="#4A0284C7"
+                android:centerColor="#1E0C4A6E"
+                android:endColor="#00070913" />
+        </shape>
+    </item>
+</layer-list>

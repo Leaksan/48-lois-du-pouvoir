@@ -3,12 +3,10 @@
     android:id="@+id/carte"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginStart="16dp"
-    android:layout_marginEnd="16dp"
-    android:layout_marginTop="10dp"
-    android:background="@drawable/fond_carte"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/fond_verre_carte"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="18dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -17,25 +15,46 @@
         android:orientation="horizontal">
 
         <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/pastille_lois"
+            android:letterSpacing="0.06"
+            android:paddingStart="9dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="9dp"
+            android:paddingBottom="3dp"
+            android:text="@string/pastille_lois"
+            android:textColor="@color/or_doux"
+            android:textSize="10.5sp"
+            android:textStyle="bold" />
+
+        <TextView
             android:id="@+id/item_numero"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
             android:textColor="@color/or"
             android:textSize="12sp"
-            android:textStyle="bold"
-            android:letterSpacing="0.06" />
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
 
         <TextView
             android:id="@+id/item_aujourdhui"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:background="@drawable/fond_pastille"
-            android:paddingStart="6dp"
-            android:paddingEnd="6dp"
+            android:background="@drawable/pastille_lois"
+            android:paddingStart="8dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="2dp"
             android:text="@string/aujourdhui"
-            android:textColor="@color/or"
-            android:textSize="11sp"
+            android:textColor="@color/or_doux"
+            android:textSize="10.5sp"
+            android:textStyle="bold"
             android:visibility="gone" />
     </LinearLayout>
 
@@ -43,7 +62,9 @@
         android:id="@+id/item_titre"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="serif"
+        android:lineSpacingExtra="2dp"
         android:textColor="@color/texte_principal"
         android:textSize="17sp"
         android:textStyle="bold" />
@@ -52,8 +73,25 @@
         android:id="@+id/item_resume"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="6dp"
+        android:layout_marginTop="7dp"
+        android:lineSpacingExtra="2dp"
         android:textColor="@color/texte_secondaire"
-        android:textSize="14sp"
-        android:lineSpacingExtra="2dp" />
+        android:textSize="13.5sp" />
+
+    <TextView
+        android:id="@+id/item_partager"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/pastille_neutre"
+        android:clickable="true"
+        android:focusable="true"
+        android:paddingStart="12dp"
+        android:paddingTop="5dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="5dp"
+        android:text="@string/partager"
+        android:textColor="@color/texte_secondaire"
+        android:textSize="11.5sp"
+        android:textStyle="bold" />
 </LinearLayout>

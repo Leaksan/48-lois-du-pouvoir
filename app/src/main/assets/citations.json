@@ -1,0 +1,2690 @@
+[
+  {
+    "id": 1,
+    "texte": "Il est bien plus sûr d'être craint que d'être aimé, si l'on doit renoncer à l'un des deux.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "L'affection s'évapore dès qu'un intérêt contraire surgit ; la crainte de perdre ton soutien ou de subir tes conséquences tient, elle, même sous pression. Fixe des limites claires et fais respecter chaque conséquence annoncée sans jamais bluffer."
+  },
+  {
+    "id": 2,
+    "texte": "Les hommes oublient plus vite la mort de leur père que la perte de leur patrimoine.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Quand tu négocies ou que tu tranches un conflit, ne touche jamais au statut financier ou aux acquis matériels de quelqu'un à moins d'être prêt à en faire un ennemi durable. Préserve ses intérêts visibles pendant que tu reprends le contrôle réel."
+  },
+  {
+    "id": 3,
+    "texte": "Tout le monde voit ce que tu parais, peu sentent ce que tu es.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Soigne ta façade avec autant de rigueur que tes résultats : tenue, calme, ponctualité et rareté de ta parole façonnent l'opinion avant même tes actes. Laisse tes adversaires juger l'image que tu choisis de projeter."
+  },
+  {
+    "id": 4,
+    "texte": "Les injures doivent être faites toutes ensemble, afin que, moins goûtées, elles offensent moins ; les bienfaits doivent être accordés peu à peu, afin qu'ils soient mieux savourés.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Si tu dois annoncer une mauvaise nouvelle, couper un budget ou rompre un accord, tranche d'un seul coup net au lieu d'étirer la douleur. À l'inverse, distille tes faveurs et tes récompenses au compte-gouttes pour entretenir la loyauté."
+  },
+  {
+    "id": 5,
+    "texte": "Il n'y a rien de plus difficile à traiter, ni de plus douteux à réussir, ni de plus dangereux à manier que de se faire l'initiateur d'un ordre nouveau.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Ceux qui profitent de l'ancien système te combattront avec rage, tandis que ceux qui profiteront du nouveau te soutiendront mollement. Sécurise des alliés qui ont un intérêt immédiat à ta victoire avant de révéler ton plan."
+  },
+  {
+    "id": 6,
+    "texte": "Un prince doit donc avoir le renard et le lion : le lion ne se défend pas des filets, le renard ne se défend pas des loups.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Alterner la ruse froide pour repérer les pièges et la force décisive pour dissuader les prédateurs te rend imprévisible. Ne te contente jamais d'être uniquement diplomate ou uniquement brutal : combine les deux selon le rapport de force."
+  },
+  {
+    "id": 7,
+    "texte": "Les hommes sont si simples et obéissent si bien aux nécessités présentes que celui qui trompe trouvera toujours quelqu'un qui se laissera tromper.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Observe les besoins urgents des gens : c'est là que réside leur angle mort et leur vulnérabilité. Dans une négociation, protège-toi contre ce biais en refusant toute décision prise dans l'urgence fabriquée par l'autre camp."
+  },
+  {
+    "id": 8,
+    "texte": "Il faut donc flatter les hommes ou les écraser, car ils se vengent des offenses légères et ne le peuvent pas des graves.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Les demi-mesures en conflit créent des rancunes tenaces sans neutraliser la menace. Soit tu transformes un rival en allié gagnant-gagnant, soit tu lui coupes définitivement ses leviers de nuisance sur ton terrain."
+  },
+  {
+    "id": 9,
+    "texte": "Celui qui est cause qu'un autre devient puissant se ruine lui-même.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Ne construis jamais le monopole d'un partenaire, d'un fournisseur ou d'un collaborateur qui pourrait un jour te remplacer. Garde toujours un levier exclusif — relation client, propriété intellectuelle ou accès clé — entre tes mains."
+  },
+  {
+    "id": 10,
+    "texte": "Les hommes jugent en général plus par les yeux que par les mains ; car il appartient à tous de voir, à bien peu de toucher.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Dans un lancement, un pitch ou une prise de poste, les signaux visuels et la mise en scène pèsent plus lourd que les détails techniques. Investis d'abord dans ce que 95 % des gens verront dans les dix premières secondes."
+  },
+  {
+    "id": 11,
+    "texte": "Mieux vaut être impétueux que circonspect, car la fortune est femme, et il est nécessaire, si l'on veut la tenir soumise, de la battre et de la heurter.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Le terrain cède plus souvent à celui qui prend l'initiative avec audace qu'à celui qui attend des garanties parfaites. Frappe le premier quand une fenêtre s'ouvre, avant que les prudents n'aient fini leurs réunions."
+  },
+  {
+    "id": 12,
+    "texte": "Les prophètes armés ont tous vaincu, et les prophètes désarmés ont été ruinés.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Avoir raison ne suffit jamais : une bonne idée sans pouvoir d'exécution, sans budget ni alliés finit enterrée. Avant de défendre une vision, rassemble les moyens concrets qui te permettent de l'imposer."
+  },
+  {
+    "id": 13,
+    "texte": "Un homme qui veut faire en tout profession de bonté ne peut manquer de périr parmi tant d'autres qui ne sont pas bons.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "La naïveté n'est pas une vertu stratégique, c'est une cible peinte sur ton dos. Apprends à reconnaître les coups bas et à savoir ne pas céder dès que la situation exige de la dureté."
+  },
+  {
+    "id": 14,
+    "texte": "On ne sort jamais d'un danger sans danger.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Discours sur la première décade de Tite-Live",
+    "theme": "pouvoir",
+    "astuce": "Rester immobile face à une menace qui grossit est le risque le plus coûteux de tous. Choisis un risque calculé maintenant plutôt que de subir une crise que tu ne maîtrises plus dans six mois."
+  },
+  {
+    "id": 15,
+    "texte": "La prudence consiste à savoir reconnaître la qualité des inconvénients et à prendre le moins mauvais pour bon.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "pouvoir",
+    "astuce": "Cesse de chercher l'option parfaite qui n'existe pas ; en stratégie, chaque décision a un coût. Compare froidement les pires effets secondaires de chaque voie et verrouille celle dont tu peux absorber le prix."
+  },
+  {
+    "id": 16,
+    "texte": "Toute guerre est fondée sur la tromperie.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "Quand tu es fort, laisse croire que tu es occupé ou modeste ; quand tu es vulnérable, projette une assurance tranquille. Contrôle l'information que tes concurrents reçoivent sur tes vrais mouvements."
+  },
+  {
+    "id": 17,
+    "texte": "L'art suprême de la guerre est de soumettre l'ennemi sans combattre.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "Un affrontement frontal épuise même le vainqueur. Gagne avant le conflit en verrouillant les clients clés, les talents rares ou les alliances qui rendent l'attaque de ton rival inutile."
+  },
+  {
+    "id": 18,
+    "texte": "Connais ton ennemi et connais-toi toi-même ; en cent batailles tu ne courras aucun danger.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "Avant chaque négociation importante, cartographie les vraies pressions de ton interlocuteur : ses délais, ses peurs et ce qu'il doit prouver à ses supérieurs. Cette asymétrie d'information vaut mieux que n'importe quel argument."
+  },
+  {
+    "id": 19,
+    "texte": "Paraîs faible quand tu es fort, et fort quand tu es faible.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "Ne dévoile jamais toute ton avance tant que l'accord n'est pas signé : laisse ton adversaire te sous-estimer et commettre l'erreur d'arrogance. À l'inverse, en position tendue, ne montre aucune panique."
+  },
+  {
+    "id": 20,
+    "texte": "La victoire appartient à celui qui sait quand combattre et quand ne pas combattre.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "Refuse les batailles d'ego qui ne te rapportent ni argent, ni influence, ni territoire. Garde toute ta puissance de feu pour les deux ou trois coups qui changent réellement ta position."
+  },
+  {
+    "id": 21,
+    "texte": "Sois extrêmement subtil, jusqu'à n'avoir aucune forme ; sois extrêmement mystérieux, jusqu'à n'émettre aucun son.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "Un adversaire ne peut pas parer un coup qu'il n'a pas vu venir. Travaille en silence sur tes projets stratégiques et ne communique qu'une fois le résultat irréversible."
+  },
+  {
+    "id": 22,
+    "texte": "Au milieu du chaos, il y a aussi une opportunité.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "Lorsque tout le monde panique face à une crise ou un changement de marché, garde ton sang-froid et observe ce qui devient soudainement disponible. Les plus gros gains de position se prennent pendant que les autres se figent."
+  },
+  {
+    "id": 23,
+    "texte": "Ne pousse jamais un ennemi désespéré dans ses derniers retranchements.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "Laisse toujours une porte de sortie honorable à celui que tu viens de battre. Un rival humilié sans issue se battra jusqu'à te détruire avec lui ; un rival qui sauve la face cède le terrain beaucoup plus vite."
+  },
+  {
+    "id": 24,
+    "texte": "Les guerriers victorieux gagnent d'abord et vont ensuite à la guerre, tandis que les guerriers vaincus vont d'abord à la guerre et cherchent ensuite à gagner.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "N'entre jamais dans une salle de réunion ou sur un marché en espérant improviser la victoire. Verrouille les soutiens, les chiffres et le rapport de force en coulisses avant même le début officiel."
+  },
+  {
+    "id": 25,
+    "texte": "La rapidité est l'essence de la guerre.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "pouvoir",
+    "astuce": "Pendant que tes concurrents débattent de la perfection, lance, encaisse le retour terrain et ajuste en temps réel. La vitesse d'exécution crée un fait accompli difficile à renverser."
+  },
+  {
+    "id": 26,
+    "texte": "Ne jamais tout montrer, ni en savoir ni en valeur, pour entretenir le respect par le mystère.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Dès que les gens croient avoir fait le tour de tes capacités, ils cessent de te craindre et de t'admirer. Garde toujours une carte maîtresse, une compétence ou un contact en réserve."
+  },
+  {
+    "id": 27,
+    "texte": "Savoir refuser est aussi important que savoir accorder.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Un « non » sec, calme et sans justification excessive augmente immédiatement la valeur de tes « oui ». N'explique pas trop tes refus : chaque excuse donne à l'autre un angle pour négocier."
+  },
+  {
+    "id": 28,
+    "texte": "Trouver le point faible de chacun : c'est l'art de mouvoir les volontés.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Chaque personne a une passion dominante : ego, sécurité, gain rapide, reconnaissance ou liberté. Identifie celle de ton interlocuteur dès les premiers échanges et présente ton offre comme la clé de ce désir précis."
+  },
+  {
+    "id": 29,
+    "texte": "Se faire désirer : l'usage excessif diminue la valeur des meilleures choses.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Ne sois jamais disponible à la seconde pour tout le monde. Crée de la rareté autour de ton temps et de ton attention : ce qui s'obtient difficilement est toujours mieux traité."
+  },
+  {
+    "id": 30,
+    "texte": "Ne jamais l'emporter sur son supérieur : toute victoire sur lui est odieuse et imprudente.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Corriger publiquement un décideur ou un client puissant flatte ton ego mais sabote ton intérêt. Glisse-lui la bonne solution en privé pour qu'il puisse s'en attribuer le mérite et t'en être redevable."
+  },
+  {
+    "id": 31,
+    "texte": "Agir avec des intentions secondes : que la première couvre la véritable.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Ne dévoile jamais ton objectif final au premier tour d'une discussion. Présente une demande intermédiaire anodine qui t'ouvre l'accès au vrai levier sans déclencher les défenses de l'autre."
+  },
+  {
+    "id": 32,
+    "texte": "Laisser les affaires déplaisantes à d'autres et se réserver les grâces.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Lorsque tu diriges un projet ou une équipe, délègue les contrôles ingrats et les refus administratifs, mais annonce toi-même les réussites et les récompenses. Tu préserves ton capital politique intact."
+  },
+  {
+    "id": 33,
+    "texte": "Ne jamais se plaindre : la plainte diminue toujours le crédit.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Te plaindre signale que tu es dominé par les événements et invite les opportunistes à te tester. Transforme chaque contrariété en ajustement silencieux ou en contre-attaque maîtrisée."
+  },
+  {
+    "id": 34,
+    "texte": "Savoir se retirer à temps : la plus grande habileté des joueurs est de quitter la table en gagnant.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Quand tu viens de marquer un point décisif dans une réunion ou un deal, conclus immédiatement et pars. Rester trop longtemps ne fait qu'ouvrir la porte aux renégociations et aux maladresses."
+  },
+  {
+    "id": 35,
+    "texte": "Ne pas s'ouvrir tout entier dès la première rencontre : la retenue est le sceau de la capacité.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Écoute deux fois plus que tu ne parles lors d'un premier contact professionnel. Laisse l'autre se révéler pendant que tu évalues ce qu'il vaut vraiment."
+  },
+  {
+    "id": 36,
+    "texte": "Connaître son époque : la plus grande capacité ne sert à rien si elle ne s'accorde pas à son temps.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "N'essaie pas de vendre les méthodes d'hier à un marché qui a basculé. Positionne-toi sur les nouveaux leviers que les anciens acteurs refusent encore de prendre au sérieux."
+  },
+  {
+    "id": 37,
+    "texte": "Avoir des amis : c'est un second être, et tout ami est bon pour un ami.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "pouvoir",
+    "astuce": "Construis tes alliances avant d'en avoir besoin, quand tu n'as rien à demander. Un réseau de trois personnes bien placées vaut plus que cent relations superficielles."
+  },
+  {
+    "id": 38,
+    "texte": "Nos vertus ne sont le plus souvent que des vices déguisés.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Ne prends jamais les discours moraux de tes interlocuteurs au pied de la lettre. Demande-toi toujours quel intérêt caché ou quelle ambition personnelle se dissimule derrière leur belle indignation."
+  },
+  {
+    "id": 39,
+    "texte": "L'intérêt parle toutes sortes de langues et joue toutes sortes de personnages, même celui de désintéressé.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Méfie-toi particulièrement de ceux qui proclament agir « uniquement pour le bien commun » ou « juste pour t'aider ». Cherche la facture invisible avant d'accepter leur faveur."
+  },
+  {
+    "id": 40,
+    "texte": "La reconnaissance de la plupart des hommes n'est qu'une secrète envie de recevoir de plus grands bienfaits.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Ne compte jamais sur la gratitude passée pour sécuriser la fidélité future. Les gens te restent loyaux pour ce que tu peux encore leur apporter demain, pas pour ce que tu as donné hier."
+  },
+  {
+    "id": 41,
+    "texte": "Nous avons tous assez de force pour supporter les maux d'autrui.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Ne perds pas ton temps à espérer que les autres défendent tes intérêts à ta place. Celui qui subit le risque doit garder le contrôle de la décision."
+  },
+  {
+    "id": 42,
+    "texte": "Le refus des louanges est un désir d'être loué deux fois.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Lorsque quelqu'un joue la fausse modestie, comprends qu'il pêche des compliments : donne-lui une reconnaissance ciblée et précise pour gagner son adhésion sans paraître servile."
+  },
+  {
+    "id": 43,
+    "texte": "On ne donne rien si libéralement que ses conseils.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Filtre impitoyablement les avis de ceux qui ne paient pas le prix de tes erreurs. N'écoute que les personnes qui ont déjà obtenu le résultat concret que tu vises."
+  },
+  {
+    "id": 44,
+    "texte": "C'est une grande folie de vouloir être sage tout seul.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Avoir raison contre un groupe entier au mauvais moment t'isole et te rend impuissant. Parfois, accompagne le courant en surface le temps de déplacer le levier par en dessous."
+  },
+  {
+    "id": 45,
+    "texte": "La plus grande habileté d'un habile homme est de savoir cacher son habileté.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Si tout le monde te perçoit comme un fin stratège, tout le monde se méfiera de chacun de tes gestes. Cultive un air simple, direct et naturel pendant que tu prépares tes coups trois pas à l'avance."
+  },
+  {
+    "id": 46,
+    "texte": "On est quelquefois aussi différent de soi-même que des autres.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Ne juge pas définitivement un allié ou un adversaire sur une seule humeur ; observe ses actes sous pression. C'est dans la contrainte que le vrai caractère réapparaît."
+  },
+  {
+    "id": 47,
+    "texte": "La faiblesse est plus opposée à la vertu que le vice.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Un adversaire ambitieux est prévisible et négociable ; un allié faible et indécis te trahira par peur au premier coup de vent. Ne confie jamais un poste critique à quelqu'un qui tremble devant le conflit."
+  },
+  {
+    "id": 48,
+    "texte": "Nous promettons selon nos espérances, et nous tenons selon nos craintes.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Ne bâtis jamais un plan sur des promesses enthousiastes faites à chaud. Sécurise chaque engagement par un acompte, un écrit ou une conséquence claire en cas de défaut."
+  },
+  {
+    "id": 49,
+    "texte": "Le silence est le parti le plus sûr de celui qui se défie de soi-même.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "En terrain inconnu ou face à une provocation, ne comble pas les blancs. Ton silence force l'autre à parler davantage et à livrer ses vraies cartes."
+  },
+  {
+    "id": 50,
+    "texte": "On ne sort de l'ambiguïté qu'à son détriment.",
+    "auteur": "Cardinal de Retz",
+    "oeuvre": "Mémoires",
+    "theme": "pouvoir",
+    "astuce": "Tant que tu ne t'enfermes pas dans une déclaration définitive, tu gardes toutes tes options ouvertes. Réponds avec souplesse aux questions pièges jusqu'au moment exact où trancher t'avantage."
+  },
+  {
+    "id": 51,
+    "texte": "Il est bien plus nécessaire d'étudier les hommes que les livres.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "pouvoir",
+    "astuce": "Observe les réactions micro-sociales autour de toi : qui coupe la parole à qui, qui cherche l'approbation de qui, qui se tait quand un nom est prononcé. La vraie hiérarchie n'est jamais sur l'organigramme."
+  },
+  {
+    "id": 52,
+    "texte": "Tout ce qui est excessif est insignifiant.",
+    "auteur": "Charles-Maurice de Talleyrand",
+    "oeuvre": "Propos rapportés",
+    "theme": "pouvoir",
+    "astuce": "L'emportement et les menaces théâtrales trahissent un manque de contrôle. Plus ta voix reste basse et mesurée lorsque tu poses une exigence, plus ton interlocuteur te prend au sérieux."
+  },
+  {
+    "id": 53,
+    "texte": "Méfiez-vous du premier mouvement, c'est le bon.",
+    "auteur": "Charles-Maurice de Talleyrand",
+    "oeuvre": "Propos rapportés",
+    "theme": "pouvoir",
+    "astuce": "Ton premier réflexe émotionnel — colère, générosité impulsive ou justification — sert rarement ta stratégie à long terme. Impose-toi un délai systématique avant toute réponse à fort enjeu."
+  },
+  {
+    "id": 54,
+    "texte": "La parole a été donnée à l'homme pour déguiser sa pensée.",
+    "auteur": "Charles-Maurice de Talleyrand",
+    "oeuvre": "Propos rapportés",
+    "theme": "pouvoir",
+    "astuce": "Écoute les discours pour comprendre ce que les gens veulent que tu croies, mais regarde où ils mettent leur temps et leur argent pour savoir ce qu'ils veulent vraiment."
+  },
+  {
+    "id": 55,
+    "texte": "Tout homme qui a du pouvoir est porté à en abuser ; il va jusqu'à ce qu'il trouve des limites.",
+    "auteur": "Montesquieu",
+    "oeuvre": "De l'esprit des lois",
+    "theme": "pouvoir",
+    "astuce": "N'attends jamais la retenue spontanée d'un concurrent, d'un client ou d'un supérieur : ils avanceront exactement jusqu'au mur que tu leur opposes. Pose ton contre-pouvoir dès le premier dépassement."
+  },
+  {
+    "id": 56,
+    "texte": "Il faut que, par la disposition des choses, le pouvoir arrête le pouvoir.",
+    "auteur": "Montesquieu",
+    "oeuvre": "De l'esprit des lois",
+    "theme": "pouvoir",
+    "astuce": "Ne dépends jamais d'un seul client, d'une seule plateforme ou d'un seul fournisseur. Avoir une alternative crédible en poche est le seul vrai garde-fou contre le chantage."
+  },
+  {
+    "id": 57,
+    "texte": "La réputation de pouvoir est déjà un pouvoir.",
+    "auteur": "Thomas Hobbes",
+    "oeuvre": "Léviathan",
+    "theme": "pouvoir",
+    "astuce": "On te traite d'abord selon la puissance qu'on te prête, avant même que tu aies à la démontrer. Entretiens soigneusement la preuve sociale de tes victoires et de tes soutiens."
+  },
+  {
+    "id": 58,
+    "texte": "L'homme est un loup pour l'homme.",
+    "auteur": "Thomas Hobbes",
+    "oeuvre": "De Cive",
+    "theme": "pouvoir",
+    "astuce": "Bâtis tes accords pour le scénario où ton partenaire change d'avis, pas pour le scénario où tout le monde reste ami. Les bons contrats préservent les bonnes relations."
+  },
+  {
+    "id": 59,
+    "texte": "Il y a des sottises bien habillées, comme il y a des sots très bien vêtus.",
+    "auteur": "Sébastien-Roch Nicolas de Chamfort",
+    "oeuvre": "Maximes et pensées",
+    "theme": "pouvoir",
+    "astuce": "Ne te laisse jamais intimider par le jargon, les titres ou le décorum d'une salle. Ramène toujours un beau discours à trois questions froides : qui paie, qui décide, et quel résultat mesurable est attendu ?"
+  },
+  {
+    "id": 60,
+    "texte": "Le public ne croit point à la pureté de certaines vertus et de certains sentiments ; et, en général, le public ne peut guère s'élever qu'à des idées basses.",
+    "auteur": "Sébastien-Roch Nicolas de Chamfort",
+    "oeuvre": "Maximes et pensées",
+    "theme": "pouvoir",
+    "astuce": "N'essaie pas de convaincre une foule par des subtilités morales. Parle à ses désirs concrets, à sa peur de perdre et à son intérêt immédiat."
+  },
+  {
+    "id": 61,
+    "texte": "Celui qui déguise la tyrannie sous le masque de la bienveillance est le plus redoutable des maîtres.",
+    "auteur": "Sébastien-Roch Nicolas de Chamfort",
+    "oeuvre": "Maximes et pensées",
+    "theme": "pouvoir",
+    "astuce": "Quand quelqu'un te couvre de cadeaux ou d'avantages qui te rendent dépendant, calcule le coût de ta liberté. Refuse les chaînes dorées avant qu'il ne soit trop tard pour partir."
+  },
+  {
+    "id": 62,
+    "texte": "La plupart des nobles rappellent leurs ancêtres à peu près comme un cicérone d'Italie rappelle Cicéron.",
+    "auteur": "Sébastien-Roch Nicolas de Chamfort",
+    "oeuvre": "Maximes et pensées",
+    "theme": "pouvoir",
+    "astuce": "Ne te laisse jamais impressionner par le prestige passé d'un acteur établi. Ce qui compte aujourd'hui, c'est la faim, la vitesse et la capacité d'exécution actuelle — souvent à l'avantage du challenger."
+  },
+  {
+    "id": 63,
+    "texte": "Un homme qui a de l'esprit est perdu s'il n'a pas aussi de l'énergie de caractère.",
+    "auteur": "Sébastien-Roch Nicolas de Chamfort",
+    "oeuvre": "Maximes et pensées",
+    "theme": "pouvoir",
+    "astuce": "L'intelligence sans nerf fait de toi le conseiller mal payé de gens moins brillants mais plus déterminés. Ose trancher, imposer ton prix et assumer l'impopularité."
+  },
+  {
+    "id": 64,
+    "texte": "Les grandes choses ne s'exécutent jamais que par les grands moyens, et le faible croit toujours pouvoir les obtenir par de petits détours.",
+    "auteur": "Cardinal de Retz",
+    "oeuvre": "Mémoires",
+    "theme": "pouvoir",
+    "astuce": "Quand un enjeu est vital, arrête de bricoler des demi-solutions timides. Engage des moyens proportionnés à l'objectif ou renonce proprement au combat."
+  },
+  {
+    "id": 65,
+    "texte": "Il n'y a rien dans le monde qui n'ait son moment décisif, et le chef-d'œuvre de la bonne conduite est de connaître et de prendre ce moment.",
+    "auteur": "Cardinal de Retz",
+    "oeuvre": "Mémoires",
+    "theme": "pouvoir",
+    "astuce": "La même offre faite trop tôt échoue, faite trop tard ne vaut plus rien. Guette l'instant exact où la douleur de ton interlocuteur culmine et pose ta proposition sur la table."
+  },
+  {
+    "id": 66,
+    "texte": "Ce qui manque le plus aux hommes dans les grandes affaires, c'est la résolution d'aller jusqu'au bout.",
+    "auteur": "Cardinal de Retz",
+    "oeuvre": "Mémoires",
+    "theme": "pouvoir",
+    "astuce": "Beaucoup reculent à deux mètres du résultat parce que la tension monte. Celui qui tient cinq minutes de plus sous la pression rafle la mise."
+  },
+  {
+    "id": 67,
+    "texte": "La meilleure façon de prédire l'avenir est de le créer.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "Managing for the Future",
+    "theme": "business",
+    "astuce": "N'attends pas de voir quelle tendance finira par dominer ton secteur. Impose un standard, un produit ou une habitude client dès maintenant et force tes concurrents à réagir à ton rythme."
+  },
+  {
+    "id": 68,
+    "texte": "La culture dévore la stratégie au petit-déjeuner.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "Propos cités en management",
+    "theme": "business",
+    "astuce": "Un beau business plan ne survit jamais à une équipe molle ou à des habitudes médiocres. Recrute pour l'exigence et sanctionne la complaisance avant de réécrire ta stratégie."
+  },
+  {
+    "id": 69,
+    "texte": "L'efficacité consiste à faire les choses correctement ; l'efficience stratégique consiste à faire les bonnes choses.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "The Effective Executive",
+    "theme": "business",
+    "astuce": "Optimiser une tâche inutile est la forme la plus élégante de perte de temps. Chaque matin, supprime ou délègue tout ce qui ne fait pas directement monter le chiffre d'affaires ou la valeur du produit."
+  },
+  {
+    "id": 70,
+    "texte": "Il n'y a rien de si inutile que de faire avec beaucoup d'efficacité ce qui ne devrait pas être fait du tout.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "Managing for Business Effectiveness",
+    "theme": "business",
+    "astuce": "Passe ton agenda et tes fonctionnalités produit au crible cette semaine : coupe sans pitié ce qui consomme des heures sans produire ni clients, ni rétention, ni marge."
+  },
+  {
+    "id": 71,
+    "texte": "L'entreprise a deux — et seulement deux — fonctions fondamentales : le marketing et l'innovation.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "The Practice of Management",
+    "theme": "business",
+    "astuce": "Tout le reste n'est que centre de coûts. Si tu passes moins de la moitié de ton temps à créer quelque chose de meilleur ou à le mettre devant des acheteurs, tu ne construis pas un business, tu administres un hobby."
+  },
+  {
+    "id": 72,
+    "texte": "Le but du marketing est de rendre la vente superflue.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "Management: Tasks, Responsibilities, Practices",
+    "theme": "business",
+    "astuce": "Si tu dois supplier ou forcer pour vendre, c'est que ton offre ou ton positionnement est flou. Aiguise ton message sur une douleur tellement urgente que le client vient te demander où payer."
+  },
+  {
+    "id": 73,
+    "texte": "Les plans ne sont que de bonnes intentions à moins qu'ils ne dégénèrent immédiatement en travail acharné.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "Management",
+    "theme": "business",
+    "astuce": "Une feuille de route sans propriétaire, sans date limite et sans première action exécutée dans les 24 heures n'est qu'une distraction rassurante. Transforme chaque objectif en action datée aujourd'hui."
+  },
+  {
+    "id": 74,
+    "texte": "Ce qui se mesure s'améliore.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "The Practice of Management",
+    "theme": "business",
+    "astuce": "Ne pilote jamais ton activité au feeling. Choisis trois chiffres implacables — trésorerie, conversion, marge nette — et regarde-les chaque semaine pour corriger le tir avant la casse."
+  },
+  {
+    "id": 75,
+    "texte": "Partout où vous voyez une entreprise prospère, c'est que quelqu'un a pris un jour une décision courageuse.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "Propos de management",
+    "theme": "business",
+    "astuce": "Les décisions confortables ne produisent que des résultats moyens. Identifie la décision qui te fait hésiter — augmenter tes prix, couper un mauvais client, lancer un pivot — et prends-la cette semaine."
+  },
+  {
+    "id": 76,
+    "texte": "Le plus grand danger en temps de turbulence n'est pas la turbulence ; c'est d'agir avec la logique d'hier.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "Managing in Turbulent Times",
+    "theme": "business",
+    "astuce": "Lorsque ton marché bouge, ce qui t'a fait réussir hier peut te tuer demain. Remets tes propres certitudes en cause avant qu'un concurrent plus agile ne le fasse à ta place."
+  },
+  {
+    "id": 77,
+    "texte": "Le temps est la ressource la plus rare ; si on ne sait pas le gérer, on ne peut rien gérer d'autre.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "The Effective Executive",
+    "theme": "business",
+    "astuce": "Audite tes sept derniers jours heure par heure et repère les réunions et messages qui te volent ton bloc de travail profond. Protège tes deux premières heures du matin comme un coffre-fort."
+  },
+  {
+    "id": 78,
+    "texte": "L'entrepreneur recherche toujours le changement, y répond et l'exploite comme une opportunité.",
+    "auteur": "Peter Drucker",
+    "oeuvre": "Innovation and Entrepreneurship",
+    "theme": "business",
+    "astuce": "À chaque nouvelle friction, réglementation ou rupture technologique, demande-toi immédiatement : qui est en train de perdre du temps ou de l'argent à cause de ça, et que puis-je lui vendre demain ?"
+  },
+  {
+    "id": 79,
+    "texte": "Le temps, c'est de l'argent.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Advice to a Young Tradesman",
+    "theme": "business",
+    "astuce": "Calcule ton vrai taux horaire et refuse les tâches à faible valeur qui t'empêchent de facturer ou de bâtir. Chaque heure gaspillée sur un client pénible te coûte l'opportunité d'en signer un rentable."
+  },
+  {
+    "id": 80,
+    "texte": "Un investissement dans le savoir paie toujours les meilleurs intérêts.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "The Way to Wealth",
+    "theme": "business",
+    "astuce": "N'achète pas des formations pour te sentir intelligent ; maîtrise une compétence monétisable — vente, code, finance, copywriting — et vends-la sur le marché dès le mois suivant."
+  },
+  {
+    "id": 81,
+    "texte": "Méfiez-vous des petites dépenses : une petite fuite fera couler un grand navire.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "business",
+    "astuce": "Les abonnements oubliés, les remises accordées par réflexe et les frais invisibles mangent ta marge en silence. Passe tes relevés au scalpel une fois par mois et coupe tout ce qui ne rapporte pas."
+  },
+  {
+    "id": 82,
+    "texte": "Bien fait vaut mieux que bien dit.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "business",
+    "astuce": "Ne vends jamais des promesses quand tu peux montrer une preuve livrée. Un prototype qui tourne ou un résultat client chiffré clôt la discussion dix fois plus vite qu'un long discours."
+  },
+  {
+    "id": 83,
+    "texte": "En négligeant de vous préparer, vous vous préparez à échouer.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "business",
+    "astuce": "Avant chaque rendez-vous commercial, prépare tes trois chiffres clés, les deux objections probables et ton prix plancher. Celui qui arrive préparé dicte le cadre de la négociation."
+  },
+  {
+    "id": 84,
+    "texte": "La diligence est la mère de la bonne fortune.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "business",
+    "astuce": "Ce que les spectateurs appellent « chance » est presque toujours le résultat d'un volume d'essais supérieur. Augmente ton nombre de relances, de propositions et d'expériences jusqu'à rendre le succès statistiquement inévitable."
+  },
+  {
+    "id": 85,
+    "texte": "Les créanciers ont meilleure mémoire que les débiteurs.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "business",
+    "astuce": "Ne livre jamais un gros travail sans acompte et sans échéancier clair. Protège ta trésorerie comme ta vie : un client qui paie mal n'est pas un client, c'est un risque."
+  },
+  {
+    "id": 86,
+    "texte": "Celui qui achète le superflu finira par vendre le nécessaire.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "business",
+    "astuce": "En phase de croissance, résiste à l'envie d'acheter du prestige avant d'avoir sécurisé ton cash-flow. Réinvestis tes premiers profits dans ce qui crée de nouveaux revenus, pas dans le décor."
+  },
+  {
+    "id": 87,
+    "texte": "Trois personnes peuvent garder un secret si deux d'entre elles sont mortes.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "business",
+    "astuce": "Ne dévoile ni tes marges, ni tes futurs lancements, ni tes fragilités de trésorerie à des partenaires ou collègues qui n'ont pas un besoin absolu de les connaître."
+  },
+  {
+    "id": 88,
+    "texte": "Si vous voulez persuader, faites appel à l'intérêt plutôt qu'à la raison.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "business",
+    "astuce": "Arrête d'expliquer pourquoi ton produit est techniquement supérieur. Montre en deux phrases combien d'argent, de temps ou de prestige ton client va gagner ou éviter de perdre."
+  },
+  {
+    "id": 89,
+    "texte": "On se fait plus d'amis en deux mois en s'intéressant aux autres qu'en deux ans en essayant d'amener les autres à s'intéresser à soi.",
+    "auteur": "Dale Carnegie",
+    "oeuvre": "Comment se faire des amis",
+    "theme": "business",
+    "astuce": "En rendez-vous client, pose des questions précises sur leurs ambitions et leurs blocages avant de sortir ton pitch. Celui qui se sent compris baisse sa garde et te laisse guider la vente."
+  },
+  {
+    "id": 90,
+    "texte": "Le seul moyen d'influencer un homme, c'est de lui parler de ce qu'il veut et de lui montrer comment l'obtenir.",
+    "auteur": "Dale Carnegie",
+    "oeuvre": "Comment se faire des amis",
+    "theme": "business",
+    "astuce": "Reformule chaque proposition autour du désir égoïste de ton interlocuteur, jamais autour de ton besoin de vendre. Plus tu rends son gain évident, moins tu as à négocier."
+  },
+  {
+    "id": 91,
+    "texte": "Le nom d'une personne est pour elle le son le plus doux et le plus important dans n'importe quelle langue.",
+    "auteur": "Dale Carnegie",
+    "oeuvre": "Comment se faire des amis",
+    "theme": "business",
+    "astuce": "Retiens les prénoms, les détails clés et les priorités de tes contacts importants dans une note discrète. Les rappeler naturellement au moment opportun crée une proximité immédiate qui te distingue."
+  },
+  {
+    "id": 92,
+    "texte": "Le seul moyen de sortir vainqueur d'une discussion, c'est de l'éviter.",
+    "auteur": "Dale Carnegie",
+    "oeuvre": "Comment se faire des amis",
+    "theme": "business",
+    "astuce": "Humilier un prospect en prouvant qu'il a tort te fait gagner le débat et perdre le contrat. Valide son point de vue d'abord, puis redirige doucement la conversation vers la solution qui t'arrange."
+  },
+  {
+    "id": 93,
+    "texte": "L'inaction engendre le doute et la peur. L'action engendre la confiance et le courage.",
+    "auteur": "Dale Carnegie",
+    "oeuvre": "Triomphez de vos soucis",
+    "theme": "business",
+    "astuce": "Quand un appel à froid, une hausse de tarif ou un lancement te paralyse, passe à l'action dans les cinq minutes. La peur grossit dans l'attente et s'effondre dès le premier pas réel."
+  },
+  {
+    "id": 94,
+    "texte": "Les gens ne s'intéressent pas à vous ; ils s'intéressent à eux-mêmes, matin, midi et après le dîner.",
+    "auteur": "Dale Carnegie",
+    "oeuvre": "Comment se faire des amis",
+    "theme": "business",
+    "astuce": "Relis tes emails de prospection et raye tous les « je » et « nous » inutiles au profit du « vous ». Si le lecteur ne voit pas son profit dès la première ligne, ton message finit à la corbeille."
+  },
+  {
+    "id": 95,
+    "texte": "Faites en sorte que l'autre personne sente que l'idée vient d'elle.",
+    "auteur": "Dale Carnegie",
+    "oeuvre": "Comment se faire des amis",
+    "theme": "business",
+    "astuce": "Les décideurs défendent avec acharnement leurs propres idées et résistent à celles qu'on leur impose. Pose deux questions orientées qui amènent ton client à formuler lui-même ta solution."
+  },
+  {
+    "id": 96,
+    "texte": "L'homme convaincu contre son gré garde toujours le même avis.",
+    "auteur": "Dale Carnegie",
+    "oeuvre": "Comment se faire des amis",
+    "theme": "business",
+    "astuce": "Forcer un accord sous pression crée des clients qui annulent ou sabotent le projet ensuite. Construis l'envie d'acheter au lieu d'arracher un oui arraché de force."
+  },
+  {
+    "id": 97,
+    "texte": "Le point de départ de toute réussite est le désir.",
+    "auteur": "Napoleon Hill",
+    "oeuvre": "Réfléchissez et devenez riche",
+    "theme": "business",
+    "astuce": "Un souhait vague ne résiste pas au premier refus. Fixe un objectif financier chiffré, une date limite et ce que tu es prêt à sacrifier pour l'atteindre : c'est cette précision qui déclenche l'exécution."
+  },
+  {
+    "id": 98,
+    "texte": "Les hommes qui réussissent prennent des décisions rapidement et en changent très lentement, s'ils en changent jamais.",
+    "auteur": "Napoleon Hill",
+    "oeuvre": "Réfléchissez et devenez riche",
+    "theme": "business",
+    "astuce": "L'indécision chronique brûle ton énergie et ta crédibilité. Fixe-toi un délai court pour collecter l'essentiel des faits, tranche nettement et assume le cap au lieu de tergiverser."
+  },
+  {
+    "id": 99,
+    "texte": "Chaque adversité, chaque échec, chaque peine porte en lui le germe d'un avantage égal ou supérieur.",
+    "auteur": "Napoleon Hill",
+    "oeuvre": "Réfléchissez et devenez riche",
+    "theme": "business",
+    "astuce": "Après un refus ou un contrat perdu, fais un post-mortem froid en dix minutes : quelle faille vient d'être exposée, et comment en faire ton meilleur argument commercial pour les dix suivants ?"
+  },
+  {
+    "id": 100,
+    "texte": "La patience, la persévérance et la sueur forment une combinaison imbattable pour le succès.",
+    "auteur": "Napoleon Hill",
+    "oeuvre": "Réfléchissez et devenez riche",
+    "theme": "business",
+    "astuce": "La plupart de tes concurrents abandonnent au bout de trois mois faute de résultats immédiats. Tiens la cadence quotidienne pendant un an : la simple endurance élimine 90 % du peloton."
+  },
+  {
+    "id": 101,
+    "texte": "N'attendez pas : le moment ne sera jamais exactement idéal.",
+    "auteur": "Napoleon Hill",
+    "oeuvre": "Réfléchissez et devenez riche",
+    "theme": "business",
+    "astuce": "Lance avec les outils que tu as déjà aujourd'hui et améliore en vendant. Attendre le capital, le site ou la certification parfaits est une excuse raffinée pour ne jamais t'exposer au marché."
+  },
+  {
+    "id": 102,
+    "texte": "Les opinions sont la marchandise la moins chère de la terre.",
+    "auteur": "Napoleon Hill",
+    "oeuvre": "Réfléchissez et devenez riche",
+    "theme": "business",
+    "astuce": "Tout le monde a un avis sur ton projet, surtout ceux qui n'ont jamais rien bâti. Ne laisse jamais des spectateurs prudents dicter la taille de ton ambition."
+  },
+  {
+    "id": 103,
+    "texte": "Ce que l'esprit peut concevoir et croire, il peut le réaliser.",
+    "auteur": "Napoleon Hill",
+    "oeuvre": "Réfléchissez et devenez riche",
+    "theme": "business",
+    "astuce": "La croyance seule ne paie aucune facture, mais le doute sabote chaque négociation avant même qu'elle commence. Entre dans chaque deal avec la conviction calme que tu vas le conclure."
+  },
+  {
+    "id": 104,
+    "texte": "Derrière chaque grande fortune se cache un crime.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "Le Père Goriot",
+    "theme": "business",
+    "astuce": "Sans franchir la loi, comprends la leçon froide de Balzac : les grandes réussites ne naissent presque jamais en suivant poliment la file d'attente. Cherche les asymétries, les angles morts et les règles que les autres n'osent pas exploiter."
+  },
+  {
+    "id": 105,
+    "texte": "Il n'y a pas de principes, il n'y a que des événements ; il n'y a pas de lois, il n'y a que des circonstances.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "Le Père Goriot",
+    "theme": "business",
+    "astuce": "En affaires, le dogmatisme tue : une règle brillante hier peut te ruiner aujourd'hui. Adapte ton modèle, tes prix et tes alliances aux réalités du terrain, pas à la théorie."
+  },
+  {
+    "id": 106,
+    "texte": "L'argent est la vie. La monnaie fait tout.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "Le Père Goriot",
+    "theme": "business",
+    "astuce": "Arrête de culpabiliser à l'idée de facturer cher ou de parler d'argent dès le début d'un projet. La trésorerie est l'oxygène de ton indépendance : sans elle, tu subis les choix des autres."
+  },
+  {
+    "id": 107,
+    "texte": "Les dettes sont les grandes ennemies de la liberté.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "César Birotteau",
+    "theme": "business",
+    "astuce": "Chaque obligation financière fixe réduit ta capacité à dire non à un mauvais deal. Garde des charges légères et une réserve de cash pour rester libre de refuser."
+  },
+  {
+    "id": 108,
+    "texte": "Pour arriver, il faut se jeter dans cette foule comme un boulet de canon, ou s'y glisser comme une peste.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "Le Père Goriot",
+    "theme": "business",
+    "astuce": "Choisis ton arme selon tes moyens : soit tu frappes fort et visible sur un créneau précis, soit tu t'infiltres discrètement là où personne ne regarde encore. La tiédeur est la seule stratégie garantie de disparaître."
+  },
+  {
+    "id": 109,
+    "texte": "On ne réussit qu'à la condition de ne jamais montrer ses blessures.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "Illusions perdues",
+    "theme": "business",
+    "astuce": "Si un client ou un investisseur sent que tu es aux abois, il écrasera ton prix ou reculera. Garde une posture sereine et montre toujours que tu as d'autres options."
+  },
+  {
+    "id": 110,
+    "texte": "Le monde est un combat où il faut être marteau ou enclume.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "Le Père Goriot",
+    "theme": "business",
+    "astuce": "Dans chaque négociation, quelqu'un fixe le cadre — prix, délais, périmètre — et l'autre s'y plie. Prépare toujours la première proposition chiffrée pour ancrer le terrain à ton avantage."
+  },
+  {
+    "id": 111,
+    "texte": "Ce n'est pas de la bienveillance du boucher, du marchand de bière ou du boulanger que nous attendons notre dîner, mais bien du soin qu'ils apportent à leurs intérêts.",
+    "auteur": "Adam Smith",
+    "oeuvre": "La Richesse des nations",
+    "theme": "business",
+    "astuce": "Bâtis tes partenariats sur des incitations financières alignées, jamais sur l'amitié ou la bonne volonté. Quand ton partenaire gagne gros en te faisant gagner gros, tu n'as plus besoin de le surveiller."
+  },
+  {
+    "id": 112,
+    "texte": "Les gens du même métier se réunissent rarement, même pour se divertir, sans que la conversation finisse par une conspiration contre le public ou par quelque machination pour faire monter les prix.",
+    "auteur": "Adam Smith",
+    "oeuvre": "La Richesse des nations",
+    "theme": "business",
+    "astuce": "Observe comment les acteurs établis d'un secteur protègent leurs marges et leurs habitudes. C'est précisément dans ces rentes paresseuses que tu peux entrer avec une offre plus rapide et plus directe."
+  },
+  {
+    "id": 113,
+    "texte": "Le travail éloigne de nous trois grands maux : l'ennui, le vice et le besoin.",
+    "auteur": "Voltaire",
+    "oeuvre": "Candide",
+    "theme": "business",
+    "astuce": "Quand la confusion mentale ou le découragement monte, plonge dans une tâche productive concrète pendant deux heures. Produire de la valeur est le meilleur antidote à l'impuissance."
+  },
+  {
+    "id": 114,
+    "texte": "Le mieux est l'ennemi du bien.",
+    "auteur": "Voltaire",
+    "oeuvre": "La Bégueule",
+    "theme": "business",
+    "astuce": "Un produit livré à 85 % qui encaisse ses premiers clients bat tous les jours un chef-d'œuvre invisible qui dort sur ton disque dur. Publie, encaisse, perfectionne ensuite."
+  },
+  {
+    "id": 115,
+    "texte": "Que vous pensiez être capable ou non, dans les deux cas vous avez raison.",
+    "auteur": "Henry Ford",
+    "oeuvre": "Propos rapportés",
+    "theme": "business",
+    "astuce": "Ton niveau d'ambition fixe ton plafond avant même le premier effort. Si tu pars vaincu, tu ne cherches même pas les solutions ; pars du principe que c'est faisable et cherche le chemin."
+  },
+  {
+    "id": 116,
+    "texte": "L'échec est simplement l'occasion de recommencer plus intelligemment.",
+    "auteur": "Henry Ford",
+    "oeuvre": "My Life and Work",
+    "theme": "business",
+    "astuce": "Un projet raté n'est une perte que si tu gardes ton ego intact et ton carnet de leçons vide. Extrais les deux erreurs précises qui t'ont coûté cher et relance plus vite."
+  },
+  {
+    "id": 117,
+    "texte": "Les obstacles sont ces choses effrayantes que vous voyez lorsque vous quittez votre objectif des yeux.",
+    "auteur": "Henry Ford",
+    "oeuvre": "Propos rapportés",
+    "theme": "business",
+    "astuce": "Plus tu fixes la difficulté, plus elle grossit. Garde les yeux rivés sur le résultat final et traite chaque obstacle comme un simple détail logistique à contourner."
+  },
+  {
+    "id": 118,
+    "texte": "Mettez tous vos œufs dans le même panier — et surveillez ce panier.",
+    "auteur": "Andrew Carnegie",
+    "oeuvre": "Propos rapportés",
+    "theme": "business",
+    "astuce": "La diversification prématurée est l'excuse des dispersés : on ne bâtit pas une fortune en faisant cinq projets à 20 %. Concentre toute ton énergie sur un seul levier jusqu'à ce qu'il domine."
+  },
+  {
+    "id": 119,
+    "texte": "Aucun homme ne deviendra un grand chef s'il veut tout faire lui-même ou s'il veut tout le crédit pour le faire.",
+    "auteur": "Andrew Carnegie",
+    "oeuvre": "Propos rapportés",
+    "theme": "business",
+    "astuce": "Ton temps plafonne vite si tu restes l'exécutant de chaque détail. Délègue ce qui se répète, laisse la lumière aux bons éléments, et garde le contrôle de la vision et de la trésorerie."
+  },
+  {
+    "id": 120,
+    "texte": "Travaillez en équipe avec des gens plus brillants que vous : c'est la seule façon de dépasser vos propres limites.",
+    "auteur": "Andrew Carnegie",
+    "oeuvre": "Autobiography",
+    "theme": "business",
+    "astuce": "S'entourer de gens médiocres pour briller dans la pièce est le meilleur moyen de rester petit. Recrute ou associe-toi avec des profils qui te dépassent sur leur spécialité."
+  },
+  {
+    "id": 121,
+    "texte": "N'ayez pas peur de renoncer au bon pour viser l'excellent.",
+    "auteur": "John D. Rockefeller",
+    "oeuvre": "Propos rapportés",
+    "theme": "business",
+    "astuce": "Un revenu moyen mais confortable est souvent le plus grand ennemi d'une percée majeure. Sache quitter un client ou un job tiède dès qu'il t'empêche de saisir une opportunité dix fois plus grande."
+  },
+  {
+    "id": 122,
+    "texte": "Une amitié fondée sur les affaires vaut mieux que des affaires fondées sur l'amitié.",
+    "auteur": "John D. Rockefeller",
+    "oeuvre": "Propos rapportés",
+    "theme": "business",
+    "astuce": "Ne t'associe pas avec quelqu'un simplement parce que tu l'aimes bien : vérifie sa fiabilité, sa discipline et ce qu'il apporte concrètement. Le respect mutuel qui naît de résultats communs est bien plus solide."
+  },
+  {
+    "id": 123,
+    "texte": "J'aime mieux gagner 1 % des efforts de cent personnes que 100 % de mes propres efforts.",
+    "auteur": "John D. Rockefeller",
+    "oeuvre": "Propos rapportés",
+    "theme": "business",
+    "astuce": "Tant que ton revenu dépend uniquement de tes heures travaillées, tu as un plafond dur. Construis des systèmes, du logiciel, du contenu ou une équipe qui produisent même quand tu dors."
+  },
+  {
+    "id": 124,
+    "texte": "Un homme a toujours deux raisons de faire quelque chose : une bonne raison, et la vraie raison.",
+    "auteur": "J.P. Morgan",
+    "oeuvre": "Propos rapportés",
+    "theme": "business",
+    "astuce": "Quand un client dit « c'est trop cher » ou « je dois réfléchir », c'est rarement la vraie raison. Creuse avec calme jusqu'à trouver le vrai blocage — peur du risque, manque d'autorité ou priorité ailleurs."
+  },
+  {
+    "id": 125,
+    "texte": "La première chose que je regarde chez un homme, c'est le caractère : avant l'argent ou quoi que ce soit d'autre.",
+    "auteur": "J.P. Morgan",
+    "oeuvre": "Témoignage devant le Congrès (1912)",
+    "theme": "business",
+    "astuce": "Avant de prêter, d'investir ou de t'associer, vérifie le caractère et l'historique de la personne plus encore que ses garanties. Un escroc habile trouvera toujours une faille dans le contrat."
+  },
+  {
+    "id": 126,
+    "texte": "Il n'est pas de vent favorable pour celui qui ne sait où il va.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "business",
+    "astuce": "Les opportunités passent chaque semaine, mais sans cible précise tu ne sais ni lesquelles saisir ni lesquelles rejeter. Écris en une phrase ton objectif business des 90 prochains jours."
+  },
+  {
+    "id": 127,
+    "texte": "L'argent est un bon serviteur et un mauvais maître.",
+    "auteur": "Francis Bacon",
+    "oeuvre": "De dignitate et augmentis scientiarum",
+    "theme": "business",
+    "astuce": "Utilise l'argent pour acheter du temps, du levier et de la liberté de choix, jamais pour entretenir un train de vie qui t'oblige à accepter des projets que tu méprises."
+  },
+  {
+    "id": 128,
+    "texte": "Le savoir lui-même est pouvoir.",
+    "auteur": "Francis Bacon",
+    "oeuvre": "Meditationes Sacrae",
+    "theme": "business",
+    "astuce": "Dans chaque secteur, ceux qui détiennent les données, les chiffres réels et la compréhension technique fine dictent les conditions. Deviens la personne qui sait comment la machine fonctionne vraiment."
+  },
+  {
+    "id": 129,
+    "texte": "Les hommes sages créent plus d'opportunités qu'ils n'en trouvent.",
+    "auteur": "Francis Bacon",
+    "oeuvre": "Essais",
+    "theme": "business",
+    "astuce": "N'attends pas qu'un appel d'offres ou un poste s'ouvre. Va directement proposer une amélioration chiffrée à un dirigeant qui ne savait même pas qu'il pouvait régler ce problème."
+  },
+  {
+    "id": 130,
+    "texte": "L'argent est comme le fumier : il n'est bon que s'il est répandu.",
+    "auteur": "Francis Bacon",
+    "oeuvre": "Essais",
+    "theme": "business",
+    "astuce": "Laisser tout ton capital dormir par peur de perdre t'appauvrit lentement. Déploie-le sur des actifs, des outils ou des tests marketing qui multiplient ton retour."
+  },
+  {
+    "id": 131,
+    "texte": "Ce n'est pas le plus fort de l'espèce qui survit, ni le plus intelligent, mais celui qui s'adapte le mieux au changement.",
+    "auteur": "Leon C. Megginson",
+    "oeuvre": "Interprétation de Darwin (1963)",
+    "theme": "business",
+    "astuce": "L'attachement sentimental à ton premier produit ou à ta vieille méthode est mortel. Mesure ce que le marché achète réellement aujourd'hui et pivote sans état d'âme."
+  },
+  {
+    "id": 132,
+    "texte": "Ne vendez pas la peau de l'ours avant de l'avoir tué.",
+    "auteur": "Jean de La Fontaine",
+    "oeuvre": "Fables",
+    "theme": "business",
+    "astuce": "Un accord verbal ou un « c'est presque signé » vaut zéro dans ta trésorerie. Ne dépense jamais un centime et n'annonce jamais un deal tant que l'argent n'est pas sur le compte."
+  },
+  {
+    "id": 133,
+    "texte": "En toute chose il faut considérer la fin.",
+    "auteur": "Jean de La Fontaine",
+    "oeuvre": "Fables",
+    "theme": "business",
+    "astuce": "Avant d'entrer dans une association, un contrat ou un projet, demande-toi comment tu en sors si ça tourne mal. Une bonne porte de sortie te donne un pouvoir de négociation immense dès le premier jour."
+  },
+  {
+    "id": 134,
+    "texte": "La raison du plus fort est toujours la meilleure.",
+    "auteur": "Jean de La Fontaine",
+    "oeuvre": "Fables",
+    "theme": "business",
+    "astuce": "Sur un marché, la morale ne protège pas les petits acteurs sans différenciation. Construis une niche défendable, une marque forte ou une compétence rare pour ne jamais te faire écraser par plus gros."
+  },
+  {
+    "id": 135,
+    "texte": "Patience et longueur de temps font plus que force ni que rage.",
+    "auteur": "Jean de La Fontaine",
+    "oeuvre": "Fables",
+    "theme": "business",
+    "astuce": "Un coup d'éclat isolé impressionne une semaine ; une exécution régulière pendant 18 mois construit un empire. Mieux vaut un rythme soutenable chaque jour que des sprints épuisants suivis d'abandons."
+  },
+  {
+    "id": 136,
+    "texte": "La persévérance vient à bout de tout, et la précipitation gâte tout.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "business",
+    "astuce": "Ne confonds jamais vitesse d'exécution et précipitation brouillonne. Avance chaque jour avec constance sur un plan clair au lieu de changer de stratégie toutes les deux semaines."
+  },
+  {
+    "id": 137,
+    "texte": "Ce n'est pas parce que les choses sont difficiles que nous n'osons pas, c'est parce que nous n'osons pas qu'elles sont difficiles.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "business",
+    "astuce": "La plupart des barrières d'un marché n'existent que dans la tête de ceux qui n'ont jamais frappé à la porte. Tente l'approche directe aujourd'hui : le simple fait d'oser te place devant 95 % des gens."
+  },
+  {
+    "id": 138,
+    "texte": "Qui veut la fin veut les moyens.",
+    "auteur": "Blaise Pascal",
+    "oeuvre": "Les Provinciales",
+    "theme": "business",
+    "astuce": "Vouloir un résultat d'élite tout en gardant des efforts moyens est une contradiction. Aligne ton niveau d'investissement — temps, capital, discipline — sur l'ampleur réelle de ce que tu réclames."
+  },
+  {
+    "id": 139,
+    "texte": "Les affaires, c'est bien simple : c'est l'argent des autres.",
+    "auteur": "Alexandre Dumas fils",
+    "oeuvre": "La Question d'argent",
+    "theme": "business",
+    "astuce": "Comprends le levier : préventes, acomptes clients, partenariats ou capital tiers te permettent de croître sans attendre d'avoir tout épargné toi-même. Finance ta croissance avec le marché, pas seulement avec ta poche."
+  },
+  {
+    "id": 140,
+    "texte": "L'or gouverne le monde, et celui qui possède l'or fait les règles.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "Eugénie Grandet",
+    "theme": "business",
+    "astuce": "L'indépendance financière n'est pas un luxe esthétique, c'est ton bouclier stratégique. Accumule des actifs productifs avant de chercher le prestige social."
+  },
+  {
+    "id": 141,
+    "texte": "La fortune sourit aux audacieux.",
+    "auteur": "Virgile",
+    "oeuvre": "Énéide",
+    "theme": "business",
+    "astuce": "Dans un marché encombré, la prudence excessive te rend invisible. Fais l'offre que tes concurrents n'osent pas formuler, garantis un résultat net et prends la place."
+  },
+  {
+    "id": 142,
+    "texte": "L'homme n'est pas maître dans sa propre maison.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Introduction à la psychanalyse",
+    "theme": "seduction",
+    "astuce": "Les gens ne savent pas vraiment pourquoi ils désirent quelqu'un : leurs choix obéissent à des déclencheurs inconscients, pas à des listes de critères logiques. Parle à l'émotion et à l'imaginaire plutôt que d'argumenter tes qualités."
+  },
+  {
+    "id": 143,
+    "texte": "Là où ils aiment, ils ne désirent pas, et là où ils désirent, ils ne peuvent aimer.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Sur le plus général des rabaissements de la vie amoureuse",
+    "theme": "seduction",
+    "astuce": "La familiarité excessive et le confort maternel étouffent le désir charnel. Préserve une part d'altérité, de tension et d'imprévisibilité dans la relation pour que l'attirance ne s'éteigne pas dans l'habitude."
+  },
+  {
+    "id": 144,
+    "texte": "Un obstacle est nécessaire pour faire monter la libido à son plus haut degré.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Sur le plus général des rabaissements de la vie amoureuse",
+    "theme": "seduction",
+    "astuce": "Ce qui se livre trop vite et sans résistance perd immédiatement de sa charge érotique. Cultive le rythme, la retenue et une légère distance : la tension naît de l'espace qui reste à franchir."
+  },
+  {
+    "id": 145,
+    "texte": "Les pulsions sexuelles sont remarquablement plastiques : elles peuvent se remplacer les unes les autres et transférer toute leur intensité vers d'autres buts.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Trois essais sur la théorie sexuelle",
+    "theme": "seduction",
+    "astuce": "Ton énergie libidinale est un carburant brut : ne la gaspille pas en distractions passives. Canalise-la dans ton charisme, ton ambition créative et une présence magnétique qui se ressent dès que tu entres dans une pièce."
+  },
+  {
+    "id": 146,
+    "texte": "La civilisation s'édifie sur le renoncement aux pulsions.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Malaise dans la civilisation",
+    "theme": "seduction",
+    "astuce": "Sous le vernis poli des conventions sociales, chacun porte des désirs réprimés qui ne demandent qu'un espace sûr et complice pour s'exprimer. Celui qui sait lire les non-dits sans juger devient irrésistible."
+  },
+  {
+    "id": 147,
+    "texte": "Les mortels ne peuvent garder aucun secret : si leurs lèvres se taisent, ils bavardent avec le bout des doigts ; la trahison suinte par tous les pores.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Cinq psychanalyses (Cas Dora)",
+    "theme": "seduction",
+    "astuce": "Écoute moins ce qu'une personne dit vouloir et observe son corps : regard qui s'attarde, posture, ton de voix, micro-hésitations. Les signaux involontaires disent toujours la vérité sur l'attirance réelle."
+  },
+  {
+    "id": 148,
+    "texte": "Le rêve est la voie royale qui mène à la connaissance de l'inconscient.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "L'Interprétation du rêve",
+    "theme": "seduction",
+    "astuce": "La séduction opère dans le fantasme bien avant le réel. Laisse des silences, des sous-entendus élégants et des images ouvertes : l'imagination de l'autre travaillera pour toi bien mieux que tes explications."
+  },
+  {
+    "id": 149,
+    "texte": "Le bonheur, dans le sens le plus restreint, provient de la satisfaction plutôt soudaine de besoins ayant atteint une haute tension.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Malaise dans la civilisation",
+    "theme": "seduction",
+    "astuce": "L'intensité d'un moment dépend de la montée en tension qui le précède. Ne précipite jamais le dénouement : bâtis l'attente par le regard, le jeu verbal et la lenteur calculée."
+  },
+  {
+    "id": 150,
+    "texte": "Nous ne sommes jamais aussi vulnérables que lorsque nous aimons.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Malaise dans la civilisation",
+    "theme": "seduction",
+    "astuce": "Aimer expose tes failles, mais perdre ton centre te fait perdre aussi le désir de l'autre. Garde toujours ta vie, tes projets et ton indépendance émotionnelle intacts même au cœur de la passion."
+  },
+  {
+    "id": 151,
+    "texte": "Le narcissisme d'une personne exerce un grand attrait sur ceux qui ont renoncé à la pleine mesure de leur propre narcissisme.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Pour introduire le narcissisme",
+    "theme": "seduction",
+    "astuce": "Une personne qui s'aime, qui se suffit à elle-même et ne quémande aucune validation exerce un magnétisme immédiat. L'autosuffisance calme séduit infiniment plus que l'empressement."
+  },
+  {
+    "id": 152,
+    "texte": "Ce qui est refoulé revient toujours.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "L'Homme Moïse et la religion monothéiste",
+    "theme": "seduction",
+    "astuce": "Nier tes désirs ou jouer un rôle trop sage finit toujours par exploser maladroitement. Assume ton tempérament avec calme et élégance : l'authenticité assumée a une force que la censure n'aura jamais."
+  },
+  {
+    "id": 153,
+    "texte": "L'amour et le travail sont les pierres angulaires de notre humanité.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Propos rapportés (Erikson)",
+    "theme": "seduction",
+    "astuce": "Ne sacrifie jamais ta trajectoire personnelle pour une histoire, et n'étouffe pas ta vie sensuelle sous le travail. Les deux s'alimentent : quelqu'un qui bâtit sa vie est toujours plus désirable."
+  },
+  {
+    "id": 154,
+    "texte": "L'amour est le désir de ce que l'on n'a pas.",
+    "auteur": "Platon",
+    "oeuvre": "Le Banquet",
+    "theme": "seduction",
+    "astuce": "Le désir vit de manque, jamais de saturation. Si tu combles tous les désirs de l'autre avant même qu'ils ne naissent, tu tues le moteur même de son attirance."
+  },
+  {
+    "id": 155,
+    "texte": "Amour n'est ni riche ni pauvre ; il est toujours en chasse, rusé, tendre et audacieux.",
+    "auteur": "Platon",
+    "oeuvre": "Le Banquet",
+    "theme": "seduction",
+    "astuce": "La séduction est un mouvement vivant, pas un statut acquis une fois pour toutes. Même en couple établi, continue de surprendre, de provoquer et de reconquérir au lieu de t'installer dans la routine."
+  },
+  {
+    "id": 156,
+    "texte": "La beauté est la seule forme spirituelle que nos sens puissent percevoir directement.",
+    "auteur": "Platon",
+    "oeuvre": "Phèdre",
+    "theme": "seduction",
+    "astuce": "Ne néglige jamais l'esthétique — allure, parfum, posture, voix, cadre. Les sens ouvrent la porte bien avant que l'esprit n'ait commencé à juger."
+  },
+  {
+    "id": 157,
+    "texte": "Au contact de l'amour, chacun devient poète.",
+    "auteur": "Platon",
+    "oeuvre": "Le Banquet",
+    "theme": "seduction",
+    "astuce": "Un mot juste, singulier et inattendu marque dix fois plus qu'un compliment banal répété à tout le monde. Observe un détail précis chez l'autre que personne d'autre n'a vu et nomme-le."
+  },
+  {
+    "id": 158,
+    "texte": "On désire posséder le bien — et ce que l'on possède déjà avec certitude cesse d'enflammer le désir.",
+    "auteur": "Platon",
+    "oeuvre": "Le Banquet",
+    "theme": "seduction",
+    "astuce": "Ne te laisse jamais devenir un acquis garanti. Maintiens une vie riche, des cercles propres et un jardin secret qui rappellent sans un mot que ta présence est un choix, pas une dette."
+  },
+  {
+    "id": 159,
+    "texte": "Si tu veux être aimé, sois aimable — et surtout, rends-toi désirable.",
+    "auteur": "Ovide",
+    "oeuvre": "L'Art d'aimer",
+    "theme": "seduction",
+    "astuce": "N'attends pas qu'on t'aime par charité ou par mérite moral. Travaille ton allure, ton esprit, ton humour et ta présence jusqu'à devenir naturellement magnétique."
+  },
+  {
+    "id": 160,
+    "texte": "Ce qui est permis sans peine plaît peu ; ce qui est interdit ou difficile enflamme davantage.",
+    "auteur": "Ovide",
+    "oeuvre": "Les Amours",
+    "theme": "seduction",
+    "astuce": "Introduis du jeu, de la taquinerie et de petits défis dans tes échanges. Un soupçon de résistance malicieuse multiplie l'envie bien plus qu'un accord immédiat sur tout."
+  },
+  {
+    "id": 161,
+    "texte": "L'art se cache sous l'apparence du naturel : s'il se voit, il fait rougir et détruit la confiance.",
+    "auteur": "Ovide",
+    "oeuvre": "L'Art d'aimer",
+    "theme": "seduction",
+    "astuce": "Les techniques de séduction visibles font fuir et paraissent ridicules. Intègre l'aisance, le regard et le rythme jusqu'à ce qu'ils coulent sans effort apparent."
+  },
+  {
+    "id": 162,
+    "texte": "Souvent, celui qui feint d'aimer finit par aimer vraiment.",
+    "auteur": "Ovide",
+    "oeuvre": "L'Art d'aimer",
+    "theme": "seduction",
+    "astuce": "Attention à ton propre jeu : jouer la passion de trop près finit par piéger le joueur lui-même. Sache exactement jusqu'où tu veux t'impliquer avant de déclencher l'incendie."
+  },
+  {
+    "id": 163,
+    "texte": "L'absence légère nourrit l'amour ; une trop longue absence le tue.",
+    "auteur": "Ovide",
+    "oeuvre": "L'Art d'aimer",
+    "theme": "seduction",
+    "astuce": "Dose ta distance avec précision : disparais juste assez longtemps pour créer le manque et raviver la pensée, jamais assez pour laisser quelqu'un d'autre occuper l'espace."
+  },
+  {
+    "id": 164,
+    "texte": "Toute femme — et tout être humain — aime qu'on la courtise, même celle qui semble résister.",
+    "auteur": "Ovide",
+    "oeuvre": "L'Art d'aimer",
+    "theme": "seduction",
+    "astuce": "La froideur initiale est souvent un filtre destiné à éliminer les hésitants. Garde une audace élégante, calme et sans insistance lourde : l'assurance tranquille passe les filtres."
+  },
+  {
+    "id": 165,
+    "texte": "La goutte d'eau creuse la pierre, non par sa force, mais par sa constance.",
+    "auteur": "Ovide",
+    "oeuvre": "Pontiques",
+    "theme": "seduction",
+    "astuce": "En séduction comme ailleurs, l'élégance répétée bat l'esbroufe d'un soir. Des attentions fines, bien dosées et imprévisibles s'impriment durablement dans l'esprit."
+  },
+  {
+    "id": 166,
+    "texte": "Le plaisir volé a plus de saveur que celui qui s'offre au grand jour.",
+    "auteur": "Ovide",
+    "oeuvre": "L'Art d'aimer",
+    "theme": "seduction",
+    "astuce": "Crée des codes secrets, des regards complices au milieu d'une foule et des moments à part. Le sentiment d'exclusivité partagée décuple l'alchimie."
+  },
+  {
+    "id": 167,
+    "texte": "La cristallisation est l'opération de l'esprit qui tire de tout ce qui se présente la découverte que l'objet aimé a de nouvelles perfections.",
+    "auteur": "Stendhal",
+    "oeuvre": "De l'amour",
+    "theme": "seduction",
+    "astuce": "L'autre tombe amoureux de l'image qu'il construit de toi dans les silences entre vos rencontres. Ne te raconte jamais entièrement d'un coup : laisse-lui de la matière pour rêver."
+  },
+  {
+    "id": 168,
+    "texte": "La beauté n'est que la promesse du bonheur.",
+    "auteur": "Stendhal",
+    "oeuvre": "De l'amour",
+    "theme": "seduction",
+    "astuce": "Ce qui captive durablement, ce n'est pas la perfection froide, c'est l'intensité de vie et de plaisir que ta présence promet. Irradie de la vitalité et du goût pour la vie."
+  },
+  {
+    "id": 169,
+    "texte": "En amour, le doute est le plus puissant aiguillon de la passion.",
+    "auteur": "Stendhal",
+    "oeuvre": "De l'amour",
+    "theme": "seduction",
+    "astuce": "Une petite incertitude maintient l'attention en éveil, tandis que la certitude totale endort. Alterne chaleur sincère quand vous êtes ensemble et indépendance calme quand vous êtes séparés."
+  },
+  {
+    "id": 170,
+    "texte": "On peut tout acquérir dans la solitude, hormis du caractère — et la science du cœur.",
+    "auteur": "Stendhal",
+    "oeuvre": "De l'amour",
+    "theme": "seduction",
+    "astuce": "On n'apprend pas la psychologie du désir dans la théorie. Expose-toi, observe les réactions réelles, encaisse les refus sans drame et affine ton instinct au contact du réel."
+  },
+  {
+    "id": 171,
+    "texte": "La vanité est le grand ressort des actions humaines, surtout en amour.",
+    "auteur": "Stendhal",
+    "oeuvre": "De l'amour",
+    "theme": "seduction",
+    "astuce": "Fais sentir à l'autre qu'avec toi il est plus brillant, plus audacieux et plus désirable que partout ailleurs. On s'attache irrésistiblement à celui qui élève l'image qu'on a de soi."
+  },
+  {
+    "id": 172,
+    "texte": "L'esprit ne sert qu'à rendre la passion plus redoutable quand elle s'empare d'une âme fière.",
+    "auteur": "Stendhal",
+    "oeuvre": "Le Rouge et le Noir",
+    "theme": "seduction",
+    "astuce": "L'attirance purement physique s'use vite sans tension intellectuelle. Provoque, débat, surprends par ton point de vue : un esprit vif tient le désir en haleine bien plus longtemps."
+  },
+  {
+    "id": 173,
+    "texte": "La beauté est une forme du génie — supérieure même au génie, puisqu'elle n'a pas besoin d'explication.",
+    "auteur": "Oscar Wilde",
+    "oeuvre": "Le Portrait de Dorian Gray",
+    "theme": "seduction",
+    "astuce": "Ne sous-estime jamais le pouvoir silencieux de la présence physique et du style. Soigner ton image n'est pas de la vanité : c'est un multiplicateur immédiat d'influence et de désir."
+  },
+  {
+    "id": 174,
+    "texte": "Le seul moyen de se débarrasser d'une tentation, c'est d'y céder.",
+    "auteur": "Oscar Wilde",
+    "oeuvre": "Le Portrait de Dorian Gray",
+    "theme": "seduction",
+    "astuce": "L'excès de retenue finit par te rendre rigide et prévisible. Sache parfois assumer tes envies avec panache et légèreté : l'audace assumée a un charme fou."
+  },
+  {
+    "id": 175,
+    "texte": "On devrait toujours être légèrement improbable.",
+    "auteur": "Oscar Wilde",
+    "oeuvre": "Phrases et philosophies à l'usage de la jeunesse",
+    "theme": "seduction",
+    "astuce": "La prévisibilité est le tue-l'amour numéro un. Casse les schémas attendus par une répartie inattendue, un changement de rythme ou une initiative audacieuse."
+  },
+  {
+    "id": 176,
+    "texte": "S'aimer soi-même est le début d'une histoire d'amour qui durera toute une vie.",
+    "auteur": "Oscar Wilde",
+    "oeuvre": "Un mari idéal",
+    "theme": "seduction",
+    "astuce": "La façon dont tu te traites enseigne silencieusement aux autres comment te traiter. Exige des standards élevés pour toi-même et les autres s'aligneront d'instinct."
+  },
+  {
+    "id": 177,
+    "texte": "Il n'y a qu'une chose au monde pire que de faire parler de soi, c'est de ne pas faire parler de soi.",
+    "auteur": "Oscar Wilde",
+    "oeuvre": "Le Portrait de Dorian Gray",
+    "theme": "seduction",
+    "astuce": "L'indifférence est la seule vraie défaite en séduction. Mieux vaut provoquer une légère friction, un rire nerveux ou un débat piquant que de laisser une impression tiède et polie."
+  },
+  {
+    "id": 178,
+    "texte": "Les femmes sont faites pour être aimées, non pour être comprises.",
+    "auteur": "Oscar Wilde",
+    "oeuvre": "Le Sphinx sans secret",
+    "theme": "seduction",
+    "astuce": "Vouloir tout rationaliser et tout expliquer tue le charme sur-le-champ. Laisse de la place au mystère, au jeu et aux contradictions vivantes."
+  },
+  {
+    "id": 179,
+    "texte": "Le cœur est fait pour être brisé.",
+    "auteur": "Oscar Wilde",
+    "oeuvre": "De Profundis",
+    "theme": "seduction",
+    "astuce": "Ne ferme pas ta sensibilité par peur de souffrir, mais garde toujours les yeux ouverts sur les actes réels de l'autre plutôt que sur ses promesses."
+  },
+  {
+    "id": 180,
+    "texte": "L'amour, si éthéré qu'il se donne des airs, plonge toutes ses racines dans l'instinct sexuel.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Le Monde comme volonté et comme représentation",
+    "theme": "seduction",
+    "astuce": "Cesse d'opposer grands sentiments et désir physique : sans étincelle charnelle, la plus belle complicité glisse vite vers la simple amitié. Entretiens la polarité et la tension physique."
+  },
+  {
+    "id": 181,
+    "texte": "La passion amoureuse s'enflamme à proportion de l'exclusivité qu'elle prête à l'objet aimé.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Métaphysique de l'amour sexuel",
+    "theme": "seduction",
+    "astuce": "Ce qui rend quelqu'un irremplaçable n'est pas d'être « gentil », mais d'avoir une singularité tranchée — style, voix, caractère, univers. Ne lisse jamais ce qui te rend unique."
+  },
+  {
+    "id": 182,
+    "texte": "La politesse est à la nature humaine ce que la chaleur est à la cire.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Aphorismes sur la sagesse dans la vie",
+    "theme": "seduction",
+    "astuce": "Le charme raffiné et les bonnes manières ouvrent des portes que la brutalité verrouille. Associe une courtoisie impeccable à une assurance ferme : ce contraste est redoutable."
+  },
+  {
+    "id": 183,
+    "texte": "Il y a toujours un peu de folie dans l'amour, mais il y a toujours aussi un peu de raison dans la folie.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Ainsi parlait Zarathoustra",
+    "theme": "seduction",
+    "astuce": "Écoute ton instinct quand une personne t'attire ou te met mal à l'aise : ton inconscient capte souvent en trois secondes ce que ta raison met trois mois à admettre."
+  },
+  {
+    "id": 184,
+    "texte": "La sensualité précipite souvent la croissance de l'amour, de sorte que la racine reste faible et facile à arracher.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Par-delà bien et mal",
+    "theme": "seduction",
+    "astuce": "Si tu veux une emprise durable et pas seulement un feu de paille, construis la complicité mentale et la tension émotionnelle avant ou en parallèle de l'intimité physique."
+  },
+  {
+    "id": 185,
+    "texte": "Degré et nature de la sexualité d'un homme s'élèvent jusqu'au sommet ultime de son esprit.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Par-delà bien et mal",
+    "theme": "seduction",
+    "astuce": "Ton rapport au désir reflète ton rapport au risque, à la créativité et au pouvoir. Cultive une énergie vitale assumée, libre de toute honte mesquine."
+  },
+  {
+    "id": 186,
+    "texte": "La force d'aimer n'est pas l'abandon de soi, mais le désir de créer un être plus haut à travers l'autre.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Ainsi parlait Zarathoustra",
+    "theme": "seduction",
+    "astuce": "Choisis des partenaires qui aiguisent ton ambition et ta vitalité, jamais ceux qui exigent que tu te rapetisses pour les rassurer."
+  },
+  {
+    "id": 187,
+    "texte": "L'absence diminue les médiocres passions et augmente les grandes, comme le vent éteint les bougies et allume le feu.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "seduction",
+    "astuce": "L'absence est le meilleur test de vérité d'une relation. Prends un peu de recul : si l'autre disparaît, tu viens de gagner du temps ; si l'autre te cherche avec plus d'intensité, tu tiens le levier."
+  },
+  {
+    "id": 188,
+    "texte": "Il y a des gens qui n'auraient jamais été amoureux s'ils n'avaient jamais entendu parler de l'amour.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "seduction",
+    "astuce": "Beaucoup tombent amoureux du scénario et de l'atmosphère plus que de la personne. Sache créer une mise en scène mémorable — lieu, ambiance, rythme — qui sort du quotidien."
+  },
+  {
+    "id": 189,
+    "texte": "Le plaisir de l'amour est d'aimer, et l'on est plus heureux par la passion que l'on a que par celle que l'on donne.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "seduction",
+    "astuce": "Ne cherche pas seulement à prouver que tu aimes : laisse l'autre s'investir, faire des efforts et te conquérir. On s'attache bien plus à quelqu'un pour qui l'on a déjà investi."
+  },
+  {
+    "id": 190,
+    "texte": "La jalousie naît toujours avec l'amour, mais elle ne meurt pas toujours avec lui.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "seduction",
+    "astuce": "Ne fais jamais de crises de jalousie : elles trahissent l'insécurité et tuent l'attirance. À l'inverse, le simple fait que tu restes convoité sans jamais le jouer grossièrement maintient la tension."
+  },
+  {
+    "id": 191,
+    "texte": "Il n'y a point de déguisement qui puisse longtemps cacher l'amour où il est, ni le feindre où il n'est pas.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "seduction",
+    "astuce": "Ne gaspille jamais ton énergie à décoder des signaux tièdes. Quand quelqu'un te désire vraiment, ses actes finissent toujours par le trahir sans ambiguïté."
+  },
+  {
+    "id": 192,
+    "texte": "On pardonne tant que l'on aime.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "seduction",
+    "astuce": "Le désir pardonne presque tout sauf l'ennui et la faiblesse. Sois mémorable et entier plutôt que de marcher sur des œufs pour ne jamais déplaire."
+  },
+  {
+    "id": 193,
+    "texte": "Il y a de bons mariages, mais il n'y en a point de délicieux.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "seduction",
+    "astuce": "La routine administrative tue la flamme si on la laisse faire. Protège des moments hors du quotidien, sans logistique ni comptes à rendre, dédiés uniquement au jeu et au désir."
+  },
+  {
+    "id": 194,
+    "texte": "L'amour est la poésie des sens.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "La Physiologie du mariage",
+    "theme": "seduction",
+    "astuce": "Soigne les détails sensoriels : voix posée, contact bref et assumé, regard soutenu une seconde de plus que la norme. Ce sont ces micro-signaux qui allument le courant."
+  },
+  {
+    "id": 195,
+    "texte": "En amour, tout est vrai, tout est faux ; et c'est la seule chose sur laquelle on ne puisse pas dire une absurdité.",
+    "auteur": "Sébastien-Roch Nicolas de Chamfort",
+    "oeuvre": "Maximes et pensées",
+    "theme": "seduction",
+    "astuce": "Abandonne l'idée qu'il existe une formule mécanique valable pour tout le monde. Observe la psychologie singulière de la personne en face de toi et adapte ton rythme à sa sensibilité."
+  },
+  {
+    "id": 196,
+    "texte": "L'amour, tel qu'il existe dans la société, n'est que l'échange de deux fantaisies et le contact de deux épidermes.",
+    "auteur": "Sébastien-Roch Nicolas de Chamfort",
+    "oeuvre": "Maximes et pensées",
+    "theme": "seduction",
+    "astuce": "Ne sur-interprète jamais une attirance fulgurante comme un engagement de vie. Savoure l'intensité lucide de l'instant sans projeter des promesses que l'autre n'a pas faites."
+  },
+  {
+    "id": 197,
+    "texte": "L'amour est le seul sentiment qui ne souffre pas la médiocrité : il veut des contrastes, de la surprise et du mystère.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "La Physiologie du mariage",
+    "theme": "seduction",
+    "astuce": "Évite les rendez-vous interchangeables et les conversations tièdes. Crée des contrastes — calme puis audace, distance puis intensité — pour imprimer une marque durable."
+  },
+  {
+    "id": 198,
+    "texte": "La constance en amour est une inconstance perpétuelle qui fait que notre cœur s'attache successivement à toutes les qualités de la personne que nous aimons.",
+    "auteur": "François de La Rochefoucauld",
+    "oeuvre": "Maximes",
+    "theme": "seduction",
+    "astuce": "Continue d'évoluer, d'apprendre et de te réinventer. Quand tu deviens une personne plus intéressante chaque année, ton partenaire a toujours quelqu'un de nouveau à désirer."
+  },
+  {
+    "id": 199,
+    "texte": "La volupté unique et suprême de l'amour gît dans la certitude de faire le mal.",
+    "auteur": "Charles Baudelaire",
+    "oeuvre": "Fusées",
+    "theme": "seduction",
+    "astuce": "L'érotisme se nourrit d'un léger goût d'interdit et de transgression ludique. Brise les codes trop sages par un sous-entendu audacieux ou un rendez-vous hors cadre."
+  },
+  {
+    "id": 200,
+    "texte": "Il faut être toujours ivre. Tout est là : c'est l'unique question.",
+    "auteur": "Charles Baudelaire",
+    "oeuvre": "Le Spleen de Paris",
+    "theme": "seduction",
+    "astuce": "Les gens sont attirés par ceux qui vivent avec intensité. Quelqu'un qui brûle pour ses passions et ses envies réveille instantanément ceux qui s'ennuient."
+  },
+  {
+    "id": 201,
+    "texte": "L'amour n'est autre chose que la soif de cette jouissance en un sujet désiré.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "seduction",
+    "astuce": "Ne déguise pas le désir sous une amitié hypocrite. Une intention claire, assumée avec élégance et légèreté, crée cent fois plus de respect et de tension que la zone grise."
+  },
+  {
+    "id": 202,
+    "texte": "La difficulté donne prix aux choses.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "seduction",
+    "astuce": "Plus tu fais sentir que ton temps et ton affection sont sélectifs, plus ils prennent de la valeur. Ne brade jamais ton attention pour acheter de la compagnie."
+  },
+  {
+    "id": 203,
+    "texte": "Il faut savoir faire les sottises que nous demande notre caractère.",
+    "auteur": "Sébastien-Roch Nicolas de Chamfort",
+    "oeuvre": "Maximes et pensées",
+    "theme": "seduction",
+    "astuce": "Trop de calcul froid te rend mécanique. Assume parfois un geste audacieux, impulsif et assumé : c'est ce qui fait basculer une attirance polie en vrai coup de foudre."
+  },
+  {
+    "id": 204,
+    "texte": "Le désir fleurit, la possession flétrit toutes choses.",
+    "auteur": "Marcel Proust",
+    "oeuvre": "Les Plaisirs et les Jours",
+    "theme": "seduction",
+    "astuce": "Ne cherche jamais à contrôler totalement l'autre ni à tout savoir de ses pensées. Préserve une zone d'indépendance et d'inconnu : c'est l'oxygène du désir."
+  },
+  {
+    "id": 205,
+    "texte": "On n'aime que ce qu'on ne possède pas tout entier.",
+    "auteur": "Marcel Proust",
+    "oeuvre": "La Prisonnière",
+    "theme": "seduction",
+    "astuce": "Reste toujours légèrement insaisissable. Même dans la plus grande intimité, garde tes ambitions, tes secrets et une part de toi qui n'appartient qu'à toi."
+  },
+  {
+    "id": 206,
+    "texte": "L'amour, c'est l'espace et le temps rendus sensibles au cœur.",
+    "auteur": "Marcel Proust",
+    "oeuvre": "La Prisonnière",
+    "theme": "seduction",
+    "astuce": "Associe ta présence à des lieux, des musiques et des sensations fortes. Quand l'autre recroisera ces repères sans toi, tu occuperas instantanément son esprit."
+  },
+  {
+    "id": 207,
+    "texte": "L'amour-passion nous transporte au-delà de tous les intérêts ; il se nourrit de ce que l'imagination ajoute au réel.",
+    "auteur": "Stendhal",
+    "oeuvre": "De l'amour",
+    "theme": "seduction",
+    "astuce": "Coupe un échange au sommet de sa chaleur plutôt qu'après qu'il se soit essoufflé. Partir cinq minutes trop tôt laisse un goût de trop peu qui garantit le prochain rendez-vous."
+  },
+  {
+    "id": 208,
+    "texte": "Il est plus facile de nuire que de faire du bien, et la vraie force se révèle quand on dispose d'un pouvoir sans contrôle.",
+    "auteur": "Platon",
+    "oeuvre": "La République (Mythe de l'anneau de Gygès)",
+    "theme": "philosophie",
+    "astuce": "Ne juge jamais la fiabilité de quelqu'un quand il est surveillé. Observe ce qu'il fait quand personne ne regarde et qu'il croit ne risquer aucune sanction : c'est son vrai visage."
+  },
+  {
+    "id": 209,
+    "texte": "Le prix que paient les gens sages pour leur indifférence aux affaires publiques, c'est d'être gouvernés par des hommes qui ne les valent pas.",
+    "auteur": "Platon",
+    "oeuvre": "La République",
+    "theme": "philosophie",
+    "astuce": "Si tu refuses de t'impliquer dans les décisions de ton équipe, de ton marché ou de ton milieu par dégoût de la politique, des gens moins compétents décideront à ta place. Prends ton siège à la table."
+  },
+  {
+    "id": 210,
+    "texte": "Parmi tous les animaux, l'homme sans discipline est le plus difficile à manier.",
+    "auteur": "Platon",
+    "oeuvre": "Les Lois",
+    "theme": "philosophie",
+    "astuce": "Ne fais jamais confiance à quelqu'un qui ne sait pas tenir ses propres impulsions. Et commence par dompter les tiennes : la maîtrise de soi est le premier signe de puissance."
+  },
+  {
+    "id": 211,
+    "texte": "Une vie sans examen ne vaut pas la peine d'être vécue.",
+    "auteur": "Platon",
+    "oeuvre": "Apologie de Socrate",
+    "theme": "philosophie",
+    "astuce": "Une fois par mois, mets tes choix à nu sans complaisance : qu'est-ce qui te rapporte vraiment, qu'est-ce qui te draine, et quelles illusions tu refuses encore de regarder en face ?"
+  },
+  {
+    "id": 212,
+    "texte": "La première et la plus belle des victoires est de se vaincre soi-même.",
+    "auteur": "Platon",
+    "oeuvre": "Les Lois",
+    "theme": "philosophie",
+    "astuce": "Celui qui ne sait pas tenir ses propres impulsions — colère, distraction, orgueil — sera toujours manipulé par celui qui les déclenche. Maîtrise ton tempérament avant de vouloir diriger qui que ce soit."
+  },
+  {
+    "id": 213,
+    "texte": "L'opinion est le milieu entre la connaissance et l'ignorance.",
+    "auteur": "Platon",
+    "oeuvre": "La République",
+    "theme": "philosophie",
+    "astuce": "Ne construis jamais une décision majeure sur des rumeurs, des tendances sociales ou l'avis de la majorité. Vérifie les faits bruts à la source avant d'engager ton argent ou ta réputation."
+  },
+  {
+    "id": 214,
+    "texte": "L'excès de liberté ne peut mener qu'à un excès de servitude, aussi bien chez l'individu que dans l'État.",
+    "auteur": "Platon",
+    "oeuvre": "La République",
+    "theme": "philosophie",
+    "astuce": "Sans structure ni règles personnelles, ta liberté se transforme vite en chaos et en dépendance aux distractions. Impose-toi ton propre cadre avant que la réalité ne t'impose le sien."
+  },
+  {
+    "id": 215,
+    "texte": "Le commencement est la moitié du tout.",
+    "auteur": "Platon",
+    "oeuvre": "Les Lois",
+    "theme": "philosophie",
+    "astuce": "La friction la plus forte se trouve dans les dix premières minutes d'une action difficile. Lance le premier pas imparfait tout de suite : une fois le mouvement enclenché, l'inertie travaille pour toi."
+  },
+  {
+    "id": 216,
+    "texte": "Celui qui sort de la caverne vers la lumière est d'abord ébloui, et ceux qui restent enchaînés préféreraient le tuer plutôt que d'abandonner leurs ombres.",
+    "auteur": "Platon",
+    "oeuvre": "La République",
+    "theme": "philosophie",
+    "astuce": "Ne perds pas ton énergie à vouloir réveiller ceux qui tiennent à leurs illusions. Avance avec lucidité et garde tes découvertes pour ceux qui veulent réellement voir."
+  },
+  {
+    "id": 217,
+    "texte": "La nécessité est la mère de l'invention.",
+    "auteur": "Platon",
+    "oeuvre": "La République",
+    "theme": "philosophie",
+    "astuce": "Arrête d'attendre des ressources abondantes pour créer. Les contraintes serrées de temps ou de budget forcent ton cerveau à trouver des solutions plus rusées que celles des acteurs confortables."
+  },
+  {
+    "id": 218,
+    "texte": "L'ignorance est la racine et la tige de tous les maux.",
+    "auteur": "Platon",
+    "oeuvre": "Protagoras",
+    "theme": "philosophie",
+    "astuce": "Ce que tu ne sais pas sur ton métier, sur la finance ou sur la psychologie humaine te coûte de l'argent chaque mois. Comble tes lacunes stratégiques avant qu'un adversaire ne les exploite."
+  },
+  {
+    "id": 219,
+    "texte": "Ce qui ne me tue pas me rend plus fort.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Crépuscule des idoles",
+    "theme": "philosophie",
+    "astuce": "Chaque claque — perte financière, trahison, refus — t'immunise si tu en tires une règle d'action froide au lieu d'un traumatisme. Transforme chaque cicatrice en armure stratégique."
+  },
+  {
+    "id": 220,
+    "texte": "Celui qui a un pourquoi pour vivre peut supporter presque n'importe quel comment.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Crépuscule des idoles",
+    "theme": "philosophie",
+    "astuce": "Si tu manques d'endurance, ce n'est pas ta méthode qui cloche, c'est que ton objectif est trop tiède pour justifier l'effort. Choisis une cible qui te brûle vraiment et l'énergie suivra."
+  },
+  {
+    "id": 221,
+    "texte": "Celui qui combat des monstres doit prendre garde à ne pas devenir monstre lui-même. Et si tu regardes longtemps un abîme, l'abîme regarde aussi en toi.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Par-delà bien et mal",
+    "theme": "philosophie",
+    "astuce": "L'obsession d'un rival ou d'une vengeance finit par te modeler à son image et te faire perdre ta propre trajectoire. Neutralise la menace froidement, puis détourne le regard et construis plus haut."
+  },
+  {
+    "id": 222,
+    "texte": "Deviens ce que tu es.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Le Gai Savoir",
+    "theme": "philosophie",
+    "astuce": "Arrête de copier le style, le ton ou le parcours de ceux que tu admires. Identifie tes deux forces naturelles les plus tranchantes et pousse-les à l'extrême jusqu'à devenir inclassable."
+  },
+  {
+    "id": 223,
+    "texte": "Il n'y a pas de faits, seulement des interprétations.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Fragments posthumes",
+    "theme": "philosophie",
+    "astuce": "Celui qui impose le récit autour d'un événement contrôle la réaction de tout le groupe. Après un revers ou un changement, ne laisse jamais les autres raconter ton histoire à ta place : pose ton cadre en premier."
+  },
+  {
+    "id": 224,
+    "texte": "Plus nous nous élevons, plus nous paraissons petits à ceux qui ne savent pas voler.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Aurore",
+    "theme": "philosophie",
+    "astuce": "Attends-toi à être jugé, moqué ou incompris par ton ancien cercle dès que ton ambition dépasse leur horizon. Ne redescends jamais à leur niveau pour les rassurer."
+  },
+  {
+    "id": 225,
+    "texte": "Le serpent qui ne peut changer de peau périt. De même les esprits qu'on empêche de changer d'opinions cessent d'être des esprits.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Aurore",
+    "theme": "philosophie",
+    "astuce": "Ton ego adore défendre une vieille erreur pour ne pas perdre la face. Dès que la réalité contredit ton hypothèse, change de peau immédiatement et récupère l'avantage."
+  },
+  {
+    "id": 226,
+    "texte": "L'âme noble a du respect pour elle-même.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Par-delà bien et mal",
+    "theme": "philosophie",
+    "astuce": "Ne négocie jamais tes standards essentiels pour plaire à une pièce médiocre. Le respect que tu te portes silencieusement dicte la manière dont le monde finit par te traiter."
+  },
+  {
+    "id": 227,
+    "texte": "L'homme supérieur se distingue de l'inférieur par l'intrépidité et le défi lancé au malheur.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Par-delà bien et mal",
+    "theme": "philosophie",
+    "astuce": "Quand un problème grave tombe, ne cherche pas d'abord qui blâmer : prends les commandes pendant que les autres paniquent. Le leadership appartient de fait à celui qui garde les yeux ouverts dans la tempête."
+  },
+  {
+    "id": 228,
+    "texte": "Toute conviction est une prison.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "L'Antéchrist",
+    "theme": "philosophie",
+    "astuce": "Traite tes idées comme des outils jetables, jamais comme ton identité. Un stratège lucide garde assez de recul pour abandonner une croyance dès qu'elle cesse de produire des résultats."
+  },
+  {
+    "id": 229,
+    "texte": "Il faut encore avoir du chaos en soi pour pouvoir enfanter une étoile qui danse.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Ainsi parlait Zarathoustra",
+    "theme": "philosophie",
+    "astuce": "Ne cherche pas à étouffer tes tensions internes, tes frustrations ou ta colère sous un calme artificiel. Utilise cette pression brute comme combustible pour créer quelque chose qui marque."
+  },
+  {
+    "id": 230,
+    "texte": "On est le plus sévèrement puni pour ses vertus.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Par-delà bien et mal",
+    "theme": "philosophie",
+    "astuce": "Ne t'attends jamais à être récompensé simplement parce que tu es honnête ou généreux devant des gens envieux. Protège tes intérêts avec la même vigilance que tes principes."
+  },
+  {
+    "id": 231,
+    "texte": "Le talent atteint une cible que personne d'autre ne peut atteindre ; le génie atteint une cible que personne d'autre ne peut voir.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Le Monde comme volonté et comme représentation",
+    "theme": "philosophie",
+    "astuce": "N'essaie pas seulement de courir un peu plus vite que tes concurrents dans le même couloir. Cherche le problème, le créneau ou l'angle mort que personne dans ta pièce ne regarde encore."
+  },
+  {
+    "id": 232,
+    "texte": "La solitude est le sort de tous les esprits supérieurs.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Aphorismes sur la sagesse dans la vie",
+    "theme": "philosophie",
+    "astuce": "Apprends à être parfaitement à l'aise seul avec tes pensées et ton travail. Celui qui supporte mal la solitude finit toujours par accepter des alliances médiocres juste pour remplir le vide."
+  },
+  {
+    "id": 233,
+    "texte": "Un homme ne peut être vraiment lui-même qu'aussi longtemps qu'il est seul ; qui n'aime pas la solitude n'aime pas non plus la liberté.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Aphorismes sur la sagesse dans la vie",
+    "theme": "philosophie",
+    "astuce": "Chaque compromis social inutile te coûte un morceau de liberté. Réserve chaque semaine des plages strictement solitaires pour réfléchir, décider et avancer sans interférence."
+  },
+  {
+    "id": 234,
+    "texte": "La richesse est semblable à l'eau de mer : plus on en boit, plus on a soif. Il en est de même de la gloire.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Aphorismes sur la sagesse dans la vie",
+    "theme": "philosophie",
+    "astuce": "Définis clairement ce que tu veux acheter avec ton argent — autonomie, temps, sécurité, impact — sinon tu courras toute ta vie après la validation d'inconnus sans jamais en jouir."
+  },
+  {
+    "id": 235,
+    "texte": "Chaque homme prend les limites de son propre champ de vision pour les limites du monde.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Parerga et Paralipomena",
+    "theme": "philosophie",
+    "astuce": "Quand quelqu'un te dit « ça ne marchera jamais ici », il te décrit simplement la taille de sa propre cage. Ne laisse jamais l'horizon étroit d'un autre borner tes plans."
+  },
+  {
+    "id": 236,
+    "texte": "La vie oscille, comme un pendule, de droite à gauche, de la souffrance à l'ennui.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Le Monde comme volonté et comme représentation",
+    "theme": "philosophie",
+    "astuce": "Cesse d'attendre un bonheur permanent et passif qui n'existe pas. Choisis des combats stimulants et des projets qui te passionnent : mieux vaut la tension d'une conquête que l'ennui mou."
+  },
+  {
+    "id": 237,
+    "texte": "Ne dis jamais à un ami ce que ton ennemi ne doit pas savoir.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Aphorismes sur la sagesse dans la vie",
+    "theme": "philosophie",
+    "astuce": "Les alliances d'aujourd'hui peuvent se fissurer demain. Garde tes vrais secrets, tes faiblesses critiques et tes codes stratégiques strictement pour toi."
+  },
+  {
+    "id": 238,
+    "texte": "La compassion est le fondement de la morale — mais dans le monde, c'est l'égoïsme qui mène presque toutes les affaires.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Le Fondement de la morale",
+    "theme": "philosophie",
+    "astuce": "Comprends que la plupart des décisions autour de toi sont dictées par l'intérêt personnel, pas par la malveillance. En anticipant l'égoïsme normal des gens, tu cesses d'être surpris et tu négocies juste."
+  },
+  {
+    "id": 239,
+    "texte": "Vouloir persuader quelqu'un qui a intérêt à ne pas comprendre est peine perdue.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "L'Art d'avoir toujours raison",
+    "theme": "philosophie",
+    "astuce": "Ne gaspille jamais une heure à argumenter logiquement avec quelqu'un dont le salaire ou le statut dépend du statu quo. Change ses incitations ou contourne-le."
+  },
+  {
+    "id": 240,
+    "texte": "C'est en forgeant qu'on devient forgeron, et c'est en accomplissant des actes courageux que nous devenons courageux.",
+    "auteur": "Aristote",
+    "oeuvre": "Éthique à Nicomaque",
+    "theme": "philosophie",
+    "astuce": "N'attends pas de te sentir confiant ou prêt pour agir : la confiance ne précède jamais l'acte, elle en est le résultat. Répète l'acte difficile jusqu'à ce qu'il devienne ton réflexe."
+  },
+  {
+    "id": 241,
+    "texte": "Connaître son propre caractère est le commencement de toute sagesse.",
+    "auteur": "Aristote",
+    "oeuvre": "Éthique à Nicomaque",
+    "theme": "philosophie",
+    "astuce": "Identifie froidement tes trois déclencheurs faibles — impatience, orgueil, dispersion — et mets des garde-fous matériels autour d'eux avant qu'ils ne sabotent tes meilleurs coups."
+  },
+  {
+    "id": 242,
+    "texte": "L'homme est par nature un animal politique.",
+    "auteur": "Aristote",
+    "oeuvre": "Politique",
+    "theme": "philosophie",
+    "astuce": "Tout groupe humain, même une petite startup ou une famille, fonctionne par alliances, statuts et rapports de force. Comprendre cette mécanique te permet d'agir avec lucidité au lieu de la subir."
+  },
+  {
+    "id": 243,
+    "texte": "Le plaisir dans le travail met la perfection dans l'ouvrage.",
+    "auteur": "Aristote",
+    "oeuvre": "Éthique à Nicomaque",
+    "theme": "philosophie",
+    "astuce": "Tu ne battras jamais durablement quelqu'un qui prend un vrai plaisir dans un domaine que tu exécutes par corvée. Oriente ta carrière vers les terrains où ton obsession naturelle te donne un avantage injuste."
+  },
+  {
+    "id": 244,
+    "texte": "Il appartient à l'homme instruit de ne chercher la rigueur en chaque genre que dans la mesure où la nature du sujet l'admet.",
+    "auteur": "Aristote",
+    "oeuvre": "Éthique à Nicomaque",
+    "theme": "philosophie",
+    "astuce": "Dans un environnement incertain, attendre une certitude mathématique à 100 % garantit d'arriver trop tard. Calibre ta rigueur à la vitesse réelle du terrain et décide avec 70 % d'information."
+  },
+  {
+    "id": 245,
+    "texte": "Le courage est la première des qualités humaines, car c'est la qualité qui garantit toutes les autres.",
+    "auteur": "Aristote",
+    "oeuvre": "Éthique à Nicomaque",
+    "theme": "philosophie",
+    "astuce": "L'intelligence, la créativité et le talent ne valent rien si tu recules au moment de publier, de demander le prix juste ou de dire non. Entraîne ton courage sur une action inconfortable chaque semaine."
+  },
+  {
+    "id": 246,
+    "texte": "Il n'y a que les fous qui soient certains et résolus.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "philosophie",
+    "astuce": "Méfie-toi des gens qui n'ont jamais un doute et qui promettent des certitudes absolues. Garde une lucidité souple : teste vite, observe les signaux faibles et ajuste sans orgueil."
+  },
+  {
+    "id": 247,
+    "texte": "Si haut que l'on soit placé, on n'est jamais assis que sur son cul.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "philosophie",
+    "astuce": "Ne te laisse jamais paralyser par le titre, le costume ou la fortune de ton interlocuteur. En face de toi, il n'y a qu'un humain avec ses peurs, son ego et ses angles morts."
+  },
+  {
+    "id": 248,
+    "texte": "Qui craint de souffrir souffre déjà de ce qu'il craint.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "philosophie",
+    "astuce": "L'anticipation anxieuse d'un refus ou d'un échec te coûte plus d'énergie que l'échec lui-même. Affronte la conversation ou le test aujourd'hui : la réalité est presque toujours moins terrible que ton film mental."
+  },
+  {
+    "id": 249,
+    "texte": "Il faut se prêter à autrui et ne se donner qu'à soi-même.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "philosophie",
+    "astuce": "Implique-toi pleinement dans tes projets et tes alliances, mais ne fusionne jamais ton identité avec un employeur, un client ou un partenaire. Garde une « arrière-boutique » mentale que personne ne possède."
+  },
+  {
+    "id": 250,
+    "texte": "La plus grande chose du monde, c'est de savoir être à soi.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "philosophie",
+    "astuce": "Avant de courir après l'approbation du dehors, assure-toi d'être souverain de ton agenda, de tes finances et de ton jugement. Celui qui s'appartient est presque impossible à manipuler."
+  },
+  {
+    "id": 251,
+    "texte": "Mieux vaut une tête bien faite qu'une tête bien pleine.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "philosophie",
+    "astuce": "Accumuler des cours, des podcasts et des notes sans jamais les appliquer ne te rend pas plus fort. Retiens trois principes solides, applique-les à fond et juge-les à leurs résultats."
+  },
+  {
+    "id": 252,
+    "texte": "Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre.",
+    "auteur": "Blaise Pascal",
+    "oeuvre": "Pensées",
+    "theme": "philosophie",
+    "astuce": "Le bruit permanent des réseaux et des sollicitations empêche toute réflexion stratégique profonde. Coupe tout pendant 45 minutes avec un carnet : tes meilleures décisions naîtront dans ce silence."
+  },
+  {
+    "id": 253,
+    "texte": "Le cœur a ses raisons que la raison ne connaît point.",
+    "auteur": "Blaise Pascal",
+    "oeuvre": "Pensées",
+    "theme": "philosophie",
+    "astuce": "Ne t'attends jamais à convaincre quelqu'un uniquement par des tableaux Excel. Les humains décident d'abord par émotion, statut ou désir, puis fabriquent des arguments rationnels pour justifier leur choix."
+  },
+  {
+    "id": 254,
+    "texte": "La justice sans la force est impuissante ; la force sans la justice est tyrannique.",
+    "auteur": "Blaise Pascal",
+    "oeuvre": "Pensées",
+    "theme": "philosophie",
+    "astuce": "Avoir le droit ou la morale de ton côté ne protège pas si tu n'as aucun levier pour faire respecter tes droits. Combine toujours légitimité solide et capacité concrète de riposte."
+  },
+  {
+    "id": 255,
+    "texte": "L'imagination dispose de tout ; elle fait la beauté, la justice et le bonheur, qui est le tout du monde.",
+    "auteur": "Blaise Pascal",
+    "oeuvre": "Pensées",
+    "theme": "philosophie",
+    "astuce": "Les gens paient et s'engagent pour ce qu'ils imaginent devenir grâce à toi, pas pour des caractéristiques techniques. Peins toujours une image vive du résultat final."
+  },
+  {
+    "id": 256,
+    "texte": "Le moi est haïssable.",
+    "auteur": "Blaise Pascal",
+    "oeuvre": "Pensées",
+    "theme": "philosophie",
+    "astuce": "Ramener chaque conversation à toi-même épuise ton auditoire et te fait paraître fragile. Mets l'autre sous le projecteur : tu en sortiras plus aimé et bien mieux informé."
+  },
+  {
+    "id": 257,
+    "texte": "Celui qui connaît les autres est savant ; celui qui se connaît lui-même est éclairé. Celui qui domine les autres est fort ; celui qui se domine lui-même est puissant.",
+    "auteur": "Lao Tseu",
+    "oeuvre": "Tao Te King",
+    "theme": "philosophie",
+    "astuce": "Le contrôle brutal sur les autres demande une énergie constante et crée des résistances. Maîtrise d'abord tes émotions, ton calme et tes réactions : ton autorité deviendra naturelle et sans effort."
+  },
+  {
+    "id": 258,
+    "texte": "Celui qui sait ne parle pas ; celui qui parle ne sait pas.",
+    "auteur": "Lao Tseu",
+    "oeuvre": "Tao Te King",
+    "theme": "philosophie",
+    "astuce": "Les vrais décideurs et les vrais experts n'ont pas besoin d'étaler leur savoir à chaque phrase. Laisse les bavards s'épuiser et garde tes interventions courtes, rares et chirurgicales."
+  },
+  {
+    "id": 259,
+    "texte": "Un voyage de mille lieues commence toujours par un premier pas.",
+    "auteur": "Lao Tseu",
+    "oeuvre": "Tao Te King",
+    "theme": "philosophie",
+    "astuce": "L'ampleur d'un grand projet paralyse uniquement si tu regardes la montagne entière. Découpe-le jusqu'à obtenir une action de quinze minutes faisable maintenant et exécute-la."
+  },
+  {
+    "id": 260,
+    "texte": "Le mou l'emporte sur le dur, le faible l'emporte sur le fort.",
+    "auteur": "Lao Tseu",
+    "oeuvre": "Tao Te King",
+    "theme": "philosophie",
+    "astuce": "Face à un adversaire rigide et agressif, ne heurte pas son mur de face. Absorbe son élan, laisse-le s'exposer et utilise sa propre force pour le déséquilibrer."
+  },
+  {
+    "id": 261,
+    "texte": "Gouverner un grand État, c'est comme faire frire un petit poisson : trop remuer le met en pièces.",
+    "auteur": "Lao Tseu",
+    "oeuvre": "Tao Te King",
+    "theme": "philosophie",
+    "astuce": "Le micro-management détruit l'initiative et t'enchaîne aux détails. Fixe un objectif clair, des règles nettes et des contrôles espacés, puis laisse tourner ce qui fonctionne."
+  },
+  {
+    "id": 262,
+    "texte": "L'homme supérieur comprend ce qui est juste ; l'homme médiocre ne comprend que ce qui lui profite à court terme.",
+    "auteur": "Confucius",
+    "oeuvre": "Entretiens",
+    "theme": "philosophie",
+    "astuce": "Arnaquer ou gratter un petit gain aujourd'hui détruit une réputation qui te rapporterait cent fois plus sur dix ans. Joue toujours le jeu long avec les personnes de valeur."
+  },
+  {
+    "id": 263,
+    "texte": "L'homme supérieur est lent dans ses paroles mais prompt dans ses actes.",
+    "auteur": "Confucius",
+    "oeuvre": "Entretiens",
+    "theme": "philosophie",
+    "astuce": "Promets peu, livre vite et dépasse légèrement l'attente. Cette simple discipline te place instantanément dans le top 1 % des gens fiables avec qui tout le monde veut travailler."
+  },
+  {
+    "id": 264,
+    "texte": "Ne t'inquiète pas de ne pas être connu des hommes, inquiète-toi de ne pas avoir de valeur qui mérite d'être connue.",
+    "auteur": "Confucius",
+    "oeuvre": "Entretiens",
+    "theme": "philosophie",
+    "astuce": "Faire du bruit autour d'une compétence creuse t'expose au premier test réel. Bâtis une maîtrise indiscutable en coulisses, puis amplifie-la."
+  },
+  {
+    "id": 265,
+    "texte": "Savoir que l'on sait ce que l'on sait, et savoir que l'on ne sait pas ce que l'on ne sait pas : voilà la véritable science.",
+    "auteur": "Confucius",
+    "oeuvre": "Entretiens",
+    "theme": "philosophie",
+    "astuce": "Les erreurs les plus coûteuses viennent des zones où tu crois maîtriser alors que tu devines. Trace clairement la frontière de ta compétence et appelle un expert au-delà."
+  },
+  {
+    "id": 266,
+    "texte": "Lorsque tu vois un homme de valeur, songe à l'égaler ; lorsque tu vois un homme médiocre, examine-toi toi-même.",
+    "auteur": "Confucius",
+    "oeuvre": "Entretiens",
+    "theme": "philosophie",
+    "astuce": "Au lieu d'envier ceux qui réussissent mieux que toi, dissèque froidement leurs méthodes et vole ce qui fonctionne. L'envie paralyse ; l'observation froide enrichit."
+  },
+  {
+    "id": 267,
+    "texte": "Les illusions se recommandent à nous parce qu'elles nous épargnent des sentiments pénibles et nous permettent de savourer des satisfactions à leur place. Mais elles finissent toujours par se briser contre un morceau de réalité.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "De la guerre et de la mort",
+    "theme": "philosophie",
+    "astuce": "Chaque fois que tu te racontes une histoire rassurante sur un associé, un client ou un projet qui ne décolle pas, la facture grimpe. Affronte la réalité sèche pendant qu'elle coûte encore peu cher."
+  },
+  {
+    "id": 268,
+    "texte": "La voix de l'intellect est basse, mais elle ne se tait pas avant d'avoir obtenu audience.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "L'Avenir d'une illusion",
+    "theme": "philosophie",
+    "astuce": "Quand tout un groupe s'emballe dans l'émotion ou la panique, garde ta petite voix lucide allumée. La froideur analytique finit toujours par reprendre la main dès que la poussière retombe."
+  },
+  {
+    "id": 269,
+    "texte": "Les masses n'ont jamais eu soif de vérité. Elles demandent des illusions auxquelles elles ne peuvent renoncer.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Psychologie des masses et analyse du moi",
+    "theme": "philosophie",
+    "astuce": "Pour toi-même, exige la vérité crue ; pour parler à une audience, comprends qu'elle veut une histoire, un espoir clair et un ennemi commun. Ne confonds jamais lucidité intérieure et communication publique."
+  },
+  {
+    "id": 270,
+    "texte": "Le premier humain qui jeta une injure à son ennemi au lieu d'une pierre fut le fondateur de la civilisation.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Études sur l'hystérie",
+    "theme": "philosophie",
+    "astuce": "La vraie puissance moderne passe par la précision verbale, le cadrage et la maîtrise psychologique, jamais par la brutalité gratuite. Une phrase calibrée désarme mieux qu'un coup de poing."
+  },
+  {
+    "id": 271,
+    "texte": "La plupart des gens ne veulent pas vraiment la liberté, parce que la liberté implique la responsabilité, et la plupart des gens ont peur de la responsabilité.",
+    "auteur": "Sigmund Freud",
+    "oeuvre": "Malaise dans la civilisation",
+    "theme": "philosophie",
+    "astuce": "Prends volontairement la responsabilité des décisions que tout le monde fuit. C'est précisément en assumant ce poids que le pouvoir et la rémunération basculent naturellement vers toi."
+  },
+  {
+    "id": 272,
+    "texte": "Nous souffrons plus souvent en imagination qu'en réalité.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "philosophie",
+    "astuce": "Avant de reculer devant un risque, écris le pire scénario réel et comment tu t'en relèverais en 30 jours. Une fois nommé, le monstre perd 80 % de son pouvoir sur toi."
+  },
+  {
+    "id": 273,
+    "texte": "Ce n'est pas que nous ayons peu de temps, c'est que nous en perdons beaucoup.",
+    "auteur": "Sénèque",
+    "oeuvre": "De la brièveté de la vie",
+    "theme": "philosophie",
+    "astuce": "Les gens protègent farouchement leur argent mais donnent leurs heures gratuitement au premier venu. Traite chaque heure de ta journée comme un billet que tu refuses de brûler."
+  },
+  {
+    "id": 274,
+    "texte": "Pendant qu'on remet au lendemain, la vie passe.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "philosophie",
+    "astuce": "Le « je le ferai quand j'aurai le temps » est un cimetière d'ambitions. Choisis l'unique projet qui compte vraiment cette année et bloque-lui une heure dès aujourd'hui."
+  },
+  {
+    "id": 275,
+    "texte": "Ce qui trouble les hommes, ce ne sont pas les choses, mais les jugements qu'ils portent sur les choses.",
+    "auteur": "Épictète",
+    "oeuvre": "Manuel",
+    "theme": "philosophie",
+    "astuce": "Un événement neutre devient une catastrophe ou une opportunité selon le cadre que tu lui colles. Sépare toujours les faits bruts de ton interprétation émotionnelle avant d'agir."
+  },
+  {
+    "id": 276,
+    "texte": "Personne n'est libre s'il n'est maître de lui-même.",
+    "auteur": "Épictète",
+    "oeuvre": "Entretiens",
+    "theme": "philosophie",
+    "astuce": "Si un commentaire, un refus ou une notification suffit à dérailler ta journée, tu n'es pas libre. Entraîne-toi à laisser passer les provocations sans réagir pendant 10 secondes."
+  },
+  {
+    "id": 277,
+    "texte": "La meilleure vengeance est de ne pas ressembler à celui qui t'a offensé.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "philosophie",
+    "astuce": "Descendre dans la boue avec un adversaire médiocre te salit et te fait perdre ton rang. Réponds par une réussite tellement écrasante que sa mesquinerie devient invisible."
+  },
+  {
+    "id": 278,
+    "texte": "L'obstacle à l'action fait avancer l'action. Ce qui se tient sur le chemin devient le chemin.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "philosophie",
+    "astuce": "Chaque blocage sur ta route est une barrière à l'entrée qui décourage tes concurrents. Résous le problème difficile que tout le monde contourne et tu hérites du marché."
+  },
+  {
+    "id": 279,
+    "texte": "Tu as pouvoir sur ton esprit — pas sur les événements extérieurs. Comprends cela, et tu trouveras la force.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "philosophie",
+    "astuce": "Ne gaspille aucune énergie mentale sur ce qui ne dépend pas de toi — humeur des autres, retards, passé. Concentre 100 % de ton feu sur tes actes, tes mots et ton prochain coup."
+  },
+  {
+    "id": 280,
+    "texte": "Regarde au-dedans de toi : au-dedans est la source du bien, une source qui peut toujours jaillir si tu creuses toujours.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "philosophie",
+    "astuce": "Cesse de chercher un sauveur, un mentor miracle ou une permission extérieure pour démarrer. Tu as déjà assez de lucidité et de ressources pour poser la première pierre aujourd'hui."
+  },
+  {
+    "id": 281,
+    "texte": "Ne perds plus de temps à discuter de ce que doit être un homme de bien : sois-le.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "philosophie",
+    "astuce": "Les débats philosophiques sans fin sont une forme subtile de procrastination. Remplace un long débat théorique par une décision concrète exécutée avant ce soir."
+  },
+  {
+    "id": 282,
+    "texte": "Au point du jour, quand tu as de la peine à te lever, tiens cette pensée prête : je m'éveille pour faire mon œuvre d'homme.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "discipline",
+    "astuce": "Ne négocie jamais avec ton réveil le matin : la première victoire de la journée décide du ton des seize heures suivantes. Lève-toi dès la première sonnerie et attaque ta tâche la plus rentable avant d'ouvrir un seul message."
+  },
+  {
+    "id": 283,
+    "texte": "Sois semblable au promontoire contre lequel les flots se brisent sans cesse : il demeure immobile et autour de lui s'apaise la fureur des eaux.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "discipline",
+    "astuce": "Lorsque quelqu'un hausse le ton, crée une urgence artificielle ou tente de te déstabiliser, ralentis volontairement ta respiration et ton débit de parole. Ton sang-froid désarme les agités en trente secondes."
+  },
+  {
+    "id": 284,
+    "texte": "Si tu t'affliges d'une cause extérieure, ce n'est pas elle qui te trouble, c'est le jugement que tu portes sur elle ; et ce jugement, il dépend de toi de l'effacer sur-le-champ.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "discipline",
+    "astuce": "Dès qu'un contretemps survient, coupe la rumination en te posant une seule question : quelle est la meilleure action utile dans les dix prochaines minutes ?"
+  },
+  {
+    "id": 285,
+    "texte": "Accomplis chaque acte de ta vie comme s'il devait être le dernier.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "discipline",
+    "astuce": "Bâcler un travail « secondaire » entraîne ton cerveau à la médiocrité. Mets une exigence nette sur chaque livrable : ta signature invisible te précède partout."
+  },
+  {
+    "id": 286,
+    "texte": "Ne te laisse pas emporter par l'imagination de toute ta vie à la fois ; reste dans le présent et demande-toi ce que cette heure exige.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "discipline",
+    "astuce": "L'angoisse vient toujours de vouloir régler les douze prochains mois en une soirée. Verrouille uniquement ton bloc de travail actuel et exécute-le à 100 %."
+  },
+  {
+    "id": 287,
+    "texte": "La perfection du caractère consiste à passer chaque journée comme si c'était la dernière, sans précipitation, sans indolence, sans feinte.",
+    "auteur": "Marc Aurèle",
+    "oeuvre": "Pensées pour moi-même",
+    "theme": "discipline",
+    "astuce": "Fuis autant l'agitation stérile que la paresse : les deux produisent zéro résultat. Avance avec une intensité calme, bloc par bloc, jusqu'à la fin de ta liste."
+  },
+  {
+    "id": 288,
+    "texte": "Il faut se réserver quelques jours où, content de la nourriture la plus simple et d'un vêtement rude, on se dise : est-ce donc là ce que je craignais ?",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "discipline",
+    "astuce": "Teste volontairement l'inconfort de temps en temps — budget serré, jeûne de distractions, refus du luxe inutile. Celui qui sait vivre avec peu ne peut être acheté ni intimidé par personne."
+  },
+  {
+    "id": 289,
+    "texte": "Le feu éprouve l'or, le malheur éprouve les hommes forts.",
+    "auteur": "Sénèque",
+    "oeuvre": "De la Providence",
+    "theme": "discipline",
+    "astuce": "N'espère pas une route sans friction : c'est la pression qui forge ta résistance mentale. Accueille les semaines dures comme l'entraînement qui rend tes concurrents faibles à côté de toi."
+  },
+  {
+    "id": 290,
+    "texte": "Être partout, c'est n'être nulle part.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "discipline",
+    "astuce": "La dispersion est le poison discret des gens intelligents. Ferme tes dix onglets, mets ton téléphone dans une autre pièce et reste sur un seul projet jusqu'à un jalon livrable."
+  },
+  {
+    "id": 291,
+    "texte": "Tant que tu vis, continue d'apprendre comment vivre.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "discipline",
+    "astuce": "Dès que tu crois avoir tout compris, tu commences à devenir obsolète. Garde chaque semaine une heure d'apprentissage dur sur une compétence que tu ne maîtrises pas encore."
+  },
+  {
+    "id": 292,
+    "texte": "Celui qui est brave est libre.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "discipline",
+    "astuce": "Chaque fois que tu recules par peur de déplaire, tu offres une laisse à quelqu'un d'autre. Dis ce que tu dois dire, pose ton prix et assume la tension : la liberté coûte ce prix."
+  },
+  {
+    "id": 293,
+    "texte": "Hâte-toi de bien vivre et songe que chaque jour est à lui seul une vie.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "discipline",
+    "astuce": "Traite chaque journée comme une unité fermée avec un seul résultat non négociable à livrer avant de dormir. Trois cents journées gagnées valent mieux que dix résolutions grandioses."
+  },
+  {
+    "id": 294,
+    "texte": "Nul n'est plus esclave que celui qui se croit libre sans l'être — et celui qui obéit à tous ses désirs sert le pire des maîtres.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "discipline",
+    "astuce": "Repère tes automatismes compulsifs — scroll, validation, achats réflexes — et coupe-les net pendant sept jours. Reprendre la main sur tes impulsions restaure immédiatement ton énergie."
+  },
+  {
+    "id": 295,
+    "texte": "Jusqu'à quand différeras-tu de te juger digne du meilleur ?",
+    "auteur": "Épictète",
+    "oeuvre": "Manuel",
+    "theme": "discipline",
+    "astuce": "Tu connais déjà 80 % de ce que tu devrais faire aujourd'hui et que tu repousses. Arrête d'attendre lundi prochain ou un déclic mystique : applique ton propre standard dès maintenant."
+  },
+  {
+    "id": 296,
+    "texte": "Ne demande pas que les événements arrivent comme tu le veux, mais veux les événements comme ils arrivent, et tu seras maître de ta route.",
+    "auteur": "Épictète",
+    "oeuvre": "Manuel",
+    "theme": "discipline",
+    "astuce": "Perdre trois heures à t'indigner qu'un contretemps soit « injuste » ne change rien au fait accompli. Accepte le terrain réel en dix secondes et passe immédiatement en mode solution."
+  },
+  {
+    "id": 297,
+    "texte": "Commence donc par les petites choses : on a renversé un peu d'huile, on t'a volé un peu de vin ; dis-toi que c'est le prix de la tranquillité.",
+    "auteur": "Épictète",
+    "oeuvre": "Manuel",
+    "theme": "discipline",
+    "astuce": "Ne brûle jamais ton capital nerveux sur des incidents mineurs. Garde ta froideur sur les petits accrocs quotidiens pour disposer de toute ta puissance lors des vraies crises."
+  },
+  {
+    "id": 298,
+    "texte": "Si tu veux progresser, accepte de passer pour sot et pour ignorant sur les choses extérieures.",
+    "auteur": "Épictète",
+    "oeuvre": "Manuel",
+    "theme": "discipline",
+    "astuce": "L'obsession de paraître brillant sur tout t'empêche d'apprendre vite et de rester concentré sur ton vrai métier. Laisse les autres briller sur les sujets futiles pendant que tu maîtrises ce qui paie."
+  },
+  {
+    "id": 299,
+    "texte": "Aucune grande chose ne se crée soudainement, pas même un raisin ou une figue.",
+    "auteur": "Épictète",
+    "oeuvre": "Entretiens",
+    "theme": "discipline",
+    "astuce": "Cesse d'exiger des résultats massifs au bout de quinze jours. L'impatience fait abandonner les meilleurs plans juste avant que l'effet cumulé ne décolle."
+  },
+  {
+    "id": 300,
+    "texte": "Dis-toi d'abord qui tu veux être, puis fais ce que tu dois faire.",
+    "auteur": "Épictète",
+    "oeuvre": "Entretiens",
+    "theme": "discipline",
+    "astuce": "Définis l'identité que tu vises — stratège, bâtisseur, expert incontournable — et filtre chaque décision du jour par une seule question : est-ce que cette personne ferait ça ?"
+  },
+  {
+    "id": 301,
+    "texte": "Ce n'est pas ce qui t'arrive qui compte, mais la manière dont tu y réagis.",
+    "auteur": "Épictète",
+    "oeuvre": "Entretiens",
+    "theme": "discipline",
+    "astuce": "Deux personnes subissent le même revers : l'une s'effondre, l'autre en fait un tremplin. Choisis froidement ta riposte au lieu de subir ton réflexe."
+  },
+  {
+    "id": 302,
+    "texte": "Qui ne sait pas se commander à soi-même doit obéir.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Ainsi parlait Zarathoustra",
+    "theme": "discipline",
+    "astuce": "La discipline personnelle est le prix exact de la souveraineté. Si tu ne t'imposes pas tes propres horaires, tes propres objectifs et tes propres limites, un patron ou les circonstances le feront pour toi."
+  },
+  {
+    "id": 303,
+    "texte": "L'essentiel, au ciel et sur la terre, c'est d'obéir longtemps et dans une même direction.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Par-delà bien et mal",
+    "theme": "discipline",
+    "astuce": "Les grands résultats naissent d'une pression soutenue sur un seul axe pendant des années. Choisis une direction majeure et résiste à la tentation de repartir à zéro tous les six mois."
+  },
+  {
+    "id": 304,
+    "texte": "Vivez dangereusement ! Bâtissez vos villes sur les flancs du Vésuve !",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Le Gai Savoir",
+    "theme": "discipline",
+    "astuce": "La recherche permanente de sécurité absolue atrophie ton instinct et te condamne à la moyenne. Expose-toi volontairement à des défis qui te forcent à monter d'un cran."
+  },
+  {
+    "id": 305,
+    "texte": "Tout ce qui a de la valeur dans le monde actuel ne l'a pas en soi, mais par le prix qu'on a su payer pour l'atteindre.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Le Gai Savoir",
+    "theme": "discipline",
+    "astuce": "Ne cherche jamais le raccourci magique qui évite l'effort. L'effort difficile est précisément ce qui crée la rareté de ta compétence et justifie tes tarifs."
+  },
+  {
+    "id": 306,
+    "texte": "L'énergie et la persévérance viennent à bout de tout.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Correspondance",
+    "theme": "discipline",
+    "astuce": "Un talent moyen soutenu par une discipline de fer écrase presque toujours un génie irrégulier. Construis un rituel quotidien si simple que même dans un mauvais jour tu ne le rates pas."
+  },
+  {
+    "id": 307,
+    "texte": "Ne remets jamais à demain ce que tu peux faire aujourd'hui.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "discipline",
+    "astuce": "Chaque tâche repoussée continue de tourner en arrière-plan et te pompe de la bande passante mentale. Liquide dès le matin la tâche pénible que tu traînes depuis trois jours."
+  },
+  {
+    "id": 308,
+    "texte": "Le temps perdu ne se retrouve jamais.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Almanach du Pauvre Richard",
+    "theme": "discipline",
+    "astuce": "Tu peux toujours regagner de l'argent perdu, jamais une année gaspillée dans un projet ou une relation morte. Coupe vite ce qui n'a plus d'avenir."
+  },
+  {
+    "id": 309,
+    "texte": "Sans croissance ni progrès continus, des mots comme amélioration, accomplissement et succès n'ont aucun sens.",
+    "auteur": "Benjamin Franklin",
+    "oeuvre": "Autobiographie",
+    "theme": "discipline",
+    "astuce": "Chaque vendredi, note une seule compétence ou un seul système que tu as amélioré cette semaine. Si la page est vide, tu n'avances plus : tu tournes en rond."
+  },
+  {
+    "id": 310,
+    "texte": "Maîtriser ses passions : c'est le plus haut triomphe de l'esprit supérieur.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "discipline",
+    "astuce": "La colère et l'euphorie te rendent transparent et prévisible. Ne signe jamais un accord dans l'enthousiasme et n'envoie jamais un message sous le coup de l'irritation."
+  },
+  {
+    "id": 311,
+    "texte": "Savoir attendre : c'est la marque d'un grand cœur qui ne se laisse jamais presser.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "discipline",
+    "astuce": "La patience tactique est une arme de domination. Celui qui supporte le silence et le délai mieux que l'autre obtient presque toujours les meilleures conditions."
+  },
+  {
+    "id": 312,
+    "texte": "Ne jamais agir sous le coup de la passion, sinon tout est perdu.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "discipline",
+    "astuce": "Quand quelqu'un te provoque, comprends que son but est de te faire sortir de ton calme pour te faire commettre une faute. Diffère ta réponse de 24 heures et frappe froidement si nécessaire."
+  },
+  {
+    "id": 313,
+    "texte": "Réserver son dernier coup : l'homme avisé garde toujours de quoi surprendre encore.",
+    "auteur": "Baltasar Gracián",
+    "oeuvre": "L'Homme de cour",
+    "theme": "discipline",
+    "astuce": "Ne brûle pas toute ton énergie ni toutes tes ressources au premier tour. Gère ton endurance et tes réserves pour être encore frais quand tout le monde lâche prise."
+  },
+  {
+    "id": 314,
+    "texte": "L'invincibilité réside dans la défense ; la possibilité de victoire réside dans l'attaque.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "discipline",
+    "astuce": "Commence par rendre ta base incassable — compétences solides, épargne de sécurité, santé mentale, réputation propre — avant de lancer des offensives risquées."
+  },
+  {
+    "id": 315,
+    "texte": "Celui qui sait quand il peut combattre et quand il ne le peut pas sera victorieux.",
+    "auteur": "Sun Tzu",
+    "oeuvre": "L'Art de la guerre",
+    "theme": "discipline",
+    "astuce": "La discipline, c'est aussi savoir dire non à une opportunité séduisante pour laquelle tu n'es pas encore armé. Concentre tes forces là où ton avantage est décisif."
+  },
+  {
+    "id": 316,
+    "texte": "Les racines de l'éducation sont amères, mais ses fruits sont doux.",
+    "auteur": "Aristote",
+    "oeuvre": "Propos rapportés (Diogène Laërce)",
+    "theme": "discipline",
+    "astuce": "Accepte l'ennui des répétitions techniques et des fondamentaux ingrats. C'est cette couche de travail invisible qui te permet ensuite d'exécuter avec une aisance qui paraît magique."
+  },
+  {
+    "id": 317,
+    "texte": "Supporte et abstiens-toi.",
+    "auteur": "Épictète",
+    "oeuvre": "Fragments (Aulu-Gelle)",
+    "theme": "discipline",
+    "astuce": "Deux verbes résument toute la force mentale : encaisser les coups sans plier, et refuser les plaisirs médiocres qui t'affaiblissent. Applique ces deux mots sur ta journée."
+  },
+  {
+    "id": 318,
+    "texte": "Quand il est évident que les objectifs ne peuvent être atteints, ne change pas d'objectif : ajuste les étapes.",
+    "auteur": "Confucius",
+    "oeuvre": "Entretiens",
+    "theme": "discipline",
+    "astuce": "Garde ton cap fixe et tes méthodes flexibles. Si un canal commercial ou une tactique échoue trois fois, change immédiatement de méthode sans jamais baisser ton ambition."
+  },
+  {
+    "id": 319,
+    "texte": "Voir ce qui est juste et ne pas le faire, c'est manquer de courage.",
+    "auteur": "Confucius",
+    "oeuvre": "Entretiens",
+    "theme": "discipline",
+    "astuce": "La lucidité sans exécution ne vaut rien. Quand tu sais exactement quelle décision s'impose — couper un mauvais projet, demander ton dû, trancher — agis avant la fin de la journée."
+  },
+  {
+    "id": 320,
+    "texte": "Commettre une faute et ne pas se corriger, c'est là la véritable faute.",
+    "auteur": "Confucius",
+    "oeuvre": "Entretiens",
+    "theme": "discipline",
+    "astuce": "Se tromper est normal ; répéter la même erreur par orgueil ou par paresse est impardonnable. Après chaque raté, change concrètement une règle de ton système pour qu'il ne se reproduise plus."
+  },
+  {
+    "id": 321,
+    "texte": "Celui qui sait se suffire est riche ; celui qui agit avec fermeté a de la volonté.",
+    "auteur": "Lao Tseu",
+    "oeuvre": "Tao Te King",
+    "theme": "discipline",
+    "astuce": "Tant que ton humeur dépend de possessions ou de compliments extérieurs, tu es pauvre et manipulable. Construis une autonomie intérieure qui te rend calme et inflexible."
+  },
+  {
+    "id": 322,
+    "texte": "Prends soin des choses difficiles pendant qu'elles sont encore faciles ; fais les grandes choses pendant qu'elles sont encore petites.",
+    "auteur": "Lao Tseu",
+    "oeuvre": "Tao Te King",
+    "theme": "discipline",
+    "astuce": "Règle les petits conflits, les petits bugs et les petits retards de paiement dès qu'ils apparaissent. Ignorés, ils deviennent en trois mois des incendies qui te coûtent dix fois plus cher."
+  },
+  {
+    "id": 323,
+    "texte": "Il n'y a rien de si beau et légitime que de faire bien l'homme et dûment.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "discipline",
+    "astuce": "La vraie grandeur ne se joue pas sur une scène exceptionnelle mais dans la tenue de tes actes ordinaires. Fais proprement ce que tu as promis, même quand personne ne vérifie."
+  },
+  {
+    "id": 324,
+    "texte": "La vraie liberté, c'est de pouvoir toute chose sur soi.",
+    "auteur": "Michel de Montaigne",
+    "oeuvre": "Essais",
+    "theme": "discipline",
+    "astuce": "Mesure ta liberté réelle à ta capacité de te lever tôt, de couper un écran, de refuser un mauvais accord et de tenir ta parole. Tout le reste n'est que du bruit."
+  },
+  {
+    "id": 325,
+    "texte": "L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant.",
+    "auteur": "Blaise Pascal",
+    "oeuvre": "Pensées",
+    "theme": "discipline",
+    "astuce": "Tu n'as pas besoin d'être le plus riche ni le mieux connecté pour gagner : ton avantage absolu est la qualité de ta réflexion. Protège ta clarté mentale comme ton actif numéro un."
+  },
+  {
+    "id": 326,
+    "texte": "La coutume est une seconde nature qui détruit la première.",
+    "auteur": "Blaise Pascal",
+    "oeuvre": "Pensées",
+    "theme": "discipline",
+    "astuce": "Ne compte pas sur ta volonté brute chaque jour : la volonté s'épuise. Transforme tes comportements rentables en habitudes automatiques liées à une heure et un lieu fixes."
+  },
+  {
+    "id": 327,
+    "texte": "La volonté est la chose en soi ; l'intellect n'est que son instrument.",
+    "auteur": "Arthur Schopenhauer",
+    "oeuvre": "Le Monde comme volonté et comme représentation",
+    "theme": "discipline",
+    "astuce": "L'intelligence brillante ne sert qu'à trouver des excuses raffinées si la volonté derrière elle est molle. Muscle ta ténacité avant de chercher une nouvelle théorie."
+  },
+  {
+    "id": 328,
+    "texte": "Un homme sage dans la prospérité se prépare à l'adversité.",
+    "auteur": "Publilius Syrus",
+    "oeuvre": "Sentences",
+    "theme": "discipline",
+    "astuce": "Quand les affaires tournent bien, c'est précisément le moment d'épargner, de renforcer tes compétences et de diversifier tes leads — pas le moment de t'endormir."
+  },
+  {
+    "id": 329,
+    "texte": "La constance est le fondement de toutes les vertus.",
+    "auteur": "Honoré de Balzac",
+    "oeuvre": "Correspondance",
+    "theme": "discipline",
+    "astuce": "La régularité ennuyeuse bat l'inspiration brillante neuf fois sur dix. Présente-toi à ton poste chaque jour, même sans envie, et produis ton quota."
+  },
+  {
+    "id": 330,
+    "texte": "Le génie n'est qu'une longue patience.",
+    "auteur": "Georges-Louis Leclerc de Buffon",
+    "oeuvre": "Discours sur le style (propos rapportés)",
+    "theme": "discipline",
+    "astuce": "Ce que le public appelle un « don naturel » est presque toujours des milliers d'heures de travail silencieux. Accepte de traverser la phase ingrate sans applaudissements."
+  },
+  {
+    "id": 331,
+    "texte": "La fortune est arbitre de la moitié de nos actions, mais elle nous laisse gouverner l'autre moitié, ou presque.",
+    "auteur": "Nicolas Machiavel",
+    "oeuvre": "Le Prince",
+    "theme": "discipline",
+    "astuce": "Ne te sers jamais du contexte comme alibi. Prépare tes digues pendant le beau temps — compétences, réseau, réserves — pour que la crue emporte tes concurrents pendant que tu tiens debout."
+  },
+  {
+    "id": 332,
+    "texte": "Un esprit qui s'inquiète de l'avenir est misérable ; prépare-toi aux coups à l'avance, puis agis sans trembler.",
+    "auteur": "Sénèque",
+    "oeuvre": "Lettres à Lucilius",
+    "theme": "discipline",
+    "astuce": "Écris à tête froide tes règles non négociables — tarifs planchers, limites personnelles, seuils d'arrêt — afin de n'avoir qu'à les appliquer quand la pression monte."
+  },
+  {
+    "id": 333,
+    "texte": "La tempérance est une sorte d'ordre et la maîtrise de certains plaisirs et de certains désirs.",
+    "auteur": "Platon",
+    "oeuvre": "La République",
+    "theme": "discipline",
+    "astuce": "Ta capacité à différer la gratification prédit directement ton niveau de réussite. Refuse les petits plaisirs faciles du soir qui te volent ta lucidité et ta puissance du lendemain matin."
+  },
+  {
+    "id": 334,
+    "texte": "Si tu veux vaincre le monde entier, commence par te vaincre toi-même.",
+    "auteur": "Fiodor Dostoïevski",
+    "oeuvre": "Les Démons",
+    "theme": "discipline",
+    "astuce": "Ton pire saboteur n'est ni la concurrence ni le manque de moyens, c'est ton propre laisser-aller. Gagne la bataille interne chaque matin et le reste devient simple."
+  },
+  {
+    "id": 335,
+    "texte": "On doit apprendre à voir, on doit apprendre à penser, on doit apprendre à parler et à écrire : le but de tout cela est une culture noble et disciplinée.",
+    "auteur": "Friedrich Nietzsche",
+    "oeuvre": "Crépuscule des idoles",
+    "theme": "discipline",
+    "astuce": "Ne réagis jamais au premier réflexe. Entraîne-toi à suspendre ton jugement, à observer froidement et à répondre avec une précision qui impose le respect."
+  },
+  {
+    "id": 336,
+    "texte": "La discipline pèse quelques grammes ; le regret pèse des tonnes.",
+    "auteur": "Jim Rohn",
+    "oeuvre": "Propos de conférence",
+    "theme": "discipline",
+    "astuce": "L'effort de faire la tâche difficile dure une heure ; la honte de l'avoir évitée te suit toute l'année. Paye le petit prix aujourd'hui pour encaisser la tranquillité demain."
+  }
+]
